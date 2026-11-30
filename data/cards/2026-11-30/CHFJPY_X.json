@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-11-30T13:07:52.785771+09:00",
+  "prediction_date": "2026-11-30",
+  "symbol": "CHFJPY=X",
+  "name": "スイスフラン円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-11-30T13:07:52.785771+09:00",
+  "market_data_through": "2026-11-30",
+  "reference_price": 190.38099670410156,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.19413981067268507,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.5795417254838727,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.0011038536968221253,
+      "direction": "NEUTRAL",
+      "day_change": -0.002373806190494432,
+      "momentum5": 0.007520056836080258,
+      "trend": -0.003898010186186185,
+      "volatility": 0.06278516068355228
+    },
+    "news": {
+      "score": 1.0,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KaEJXZmdraU5sU2lhcXhZbWhRLVJfNThJT0xQNkVNRXZBalVEdW5WMEh6TU8xdDFLWFlqMW01a1haVUNaNzV3aWlJVGtTdUIwRHZQVmkxUUNqSHJIWHJKdDY3b19SZllHN2pWbQ?oc=5",
+          "published_at": "Mon, 30 Nov 2026 01:26:47 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "インタビュー：市場波乱なければ12月利上げへ、最終金利2％━2.25％＝前田・元日銀理事 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNenFYcldjUlRpdmNVYzZOeHo3LWZRRzUwaTM0U01jY1JvdXh0bGZHNzNYSUFOb0NwRkhTMFo1dGdxWDVEZHJkYmdMR09ZNFJfY0hQUUhOaGRRT1ZPZkw1bnRzU2ItV0U3YWlHYVdhRGs5WFQ3MENBVzZjWGI5cUk0STY5TQ?oc=5",
+          "published_at": "Sun, 29 Nov 2026 22:19:43 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "追加利上げ、１２月含め判断 株安でも「金融は緩和状態」―日銀総裁 - 時事ドットコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0TGJfSUNJcVVhV01rcXI2ZHBvekd0U01fQmtkdFk1dkxFZGJmT2M2NjNudVdvZFBfOEF2Z1FIc3hTMWdRU2FOUFVET1NJcVV6VGNNWDZQTjhLSjNrYzdxTFRydw?oc=5",
+          "published_at": "Mon, 30 Nov 2026 02:37:00 GMT",
+          "source_url": "https://www.jiji.com"
+        },
+        {
+          "title": "日銀利上げ「12月と27年3月」で政策金利は1.75％、物価“2％定着”シナリオで重要度増す高市財政政策 | 日銀 早耳深掘 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MdDhHd1IxUWs0Zi1aWnpSMEdCWU5RYm5waS05UEJBOUZPbU5QN1RuR1phaEN3cW9GOEJoWlo5eXJsdkZWVVN3VkUzVGI?oc=5",
+          "published_at": "Sun, 29 Nov 2026 19:20:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "【ドル円見通し】週間値幅が半減！日銀利上げ加速の期待は高まらず、160円突破のカギは米雇用統計か｜FX分析 2026年11月30日 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBocDJJQXllS1ZYa3gwU2NXQm5RRUdYNEJmbjdnTS1kLUFIbTRoOEFic21JcnZpbGVMLUpKaDFVU3p1dkJreG5nbG9TOWtJSFNUendUNU11WHhMUGs0SlgtVlRJRQ?oc=5",
+          "published_at": "Mon, 30 Nov 2026 01:56:36 GMT",
+          "source_url": "https://www.gaitame.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.1559279343923068,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.0023811195840772736,
+        "japan_risk": -0.1725900210842053,
+        "usd_rate_pressure": -0.08144131215386419
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

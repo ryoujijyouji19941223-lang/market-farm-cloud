@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-11-30T13:07:52.785771+09:00",
+  "prediction_date": "2026-11-30",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-11-30T13:07:52.785771+09:00",
+  "market_data_through": "2026-11-30",
+  "reference_price": 702.4000244140625,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.18867607707716935,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6023071049932301,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.24217070158407256,
+      "direction": "UP",
+      "day_change": 0.02540149549498172,
+      "momentum5": 0.05307349987115817,
+      "trend": 0.004348095916681949,
+      "volatility": 0.219143127506644
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "【無料公開】日本製鉄で密かに進む次期社長レース、「ポスト橋本・今井」筆頭候補の実名とは？ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zSVFxWlBJQ2YyMDN6a2prVFUwazBJbWVnRFdha3I3cFNmQmppWGtva0x0NkZocE42ZnFzOV8tS05kR2NzWWgzU1dTOWU?oc=5",
+          "published_at": "Sun, 29 Nov 2026 20:30:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "財務・経営戦略を聞く ／日本製鉄上席常務執行役員CFO／岩井尚彦氏／ＵＳスチールが利益押し上げ／名古屋の新熱延ミル、収益貢献へ - WEB産業新聞",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03ZlJ1ZWx5ZElCTy1wVk5nQkJuVi1Rb1JPYWRWcUlvYzdfeThxQU1WUU9mNHpmUUhIc0dlSDJWdWp3M21YemRmMnNGR3B1YmU5cHdyY2hiRU1EVnE0Q3pkS2pHdw?oc=5",
+          "published_at": "Sun, 29 Nov 2026 20:00:51 GMT",
+          "source_url": "https://www.japanmetal.com"
+        },
+        {
+          "title": "日本製鉄の業績動向／岩井尚彦上席常務執行役員（ＣＦＯ）／通期実力事業利益、７７００億円以上へ／「ＵＳスチール収益拡大が最大ドライバー」／コスト改善などで「単独製鉄事業の収益力強化」 - 日刊鉄鋼新聞 Japan Metal Daily",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LX1UxbVFfQzZHNmlVdHAzZlVNZGF6ZGtyU015T2d1VlF6dmJ6RGlZTTFvdG9od1JvTmlfR3ZacFRWa05KUTJwTzBtRHlOcHEwVUhvaXFhS2lCcW8yTXc?oc=5",
+          "published_at": "Sun, 29 Nov 2026 20:00:00 GMT",
+          "source_url": "https://www.japanmetaldaily.com"
+        },
+        {
+          "title": "「日本製鉄スペシャルマッチ ～世界は鉄でできている。～」開催 - 鹿島アントラーズ オフィシャルサイト",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WN2s1d2pPVFZYREFPbGl1cVFEYWRHX2R5QmtmLTdtQWFQb0ZHbnFIVE40VG5fT3d3cFdlRUlOVUx0OGQ3RmhrZ1Vjc05Eczh6cXhKeGo5dE1Wam5ubjVib0JtX3k?oc=5",
+          "published_at": "Wed, 25 Nov 2026 06:57:28 GMT",
+          "source_url": "https://www.antlers.co.jp"
+        },
+        {
+          "title": "日本製鉄堺ブレイザーズ vs. 東京グレートベアーズ(11/27) 男子 第6節【大同生命SVリーグ 2026-27】 - ABEMA",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VWGJnTFVEYXdwTjBLYnVfUC1Sc3pWOVV0UTF3MGc1Y2s5QnZVTVVDalMtd1RrQVZWVndXb1dqSXpxQWVmNllLU1NQSnJ4UGxtNG4yQkgxSVVUMllWUnV2T2N0RHNVNVZHWXRockMwdllLQQ?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "source_url": "https://abema.tv"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.0023811195840772736,
+        "japan_risk": -0.1725900210842053,
+        "usd_rate_pressure": -0.08144131215386419
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

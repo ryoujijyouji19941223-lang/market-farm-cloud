@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-11-30T13:07:52.785771+09:00",
+  "prediction_date": "2026-11-30",
+  "symbol": "6522.T",
+  "name": "アスタリスク",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-11-30T13:07:52.785771+09:00",
+  "market_data_through": "2026-11-30",
+  "reference_price": 633.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.2667682406281814,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.40291268374286976,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5714277399884957,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5853658536585366,
+    "heldout_signals": 41
+  },
+  "evidence": {
+    "price": {
+      "score": -0.3570121185708549,
+      "direction": "DOWN",
+      "day_change": 0.01768488745980701,
+      "momentum5": 0.09705372616984409,
+      "trend": -0.09520903265181568,
+      "volatility": 0.7720886574218475
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "アスタリスク[6522]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTDg0aG9IdEp2eTBNcHJrMklRdG5VTnZYUDBLSEtXN256Z24zd0Fza1pUcHlreTVuY1BTZVIybDJrTjV3bkstYldCejhnaVh1N0tmaWFsMlBMX0l3RGpQRnNTWXlOQnZvUDFodGpOb0pUOHBneXMzdUVZZjVWY3JzVXd5cEY0TXZBVU91U05sV3lYOS1ETDdpcDBRZF9XaDFuWFdjYXZCTFVGRXYtRVE5SzR6Z1E2d1NyTnQtdDY2eUxuT1JFRWhkUE5uZFE?oc=5",
+          "published_at": "Fri, 27 Nov 2026 07:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "(株)アスタリスク【6522】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwMkxkZUtHa2N5SjlGLUtpQjhndzZ2X19KUDNIa0lnS1BnM3RwUEJwbEJQZmh3UnBKUG9ENm94TF9vM0tpdE1WSkhKcWd5dGZkd2U4S251c2ttZ18yTjRJ?oc=5",
+          "published_at": "Fri, 27 Nov 2026 06:56:23 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "札幌市、65歳以上の介護保険料値上げへ 749円増6522円 利用者増見込みで - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tblJfUzUtNGxzMDg0MkVlWFZtSExIanlmN21jbUNlcjRBWUE4MmhReEg3SDkxZnZLTVlnU3d5dmlDbXA2cjJwOHhCRzQybU4wU3AxaExDTXZqdw?oc=5",
+          "published_at": "Tue, 24 Nov 2026 13:34:24 GMT",
+          "source_url": "https://www.hokkaido-np.co.jp"
+        },
+        {
+          "title": "RFIDソリューション販売開始。次世代RFIDソリューション『AsReader BOX-Type』を「coca」旗艦店に導入 ～全国100店舗以上を展開するadapt retailingで店舗DXを実証、中長期の業績拡大へ本格着手～ - 株式会社アスタリスク",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoNnp1MzhONTZfSElhcFJia0pQUi16eFpCajdyQVIyODlTelhKUGpzQWd4M0czRDgxZ2p4XzBtOXJKYXY0V05NT3BUQVE2c00?oc=5",
+          "published_at": "Mon, 10 Aug 2026 07:00:00 GMT",
+          "source_url": "https://www.asx.co.jp"
+        },
+        {
+          "title": "アスタリスク[6522]：内部統制報告書－第20期(2025/09/01－2026/08/31) (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWnI4WUNLX3ZrOFB0a08zbU83b1lRY3ZHOEEzSzl1RjlERlJRX2ZsRTR6NlhEUVl4c09qQVBGZDZhbnFURVRvU0lHcGhJU0dmeFV5NVhoSkRaRmxseGZ3TktEOVhtOW83V19uNQ?oc=5",
+          "published_at": "Thu, 26 Nov 2026 11:29:03 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.0023811195840772736,
+        "japan_risk": -0.1725900210842053,
+        "usd_rate_pressure": -0.08144131215386419
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

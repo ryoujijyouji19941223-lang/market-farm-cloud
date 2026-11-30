@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-11-30T13:07:52.785771+09:00",
+  "prediction_date": "2026-11-30",
+  "symbol": "8316.T",
+  "name": "三井住友FG",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-11-30T13:07:52.785771+09:00",
+  "market_data_through": "2026-11-30",
+  "reference_price": 3091.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.0939422336202404,
+      "factor_agreement": 0.6666666666666666,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.520215906015838,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5821092789412486,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5606060606060606,
+    "heldout_signals": 66
+  },
+  "evidence": {
+    "price": {
+      "score": -0.040356225912118224,
+      "direction": "DOWN",
+      "day_change": 0.013442622950819771,
+      "momentum5": 0.05279291553133514,
+      "trend": -0.03144372723205724,
+      "volatility": 0.416897490760323
+    },
+    "news": {
+      "score": 0.25,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "(株)三井住友フィナンシャルグループ【8316】：株主優待 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mODUtSWQ5NjA1QzJJR3dCTmlKOU5fSGh4Y0J4c3h2V0pSV0RsX0t1Z05wS2RjQjNVLXhuYzFQcnh4MTdYTDU0bUNwd2g5NU9ESjdYMTdCRE9NM29QQlU0?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "【メガバン3行比較】好調のMUFG・みずほ、出遅れるSMFG…明暗分ける要因は？ ｜FinTech Journal - ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1d2YxUFZTRWhhRVZiS0J5WEloT1dJWlp0d3NuR3NUSnRfVkRITE43X3hkLUJxdFc0RHlCdGtZd1h4QnZ6SGVaUW94OEFfajQ?oc=5",
+          "published_at": "Fri, 27 Nov 2026 05:00:00 GMT",
+          "source_url": "https://www.sbbit.jp"
+        },
+        {
+          "title": "SMBCグループ、富士通、ソフトバンク、健康・医療分野での業務提携に合意し、持続可能な医療の実現に向けて国産ヘルスケア基盤を構築〜国民の健康寿命延伸と医療機関の経営効率化、国の医療費抑制に寄与〜 | 企業・IR - ソフトバンク",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Xd1lzblUxbmh1OFNEd3Q2S2R0QS1oR0E5MHplb3FVeng2QVk3al80b25FTjF6cVQ1WmQ3ZDctbE5udFdPZHhTLXFIeDdBNi1NSFlLcktSa2hNNDhHZ0IwVWx4VjZnV0NwdUFxNkw2QQ?oc=5",
+          "published_at": "Tue, 19 May 2026 07:00:00 GMT",
+          "source_url": "https://www.softbank.jp"
+        },
+        {
+          "title": "SMBCグループの財務部門変革 - EY",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFlGYm5aNW5YT2FDcXJkb1pXalMwSi1idFQ0Sl80NGhybzVHcllReUJiaG5uX2w3ekI4amEtNVlXX1QxOFZMX3ZHeDZ0NTNZd18yQzFMdXptSDVuRXAwOHROTkl6VGRudExBSnBMZF9OYnJOSUtMYUFNMVJBSmxXZ0VxT3hkcjNGZnU2NkhvaWxsdVF6WWlXOVhFaVM5N3JxaFVUMWFhMEh1MUgxaXc?oc=5",
+          "published_at": "Mon, 29 Jun 2026 07:00:00 GMT",
+          "source_url": "https://www.ey.com"
+        },
+        {
+          "title": "三井住友フィナンシャルグループ[8316]：株主優待制度の導入に関するお知らせ 2026年5月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YWV9UUVd3Qk9oSUdzV0VMa1pDWi1FZjZiMV9JZERCRzB1X0htb3hFdmdmUE9KQ29OWGJBZmxpNmF3a3g4X3VNYnI1b010TGxNZ1VpbnoteXgybVhBaTZvaUx5UGxuSmVNeXc?oc=5",
+          "published_at": "Wed, 13 May 2026 07:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.0023811195840772736,
+        "japan_risk": -0.1725900210842053,
+        "usd_rate_pressure": -0.08144131215386419
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

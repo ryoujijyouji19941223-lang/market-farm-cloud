@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-11-30T13:07:52.785771+09:00",
+  "prediction_date": "2026-11-30",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-11-30T13:07:52.785771+09:00",
+  "market_data_through": "2026-11-29",
+  "reference_price": 3689.60009765625,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.3149173514606486,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.44599408880283903,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.2652612044351172,
+      "direction": "DOWN",
+      "day_change": 0.013737773013084098,
+      "momentum5": 0.04955345057509941,
+      "trend": -0.0587466508937583,
+      "volatility": 0.35713123070797004
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "インタビュー：市場波乱なければ12月利上げへ、最終金利2％━2.25％＝前田・元日銀理事 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNenFYcldjUlRpdmNVYzZOeHo3LWZRRzUwaTM0U01jY1JvdXh0bGZHNzNYSUFOb0NwRkhTMFo1dGdxWDVEZHJkYmdMR09ZNFJfY0hQUUhOaGRRT1ZPZkw1bnRzU2ItV0U3YWlHYVdhRGs5WFQ3MENBVzZjWGI5cUk0STY5TQ?oc=5",
+          "published_at": "Sun, 29 Nov 2026 22:19:43 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "日銀利上げ「12月と27年3月」で政策金利は1.75％、物価“2％定着”シナリオで重要度増す高市財政政策 | 日銀 早耳深掘 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MdDhHd1IxUWs0Zi1aWnpSMEdCWU5RYm5waS05UEJBOUZPbU5QN1RuR1phaEN3cW9GOEJoWlo5eXJsdkZWVVN3VkUzVGI?oc=5",
+          "published_at": "Sun, 29 Nov 2026 19:20:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "米国中間選挙後の金（ゴールド）価格見通し 中国の金買い増加が目立つ 野村證券・髙島雄貴 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lZ29MTWxfek1zczRzQ1dUTlhuYlNTVVplQjVYMmEzY0VNNDl5bzg2Y0dnVFFINlBOeVVLS0VmN2JyZ2kzd3JzazNfcWZPRHowMk1sT1I4bGt2ZzYyOVZJ?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "植田日銀総裁の発言や米長期金利の動向に注目 - マネースクエア",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56SWE2eXdZQ2RjZnZ3em41SF9adTVRT2lnSEtBRHlYUjBLZUhEVUNNT3V1cjBBV0VGVDA0WXRWWEJneEUxU0N5bTFWUUVKVzZiVVNndg?oc=5",
+          "published_at": "Sun, 29 Nov 2026 23:58:00 GMT",
+          "source_url": "https://www.m2j.co.jp"
+        },
+        {
+          "title": "韓国銀行の基準金利引き上げを受け、韓国大手銀行の預金金利が相次ぎ引き上げ―年4%台が再登場 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aSjhxT2lRTXRQM1FVZ1BpVm12TUpxN2NrRTJxdTIxbGZkZURPN3piMzBIMUZDRmRVQXNmM0NldFNXTEI2dlo0VXhaRDVkc0tzY0pKejNLbURNSzBSNndZZ3B6Nlk2Z3JIRzZJLXFZWjdkY2lU?oc=5",
+          "published_at": "Mon, 30 Nov 2026 02:35:00 GMT",
+          "source_url": "https://finance.biggo.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.18859821629845902,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.0023811195840772736,
+        "japan_risk": -0.1725900210842053,
+        "usd_rate_pressure": -0.08144131215386419
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

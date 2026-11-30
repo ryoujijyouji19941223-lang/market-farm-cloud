@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-11-30T13:07:52.785771+09:00",
+  "prediction_date": "2026-11-30",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-11-30T13:07:52.785771+09:00",
+  "market_data_through": "2026-11-30",
+  "reference_price": 1033.5,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.35232690626635627,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.36966948970893837,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.45158368568581797,
+      "direction": "DOWN",
+      "day_change": -0.015245354930919497,
+      "momentum5": 0.024281466798810714,
+      "trend": -0.07297671716494603,
+      "volatility": 0.4602322198869667
+    },
+    "news": {
+      "score": 0.125,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "【サンリオ×アベイル】福袋2027は明日12/1先行販売！ もこもこひつじのキティやシナモンに「なにこれかわよ」の声 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1icVZ6bW8tcXdsWjc4NzRrelJ4R29tVWtMdnZSNkdjakxJeU1KRG8wVVlCN1NPeGw5cHNhQkdfcDM4b1NGQ1FmWGhKcTZxNnpqb0xjRDdaT2tUdm5TVnVqOGJyUEdjc1l2dzg5OHo5d0szMFNKX3lHZldVM1pLQk0?oc=5",
+          "published_at": "Sun, 29 Nov 2026 21:50:23 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "Happyくじ『Sanrio characters Holiday Collection 2026』 ｜商品情報 - ファミリーマート",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ENnNkNzdBcUtmc2tsTmliSndmaGRUTjNTUzVwcGpscnFwel9wbkdnU29jMHBQeFg0emt5WUlfRDdNTUtTWkJBSkZxNDJyZ1dtTGdfVU9Zc3BvR1Fnb1l6blEtNA?oc=5",
+          "published_at": "Mon, 30 Nov 2026 01:02:04 GMT",
+          "source_url": "https://www.family.co.jp"
+        },
+        {
+          "title": "Sanrio Games 親子でたのしむゲームフェスタ 2026年12月5日(土) 〜 2026年12月6日(日) | 福岡おでかけ・イベント情報 - 西日本新聞me",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BR2xzT0Z0ZGpVVDVwX3Zlald0djBWRGVyS0VieGNjZEZydGZrQnJqVGp5b0Y5eTdab2hpXy1WT1JYYU0xVkxGSl9uWG1va05WZUlrZEdxQ1VERjRtamc?oc=5",
+          "published_at": "Mon, 30 Nov 2026 02:09:06 GMT",
+          "source_url": "https://www.nishinippon.co.jp"
+        },
+        {
+          "title": "サンリオが脱「キティ依存」で最高益 長く愛されるIP育成戦略 - 日経クロストレンド",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSSURtWFhxbTFhMVA2QVgyN3VJZTV2bmlZYnRtYTNRd2M4eTFFTWdGZUE2QnF1Mnp0cHU3U0N4TDhUTTBQNXlwTlV3SEpKNS1ZeFFLcFhSMWp0VFRTT181dXV4THVGNExNbGlQdlFMOA?oc=5",
+          "published_at": "Sun, 29 Nov 2026 15:00:00 GMT",
+          "source_url": "https://xtrend.nikkei.com"
+        },
+        {
+          "title": "全国初となるカフェブースを併設した「サンリオハウス」が、名古屋パルコ西館に10月29日誕生！ - ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pZmJoeE9zTVBmNzEzUTZwSXpkR0ZIbVE4WWs5OFNSdTRxWVI2X1N3NFFaUDFRVWlKbWRYODRNaHlsR0ZsTFdhVGdLMEc2VmxqRmVvSXJn0gFbQVVfeXFMTlg0bkdOS1A1RVllZDNBODVreGNybGVScE5aeDFDNEJrdUVEbWhLWWRRaC0yQTlBMjFNZEdkWXRVa2xHMnZ5dDk0b0c3WjVKamJjNGVJdHFmdEdUMA?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.walkerplus.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.0023811195840772736,
+        "japan_risk": -0.1725900210842053,
+        "usd_rate_pressure": -0.08144131215386419
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
