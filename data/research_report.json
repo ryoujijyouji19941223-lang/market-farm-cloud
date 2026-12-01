@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:38:38.874299+00:00",
+  "generated_at": "2026-12-01T00:00:20.644049+00:00",
   "replay_months": [
     "2021-09",
     "2021-10",
@@ -4150,7 +4150,7 @@
     "Adjusted daily price histories are not archived as-published vintages.",
     "Market availability is conservatively buffered rather than verified to dissemination time."
   ],
-  "live_settled_rows": 600,
+  "live_settled_rows": 604,
   "note": "Diagnostics only. These findings must not auto-change the production model.",
   "by_asset": {
     "1736.T": {
@@ -5195,38 +5195,38 @@
     "CHFJPY=X": {
       "name": "スイスフラン円",
       "summary": {
-        "observations": 50,
-        "signals": 18,
+        "observations": 51,
+        "signals": 19,
         "flat_forecasts": 15,
         "abstained": 17,
-        "coverage": 0.66,
-        "directional_coverage": 0.36,
+        "coverage": 0.6666666666666666,
+        "directional_coverage": 0.37254901960784315,
         "correct": 3,
-        "accuracy": 0.16666666666666666,
-        "all_forecast_accuracy": 0.21212121212121213
+        "accuracy": 0.15789473684210525,
+        "all_forecast_accuracy": 0.20588235294117646
       },
       "result_types": {
         "動きを見逃した": 18,
         "一致": 17,
         "動くと読んだが横ばい": 9,
-        "方向を逆に読んだ": 6
+        "方向を逆に読んだ": 7
       }
     },
     "EURJPY=X": {
       "name": "ユーロ円",
       "summary": {
-        "observations": 50,
+        "observations": 51,
         "signals": 7,
-        "flat_forecasts": 23,
+        "flat_forecasts": 24,
         "abstained": 20,
-        "coverage": 0.6,
-        "directional_coverage": 0.14,
+        "coverage": 0.6078431372549019,
+        "directional_coverage": 0.13725490196078433,
         "correct": 2,
         "accuracy": 0.2857142857142857,
-        "all_forecast_accuracy": 0.3333333333333333
+        "all_forecast_accuracy": 0.3225806451612903
       },
       "result_types": {
-        "動きを見逃した": 25,
+        "動きを見逃した": 26,
         "一致": 20,
         "方向を逆に読んだ": 4,
         "動くと読んだが横ばい": 1
@@ -5235,19 +5235,19 @@
     "GC=F": {
       "name": "金",
       "summary": {
-        "observations": 50,
-        "signals": 29,
+        "observations": 51,
+        "signals": 30,
         "flat_forecasts": 19,
         "abstained": 2,
-        "coverage": 0.96,
-        "directional_coverage": 0.58,
-        "correct": 17,
-        "accuracy": 0.5862068965517241,
-        "all_forecast_accuracy": 0.3958333333333333
+        "coverage": 0.9607843137254902,
+        "directional_coverage": 0.5882352941176471,
+        "correct": 18,
+        "accuracy": 0.6,
+        "all_forecast_accuracy": 0.40816326530612246
       },
       "result_types": {
         "動きを見逃した": 18,
-        "一致": 19,
+        "一致": 20,
         "方向を逆に読んだ": 9,
         "動くと読んだが横ばい": 4
       }
@@ -5255,20 +5255,20 @@
     "USDJPY=X": {
       "name": "ドル円",
       "summary": {
-        "observations": 50,
-        "signals": 16,
+        "observations": 51,
+        "signals": 17,
         "flat_forecasts": 13,
         "abstained": 21,
-        "coverage": 0.58,
-        "directional_coverage": 0.32,
+        "coverage": 0.5882352941176471,
+        "directional_coverage": 0.3333333333333333,
         "correct": 3,
-        "accuracy": 0.1875,
-        "all_forecast_accuracy": 0.2413793103448276
+        "accuracy": 0.17647058823529413,
+        "all_forecast_accuracy": 0.23333333333333334
       },
       "result_types": {
         "動きを見逃した": 16,
         "一致": 20,
-        "動くと読んだが横ばい": 10,
+        "動くと読んだが横ばい": 11,
         "方向を逆に読んだ": 4
       }
     }
