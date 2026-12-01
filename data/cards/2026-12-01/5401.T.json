@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-01T20:42:56.202892+09:00",
+  "prediction_date": "2026-12-01",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-01T20:42:56.202892+09:00",
+  "market_data_through": "2026-12-01",
+  "reference_price": 702.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.19878612757186515,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6076225158019243,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.25703842289980167,
+      "direction": "UP",
+      "day_change": 0.0035739814152966343,
+      "momentum5": 0.04666764160324344,
+      "trend": 0.009533019515618024,
+      "volatility": 0.2122495318200606
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "日本製鉄 日本製鉄独自の解析技術を活用した「微生物腐食（MIC）診断サービス」の開始 - Digital PR Platform",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92UVhFUVFINS13YWRYRHBGZUVOYXJ2TnpyYVZFaE1ZdkFFN0tJelhXMUtWMzdMWHVZN3k1b2tJN3Izdnc?oc=5",
+          "published_at": "Tue, 01 Dec 2026 02:21:06 GMT",
+          "source_url": "https://digitalpr.jp"
+        },
+        {
+          "title": "日本製鉄の爆発事故から1年 「安全操業最優先に取り組む」 - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85TDZYYi1WWWlLdFdDdndTWWphRHhLTERfd2JybV95ZkN0MExHdGxvNmw0WTkzSzhEam9CVy10VlJjblJiQjVSY1Rwc0U4YnpmTC1ibmNKeEhZTm9aVk04?oc=5",
+          "published_at": "Mon, 30 Nov 2026 21:10:00 GMT",
+          "source_url": "https://news.web.nhk"
+        },
+        {
+          "title": "日本製鉄(株)【5401】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CVmx5TUl6TGxMX0lYTnVadHZ1b256QUpCY1ctQWx5ZFFaOEtGZ0ZkV0FuYlFvM3hDVF91b0J6Tk9kOFZNSVpPSWxBTUNkOUN0S1Y3TmszM2dNMmVHU2xB?oc=5",
+          "published_at": "Mon, 30 Nov 2026 06:53:18 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "核融合発電の商用化へ日本製鉄、三菱重工など57社が連携 2030年代の発電実証目指す - マイナビニュース",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oT1VLOGpRdWhoa1l4M2d4UHhHT2gxWkZHMnZhS25jSHd5T1BvNzNPWHQ5dVhjWllGVTdZMktHSUhsa0ZhSkRobEpZcTlLSEd6aWN2MjFuTENoWnlmYkZJeXFfbGtnYUYz?oc=5",
+          "published_at": "Mon, 30 Nov 2026 22:57:50 GMT",
+          "source_url": "https://news.mynavi.jp"
+        },
+        {
+          "title": "【無料公開】日本製鉄で密かに進む次期社長レース、「ポスト橋本・今井」筆頭候補の実名とは？ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zSVFxWlBJQ2YyMDN6a2prVFUwazBJbWVnRFdha3I3cFNmQmppWGtva0x0NkZocE42ZnFzOV8tS05kR2NzWWgzU1dTOWU?oc=5",
+          "published_at": "Sun, 29 Nov 2026 20:30:00 GMT",
+          "source_url": "https://diamond.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.19209192350011506,
+        "japan_risk": -0.08753858732667164,
+        "usd_rate_pressure": 0.005420168599973296
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

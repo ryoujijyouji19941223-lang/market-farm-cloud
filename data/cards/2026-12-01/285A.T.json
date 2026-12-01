@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-01T20:42:56.202892+09:00",
+  "prediction_date": "2026-12-01",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-01T20:42:56.202892+09:00",
+  "market_data_through": "2026-12-01",
+  "reference_price": 9480.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.28286134790774836,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5997663659329397,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.3806784528055122,
+      "direction": "UP",
+      "day_change": -0.0016849199663016012,
+      "momentum5": 0.17998506348020915,
+      "trend": -0.03988592613717379,
+      "volatility": 1.4318609264875164
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "次のキオクシアは？｢究極の逆張り投資｣で大化け期待の18銘柄 - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5haUttZmQ0MFRXaFVoVk5FbzdyU1N4bVZiUVYxbEJjVFhGRERwNXdOdmVhZS1vV29YTDMxRkRXQUt0REhUdFhGUmlSb0p5d213VktLWDItaw?oc=5",
+          "published_at": "Tue, 01 Dec 2026 03:00:00 GMT",
+          "source_url": "https://shikiho.toyokeizai.net"
+        },
+        {
+          "title": "キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋 - ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iT0t0Tzh4c2thUkhHZktYMDF3X29yXzdvRnMtTE12ci02cHk5RHVhUWs2Z0pCd2VhX2lmU09Rd3NWQTdMYnpVM1BxS2VRbDg4LWp6SF9nOWZ4OHRBamxsU1djWEtxOElGUS1fajhfNFVsQQ?oc=5",
+          "published_at": "Mon, 30 Nov 2026 22:00:00 GMT",
+          "source_url": "https://www.itmedia.co.jp"
+        },
+        {
+          "title": "キオクシアHD株が一時10%高 信用売りの買い戻しが上げに拍車か - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TdGd5T3NVQlZPeTZJTlJ5M1Y3LWpESmNtU3RydnhUa05wOFlDdUwtSHctV0w5OG9hUVJmN21wbkNsSUt2SEUwSlFhNElXSE9KYTNnMnd2UXZHN2h3VXZHSXFRQmltOVhyTndhaQ?oc=5",
+          "published_at": "Mon, 30 Nov 2026 02:58:49 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "GPUとのダイレクトアクセスによってAIシステムの実効メモリ容量を拡張可能なSuper High IOPS SSD「KIOXIA GP2シリーズ」の開発について | KIOXIA - Japan (日本語) - KIOXIA Corporation",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVWmNqcmhndXNjMUk5bnFoQkUyRHhvQmlnV3JXb1h4RjYtVExudUxmMnVDQ2ZJenppb21pU0JkX2ttbEVTcEdLTjVyYWZoQ3YwcXJHaU5oclBjUUhEZXpTTzJuZk82ek85ODhraXBGakM?oc=5",
+          "published_at": "Thu, 26 Nov 2026 01:12:12 GMT",
+          "source_url": "https://www.kioxia.com"
+        },
+        {
+          "title": "話題株ピックアップ【昼刊】：ＭＡＲＵＷＡ、古河電、キオクシア - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QV0JvLTVJdGxBN1VWRWM4SDgzWTZXeDhaMThfV3BJRVdobHhfWlFGV0t6cFRoUC1WN1ZHTTJ0azhLMVpuSkVzNExOMHRIckJDQ3E0SDNmcERZaDRjVUkteg?oc=5",
+          "published_at": "Mon, 30 Nov 2026 02:37:59 GMT",
+          "source_url": "https://kabutan.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.19209192350011506,
+        "japan_risk": -0.08753858732667164,
+        "usd_rate_pressure": 0.005420168599973296
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

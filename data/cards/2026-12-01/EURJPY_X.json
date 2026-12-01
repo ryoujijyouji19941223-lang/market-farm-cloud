@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-01T20:42:56.202892+09:00",
+  "prediction_date": "2026-12-01",
+  "symbol": "EURJPY=X",
+  "name": "ユーロ円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-01T20:42:56.202892+09:00",
+  "market_data_through": "2026-12-01",
+  "reference_price": 174.51400756835938,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.11280009843303133,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5408862532226645,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.0281581571941627,
+      "direction": "NEUTRAL",
+      "day_change": 0.00035546580277290296,
+      "momentum5": 0.0061691803850960625,
+      "trend": -0.00660529053840242,
+      "volatility": 0.05469673159895951
+    },
+    "news": {
+      "score": 0.5,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀「利上げ予告」も動かぬ円 160円占う投機、焦点は当局けん制 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZTNtblYxLW1Mc3V6UnAxS2NCbWE4dmRwVEM2enVHSjhpd3RMYlpic0pncVJWMkFpdFB0RTRmeFNDLXB4cDhldk1hQVBzYkRISmVPdXl4SDRRQVI5QzdrTnZkcU9wVV9fQ2pyTA?oc=5",
+          "published_at": "Tue, 01 Dec 2026 08:58:33 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDB1NGJ4d0NQY2w1NmY0TjBCMUJ4TDdubFoxMUJXRDdDQVpoa2VNUTJIcXlVeFNWc3F6cDNYR2Y3RmZEa2FGYk1pYTFNLUp1bTdxVmY0U1MzM3o2N2w1WWl6c0ZfVi1PMmgzV2JGaWlMYkdhbjE0TDJsbkMzc25YNkd0ZFJ3UjNkMlZpTGxn?oc=5",
+          "published_at": "Tue, 01 Dec 2026 08:03:43 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "【テクニカル】テクニカルポイント＝ユーロ円サポート1 173.19（11/24安値＝年初来安値） - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sUTdIcGhfRmZrVWtUTGlwQTFhU0c0M3Z3YXZyb3lhemdJcE1fZmZ6WTdqVU5UQmtoNlBfWlJaZ28zekFqZE9JQjZuS1MzTGNmNmZicDVpcXVZbWVsTlpwejM1TQ?oc=5",
+          "published_at": "Tue, 01 Dec 2026 07:23:13 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "植田・日銀総裁、利上げ「適切に判断」12月会合での決定に含み - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ubk1kNnp4cHZEOC1qaU8wN2tRY2s2OHRKNFMxSUF3REJqeEpha241clBIcVJ6MHlETUVTOU1PS2tJZVh3OFZMdFRSNlZiR2N5TlptUEJWRl9iMmhIcWdIRjVaejZjMWs?oc=5",
+          "published_at": "Mon, 30 Nov 2026 06:09:50 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "ドル円が１５９．６０付近へと一時下落、日銀１２月利上げ公算大との報道で＝ロンドン為替 - - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByWTdHN1dsd0J6NTlnTlNpZHZQX1RiTEFJRVFUc3diY3N3am1wT3BQYnNodGlIZnJ2MHhWZ0Y4SXEwOExtRGpHeg?oc=5",
+          "published_at": "Tue, 01 Dec 2026 07:49:43 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.057683676940004605,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.19209192350011506,
+        "japan_risk": -0.08753858732667164,
+        "usd_rate_pressure": 0.005420168599973296
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
