@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-03T03:08:13.379425+09:00",
+  "prediction_date": "2026-12-03",
+  "symbol": "CHFJPY=X",
+  "name": "スイスフラン円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-03T03:08:13.379425+09:00",
+  "market_data_through": "2026-12-02",
+  "reference_price": 189.36300659179688,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.16024282817494195,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5287098296712194,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.04229242878390117,
+      "direction": "DOWN",
+      "day_change": -0.001518549247210177,
+      "momentum5": -0.006135564805036298,
+      "trend": -0.002221926512957051,
+      "volatility": 0.05386739170638374
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "円安が誘う日銀利上げ 盛り返す27年「3カ月に1回」説 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbHBiWFNONkRxM19oTEVIbHJHLUpudTVQRTNHcEluLTBLcHZSRDNoQzRQLWtoLXVCZ0ZwbHdGdDE2LTBGWWxpY2NCS3ZLRDkyNmkzcEN1bjVtc3BENEZtSDByUzNwakNfOHFLMw?oc=5",
+          "published_at": "Wed, 02 Dec 2026 05:30:36 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDB1NGJ4d0NQY2w1NmY0TjBCMUJ4TDdubFoxMUJXRDdDQVpoa2VNUTJIcXlVeFNWc3F6cDNYR2Y3RmZEa2FGYk1pYTFNLUp1bTdxVmY0U1MzM3o2N2w1WWl6c0ZfVi1PMmgzV2JGaWlMYkdhbjE0TDJsbkMzc25YNkd0ZFJ3UjNkMlZpTGxn?oc=5",
+          "published_at": "Tue, 01 Dec 2026 22:21:42 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "【ドル/円、今夜の見通し】ドル/円、161円突破！今週の為替介入はナシ？本命の「Xデー」はFOMC・日銀前後か…＿2026/12/2 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rRFJSUHlhMDk2aWg3WlNSbFBSOWZ0eHpzOFhoOEJJSDVhb3h0bjJyS3dyUG4tMTE3cDJobXNMWldpOHA2NmdyTzUxMzRzSXRJU194XzhHSTgwMS1jYXpyeDgxWQ?oc=5",
+          "published_at": "Wed, 02 Dec 2026 07:27:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "植田・日銀総裁、利上げ「適切に判断」12月会合での決定に含み - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ubk1kNnp4cHZEOC1qaU8wN2tRY2s2OHRKNFMxSUF3REJqeEpha241clBIcVJ6MHlETUVTOU1PS2tJZVh3OFZMdFRSNlZiR2N5TlptUEJWRl9iMmhIcWdIRjVaejZjMWs?oc=5",
+          "published_at": "Mon, 30 Nov 2026 06:09:50 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "日銀が12月会合で利上げの公算大、物価2%程度の定着目指す－関係者 - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xZklEVGVfQ2NWdkx3bnFjVy1XWXpJQlhvMlhvOEFPczBBZ3M4dERyZVA0R3M1QjE3UlE3OUQ0M3dVck9rNGtfcm1paExvUk9tdFhvLVpaa1NVa1VhdVF2LWdRU2NscFdCMF91WElQbGFjY0FzRmFv?oc=5",
+          "published_at": "Tue, 01 Dec 2026 07:45:00 GMT",
+          "source_url": "https://www.bloomberg.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.1682265106792609,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.2906762014413,
+        "japan_risk": -0.08753858732667164,
+        "usd_rate_pressure": 0.16453021358521758
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

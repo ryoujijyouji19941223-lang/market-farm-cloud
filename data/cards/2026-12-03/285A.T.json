@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-03T03:08:13.379425+09:00",
+  "prediction_date": "2026-12-03",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-03T03:08:13.379425+09:00",
+  "market_data_through": "2026-12-01",
+  "reference_price": 9480.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.28286134790774836,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5997663659329397,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.3806784528055122,
+      "direction": "UP",
+      "day_change": -0.0016849199663016012,
+      "momentum5": 0.17998506348020915,
+      "trend": -0.03988592613717379,
+      "volatility": 1.4318609264875164
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "キオクシアHD株、前・後場で約定ペースに1.6倍の差 売買高のペースは拮抗 - QUICK Money World",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqTWU3MGVuZnJ3LUlrak41cnVURG1FZzBiRXAwdXlUT1ZVd2hxdFN1eTRRUHQ2QmxuNXM4bUJGNVVuZTY1LUpPWGJqbU9YY3JvMmJHQ2JB?oc=5",
+          "published_at": "Wed, 02 Dec 2026 08:05:00 GMT",
+          "source_url": "https://moneyworld.jp"
+        },
+        {
+          "title": "「20年かけて築いた1500万円」を失い借金800万円。キオクシア大暴落で「奇声をあげた」地獄の30分と、スキマバイトに明け暮れる現在（SPA!） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rdUNmdXJtVVhKRHF6RjJneEZMR0dVNjYteXpqbXlHM2ZGdTZXclpodURsOHdDcGtvZU1mWko1bjB0UEdZVnpmbGJiM09MdmxJRHRFMVZnTkhBOWplaDVRcnNfVzJqejBhVElLTnFHMGhLTUJiS0JFb1VkajktUUk?oc=5",
+          "published_at": "Wed, 02 Dec 2026 06:54:37 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "話題株ピックアップ【昼刊】：シンフォニア、トライアル、キオクシア - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBod0ZhTUtNdkMtM0g1NXc0Ujg0bkFWamxFejU1V3M5WjFzTFVvRXpRZHM1Y0JvbWlaa012c05RWXh1cTFfUS1JZXBfaklaenZjSC1xMU9LaS1rczFXVFR5Mw?oc=5",
+          "published_at": "Wed, 02 Dec 2026 02:42:13 GMT",
+          "source_url": "https://kabutan.jp"
+        },
+        {
+          "title": "キオクシアがカイ気配スタート、米半導体株高を追い風に２５日線を突き抜ける - みんかぶ",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qR1U5UktpWURpZ2Y4VHQzNzNaLWtTWmZIZEJBZDNmQ1N1SmhndjdPeml5WjVFTFZPQWV2OFMzQ3pNb2pLc0E?oc=5",
+          "published_at": "Wed, 02 Dec 2026 00:08:09 GMT",
+          "source_url": "https://minkabu.jp"
+        },
+        {
+          "title": "次のキオクシアは？｢究極の逆張り投資｣で大化け期待の18銘柄 - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5haUttZmQ0MFRXaFVoVk5FbzdyU1N4bVZiUVYxbEJjVFhGRERwNXdOdmVhZS1vV29YTDMxRkRXQUt0REhUdFhGUmlSb0p5d213VktLWDItaw?oc=5",
+          "published_at": "Tue, 01 Dec 2026 03:00:00 GMT",
+          "source_url": "https://shikiho.toyokeizai.net"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.2906762014413,
+        "japan_risk": -0.08753858732667164,
+        "usd_rate_pressure": 0.16453021358521758
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

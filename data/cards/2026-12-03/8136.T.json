@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-03T03:08:13.379425+09:00",
+  "prediction_date": "2026-12-03",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-03T03:08:13.379425+09:00",
+  "market_data_through": "2026-12-01",
+  "reference_price": 1020.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.3412721363166711,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.3543266076077237,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.466576671053928,
+      "direction": "DOWN",
+      "day_change": -0.005847953216374324,
+      "momentum5": 0.0014727540500736325,
+      "trend": -0.06394705337579909,
+      "volatility": 0.4498233441058074
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "【全国初】「行きたすぎる」サンリオの新ブランドが大阪に、ここ限定＆JO1との共同開発グッズなど…約2000点以上が集結 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VR2JaSHQyWkNUTHE1RVpHVmVKNTV5dndzVmg0aWxHRmhRZVNhTHVFQkRNYV9iZHBVSUwyV0Rwd0JsY2RCR05iVFZPR1VKRXBYbnlyRnhJU1JCVXdSeENzZl9yR1l1c19OSnFxUms3SHZjR0RjYzlwc20tblIxRUE?oc=5",
+          "published_at": "Tue, 01 Dec 2026 06:36:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "Happyくじ『Sanrio characters Holiday Collection 2026』 ｜商品情報 - ファミリーマート",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ENnNkNzdBcUtmc2tsTmliSndmaGRUTjNTUzVwcGpscnFwel9wbkdnU29jMHBQeFg0emt5WUlfRDdNTUtTWkJBSkZxNDJyZ1dtTGdfVU9Zc3BvR1Fnb1l6blEtNA?oc=5",
+          "published_at": "Mon, 30 Nov 2026 01:02:04 GMT",
+          "source_url": "https://www.family.co.jp"
+        },
+        {
+          "title": "堂島ロール×サンリオの新ブランドがオープン！ 大丸梅田店にキティやマイメロの限定スイーツが登場 - jocr.jp",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwNndxN2RPYURGMXQ0NDNhYUJYT0FRWVBKSjhhcHZZd2RDMFJsb1NJY0kwRlI1UUxKa2VpS0FhM3FIZjBBdV9EWExvZ0F4d3YtVWo0V2JR?oc=5",
+          "published_at": "Sat, 28 Nov 2026 08:20:10 GMT",
+          "source_url": "https://jocr.jp"
+        },
+        {
+          "title": "【サンリオ×アベイル】福袋2027は明日12/1先行販売！ もこもこひつじのキティやシナモンに「なにこれかわよ」の声 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85OXlFYWRzRVFEbUZRbDYxQXFwNllKS3liY19OVTRDR0kzdmdqVkpSVk5UU3dLRDRYc3YtNHlHX01rMTJmNG1uQjg3Tmt2N2UzSkRwQ3plN3NkYXY4ZlVBYU1aUQ?oc=5",
+          "published_at": "Mon, 30 Nov 2026 02:28:16 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "サンリオキャラクターズが水筒やペットボトルの持ち運びに大活躍♪ ハローキティ、ポチャッコ、こぎみゅんたちの2WAYボトルカバー全8種 - アニメ！アニメ！",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wbURXQi1ZMTEzN0U0WXNvWW5ReXZoTTZQbEt1SjgwU2UzZ0dmLTBuOFFBU25IWS0weWY3dXpNVWR5LUtpU2k3V0g2dDNTUTI5bHZKTUVhbFgxeHJYWFFsaTZ3?oc=5",
+          "published_at": "Wed, 02 Dec 2026 03:30:04 GMT",
+          "source_url": "https://animeanime.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.2906762014413,
+        "japan_risk": -0.08753858732667164,
+        "usd_rate_pressure": 0.16453021358521758
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

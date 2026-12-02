@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-03T03:08:13.379425+09:00",
+  "prediction_date": "2026-12-03",
+  "symbol": "6522.T",
+  "name": "アスタリスク",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-03T03:08:13.379425+09:00",
+  "market_data_through": "2026-12-01",
+  "reference_price": 629.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.23350194442417527,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.4172396115233387,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5715511949809012,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5853658536585366,
+    "heldout_signals": 41
+  },
+  "evidence": {
+    "price": {
+      "score": -0.3080910947414342,
+      "direction": "DOWN",
+      "day_change": 0.004792332268370503,
+      "momentum5": 0.0697278911564625,
+      "trend": -0.07466831224930592,
+      "volatility": 0.7679967271943173
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "(株)アスタリスク【6522】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwMkxkZUtHa2N5SjlGLUtpQjhndzZ2X19KUDNIa0lnS1BnM3RwUEJwbEJQZmh3UnBKUG9ENm94TF9vM0tpdE1WSkhKcWd5dGZkd2U4S251c2ttZ18yTjRJ?oc=5",
+          "published_at": "Tue, 01 Dec 2026 06:56:16 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "アスタリスク[6522]：内部統制報告書－第20期(2025/09/01－2026/08/31) (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWnI4WUNLX3ZrOFB0a08zbU83b1lRY3ZHOEEzSzl1RjlERlJRX2ZsRTR6NlhEUVl4c09qQVBGZDZhbnFURVRvU0lHcGhJU0dmeFV5NVhoSkRaRmxseGZ3TktEOVhtOW83V19uNQ?oc=5",
+          "published_at": "Thu, 26 Nov 2026 11:29:03 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "大手アパレル企業「株式会社ワールド」へRFIDリーダー『AsReader』を導入 - 株式会社アスタリスク",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DSGs3X2xPdTZka0cxOUdIQ2lDa1NsLUh0R0NJQ0hlc3Jmb0p3bHZSanNhbjFJX3oyLS04SWVmTThiYndpWnN5M2stTFU?oc=5",
+          "published_at": "Tue, 24 Feb 2026 08:00:00 GMT",
+          "source_url": "https://www.asx.co.jp"
+        },
+        {
+          "title": "札幌市 65歳以上の介護保険料を9年ぶり値上げへ 月額6522円に引き上げ方針 - HTB 北海道テレビ",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wSWdrekN1MnBIdVhTbEhsb2FLX3FGekVGWHdUTDlqX0RGWHBnSlpGVTFzWnZiUEk2V1hreDdaQXhkZGNjbnh2WUFXdDBYRERMVnByZ0p6M0JRQQ?oc=5",
+          "published_at": "Wed, 25 Nov 2026 08:17:00 GMT",
+          "source_url": "https://www.htb.co.jp"
+        },
+        {
+          "title": "札幌市、65歳以上の介護保険料値上げへ 749円増6522円 利用者増見込みで - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tblJfUzUtNGxzMDg0MkVlWFZtSExIanlmN21jbUNlcjRBWUE4MmhReEg3SDkxZnZLTVlnU3d5dmlDbXA2cjJwOHhCRzQybU4wU3AxaExDTXZqdw?oc=5",
+          "published_at": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.hokkaido-np.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.2906762014413,
+        "japan_risk": -0.08753858732667164,
+        "usd_rate_pressure": 0.16453021358521758
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
