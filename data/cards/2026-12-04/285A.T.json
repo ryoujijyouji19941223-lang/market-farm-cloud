@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-04T07:04:03.067156+09:00",
+  "prediction_date": "2026-12-04",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-04T07:04:03.067156+09:00",
+  "market_data_through": "2026-12-03",
+  "reference_price": 10370.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.6841393743105972,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.7267746025070632,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.970793197515584,
+      "direction": "UP",
+      "day_change": 0.07527996681874738,
+      "momentum5": 0.3359958773511982,
+      "trend": 0.09523891976751564,
+      "volatility": 1.3447605651776102
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "キオクシアなど日本企業、米ADRの活用検討 投資家層を拡大 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWGYwWUFWWFE0NlgwNm1NcUQwemtNajYwV0NIV0NZSkFPYnQ1TEZVSjhvYmw1SDdiNWJEQmFtSDQyZ0tvZldFMk5sWlo4cGt0Qjc1czRkUzFzMVdDZXB4M1lHR19jeTFRQmFHTg?oc=5",
+          "published_at": "Thu, 03 Dec 2026 06:54:21 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "【最高値から8割下落】キオクシアHD株の今後は 元手1000万円→利益12億円の億り人・公認会計士「年末はきついと思うが、大規模な自社株買いが現実になれば、株価反発の可能性」（マネーポストWEB） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vMXJhUzNqR1JlSnk1bG14RHpNS3phQXBKR1JVUnBDN1lXdGcwSDV2dlBXNXJnWnN3RzZQelcxckxRUzc4ckFVWmpmR1ZiaGotS2hKRVphcjNtT0lHelpnUmJFTkUwZ2xYVjZLSmZ5OUNUaTRSRjI3ajlqbGtEcDg?oc=5",
+          "published_at": "Wed, 02 Dec 2026 22:15:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "キオクシアが3位に返り咲き NANDメーカー世界ランキング：26年3Q、TrendForce調べ - EE Times Japan",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01SkxFcjEtUlc3b3kxV2tSTDNYNmp3NlJfQTl4d01pOVRRLUJFc1Vmc3ZMa0tFSVBFa2ZPZm4tU1lpcDRqazVtam9obHVxOTdmRXZkTDExM295VUdseDZtcTd4aHMyazBGVjVPMl80RQ?oc=5",
+          "published_at": "Thu, 03 Dec 2026 01:30:00 GMT",
+          "source_url": "https://eetimes.itmedia.co.jp"
+        },
+        {
+          "title": "キオクシアHD株、前・後場で約定ペースに1.6倍の差 売買高のペースは拮抗 - QUICK Money World",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqTWU3MGVuZnJ3LUlrak41cnVURG1FZzBiRXAwdXlUT1ZVd2hxdFN1eTRRUHQ2QmxuNXM4bUJGNVVuZTY1LUpPWGJqbU9YY3JvMmJHQ2JB?oc=5",
+          "published_at": "Wed, 02 Dec 2026 08:05:00 GMT",
+          "source_url": "https://moneyworld.jp"
+        },
+        {
+          "title": "話題株ピックアップ【昼刊】：シンフォニア、トライアル、キオクシア - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBod0ZhTUtNdkMtM0g1NXc0Ujg0bkFWamxFejU1V3M5WjFzTFVvRXpRZHM1Y0JvbWlaa012c05RWXh1cTFfUS1JZXBfaklaenZjSC1xMU9LaS1rczFXVFR5Mw?oc=5",
+          "published_at": "Wed, 02 Dec 2026 02:42:13 GMT",
+          "source_url": "https://kabutan.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.038838523154182125,
+        "japan_risk": -0.19054585567978033,
+        "usd_rate_pressure": 0.2281109452859993
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

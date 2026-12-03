@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-04T07:04:03.067156+09:00",
+  "prediction_date": "2026-12-04",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-04T07:04:03.067156+09:00",
+  "market_data_through": "2026-12-03",
+  "reference_price": 3759.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.09885022712253605,
+      "factor_agreement": 0.5,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.5152706970936026,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.0004557312816618715,
+      "direction": "NEUTRAL",
+      "day_change": 0.021606196494088792,
+      "momentum5": 0.06312572772486114,
+      "trend": -0.031619830276582106,
+      "volatility": 0.3373835316450946
+    },
+    "news": {
+      "score": 0.375,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "住宅ローン金利、三菱ＵＦＪと三井住友が変動型金利を引き上げ…年３・６２５％に（読売新聞オンライン） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmTUROZS1kTk5Nc1Z6QnZMMVhQNjJFUVkwS3JYYmJYS19kc1RvU0V0eTg3SG1rMlN0TXhUSjBSUTRTWDZ3cnZDVmh4R0RlR0J0amUzcmJ5T2s0S0I4eldQOVpqbHJncE1zQURvSUNYRDc4d2dDaGpob3kwWGVtbFE?oc=5",
+          "published_at": "Thu, 03 Dec 2026 12:05:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "冬の1年もの特別金利キャンペーン2026（円定期預金） - auじぶん銀行",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZZHlWM0tvcDBxVll2ZzJIQXhraURweWt6STdxNHJDSGxoZGFSUjRfT01Sbm5LbUpGcmFtbGJFNjhXS1YxeFVEbnBGcVg1NGdVTWpDUmtIQWhKTHdSLVBOQWtNREhCMWVoV0hlbElRcjJOZHBZMzdEUGJ3?oc=5",
+          "published_at": "Tue, 01 Dec 2026 01:01:46 GMT",
+          "source_url": "https://www.jibunbank.co.jp"
+        },
+        {
+          "title": "10年物国債の「表面利率」2.8%に引き下げ 市場金利の低下反映 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aX1pUUTVSVjgybkl2Y0xDOWg2Z1ZwZl9SNnY0S0FGTktVWk9jb1lCenoxb2ZOQkdSVmJMQTNURVpiRGROdmc5bk42eVNqT09PcXVqekliUjkyaktaU1JHR1pSbzhIMWM?oc=5",
+          "published_at": "Thu, 03 Dec 2026 09:45:43 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "日銀 利上げの障壁は消えつつある | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iOHVPWEgtX0E0TEZqYjRIQ1Bxb2wwNjRFc05rYkJBSmRZSTg0MU5aQkJLTG9fV1BGQ0lRN1BTVjJscElmc2Z5c28za19TZGNwdm4zUVpiUUpITVE?oc=5",
+          "published_at": "Thu, 03 Dec 2026 02:03:59 GMT",
+          "source_url": "https://www.dlri.co.jp"
+        },
+        {
+          "title": "これからの日本のために財政を考える - 財務省",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nSkI5OTBaaGxwZ2hzeWJQajZhdTV6Z1FuM2hWR180ZXdaMkhZWW5ydWxWSDhnQkdmOVpkckRDN2h0QlFTVFpic3d0UmVpQXYxbEMzUGlzSFJtUjBBalJEWXdMdnhGQnFOendLQTJlaHVzSll6NHdFM0xn?oc=5",
+          "published_at": "Wed, 02 Dec 2026 04:10:44 GMT",
+          "source_url": "https://www.mof.go.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.2319355323400399,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.038838523154182125,
+        "japan_risk": -0.19054585567978033,
+        "usd_rate_pressure": 0.2281109452859993
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

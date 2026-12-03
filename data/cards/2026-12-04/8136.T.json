@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-04T07:04:03.067156+09:00",
+  "prediction_date": "2026-12-04",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-04T07:04:03.067156+09:00",
+  "market_data_through": "2026-12-03",
+  "reference_price": 1037.5,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.3041719389641552,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.37162491796294644,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.41201755730022815,
+      "direction": "DOWN",
+      "day_change": 0.009732360097323589,
+      "momentum5": -0.009546539379474916,
+      "trend": -0.049981590574374235,
+      "volatility": 0.44429966418528
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "サンリオのHappyくじ、12月4日からファミマ・ローソン・ミニストップなどで発売 1回880円、特賞はクロミのぬいぐるみ - 共同通信PRワイヤー",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVm1HSVF5by1zODEzWm10UVAtMWdXeXpmRDAxTFNXUDBJdE9KSEhDaVlyRXdvREVYYXBmSHIybWtCZ3Bid1lWQ1Y4Y1Z6VXhCWU9ZZGI2dw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 08:04:29 GMT",
+          "source_url": "https://kyodonewsprwire.jp"
+        },
+        {
+          "title": "【全国初】「行きたすぎる」サンリオの新ブランドが大阪に、ここ限定＆JO1との共同開発グッズなど…約2000点以上が集結 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VR2JaSHQyWkNUTHE1RVpHVmVKNTV5dndzVmg0aWxHRmhRZVNhTHVFQkRNYV9iZHBVSUwyV0Rwd0JsY2RCR05iVFZPR1VKRXBYbnlyRnhJU1JCVXdSeENzZl9yR1l1c19OSnFxUms3SHZjR0RjYzlwc20tblIxRUE?oc=5",
+          "published_at": "Tue, 01 Dec 2026 06:36:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "キャンドゥ、平成レトロなサンリオキャラクターズのブラインドアイテム発売！ メモパッドやキーホルダーなど110円から - グルメ Watch",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Yc2FHZEwwTWZTZjVYRlhodHFLZGtoTGtiYk5BekxlbzlpTEpEdElZaklkZnpleXQ5dzZiXzlrb3ZaTEhFLUpqOXJEd1ZFSmNaaTM4Y25PVnJKSjV4dG5QZmtEZEVYMk80ckE?oc=5",
+          "published_at": "Thu, 03 Dec 2026 09:07:27 GMT",
+          "source_url": "https://gourmet.watch.impress.co.jp"
+        },
+        {
+          "title": "しまむら・アベイルで「サンリオキャラクターズ」グッズが12月5日発売！はなまるおばけ、バッドばつ丸らのアパレルや雑貨など豊富なデザイン - インサイド",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wcjdtNTJoR3lnV1VHQnJ5N0RqZnFaY2RDNks1NmRWdlRQbkZkblV6X0xTR28xNXZNdFVrY0FLN3d5X1FBYVMtUnlKTDJacVh1RWlBNWNkaVhzWGg2MktzUTI1Rmdqc2YyYkE?oc=5",
+          "published_at": "Fri, 27 Nov 2026 05:00:03 GMT",
+          "source_url": "https://www.inside-games.jp"
+        },
+        {
+          "title": "特別番組「Sanrio Games Party!」を12月17日（木）18時より配信！ - https://www.sanrio-games.jp/",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bnNycktrSDVmRDZ1MDhnVFAxaFFfMWhlQTBqQmVXc0xXdGY4OHI4WGJJSHpFcEt4R0NlT0VYZHdhRGRQamNZbDQ2LVEyQWc2V0dhTkJ3?oc=5",
+          "published_at": "Tue, 01 Dec 2026 09:07:06 GMT",
+          "source_url": "https://www.sanrio-games.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.038838523154182125,
+        "japan_risk": -0.19054585567978033,
+        "usd_rate_pressure": 0.2281109452859993
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-04T07:04:03.067156+09:00",
+  "prediction_date": "2026-12-04",
+  "symbol": "3656.T",
+  "name": "KLab",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-04T07:04:03.067156+09:00",
+  "market_data_through": "2026-12-03",
+  "reference_price": 125.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.043305586824099504,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.5022037465854287,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.574550983737459,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5869565217391305,
+    "heldout_signals": 46
+  },
+  "evidence": {
+    "price": {
+      "score": -0.02839056885896985,
+      "direction": "NEUTRAL",
+      "day_change": 0.05932203389830515,
+      "momentum5": 0.12612612612612617,
+      "trend": -0.06661283811061769,
+      "volatility": 0.6684763163543477
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開～ - KLab.Inc",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTVBjTVlWLVoxV2h6eVVNbUJYcWx5a21XdWxGR1VUbXpnVkNVMlNaZUxqMmFreTJHTGRmQWgxU3dKMno5eG5vT29xbTZRbTlicTQyTVlISDhtay1ISm1rRDhMcG41NUdQWVYxbzVxQ1RnVUk?oc=5",
+          "published_at": "Mon, 30 Nov 2026 01:15:31 GMT",
+          "source_url": "https://www.klab.com"
+        },
+        {
+          "title": "ＫＬａｂ[3656]：KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開～ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwT09EZFUzUWpOUmFyOUliZnY0ZVV6Y28wQWY2amxiOFU1dmhiZnJONXNSS015WEY3ZlJNOHVvTkdQXzRJWEpZWkQ4ck9QWlhwdkl2SGV3OE1yQ216LW9oT1NZWmZMcDVaMUE?oc=5",
+          "published_at": "Sun, 29 Nov 2026 23:30:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "KLab、2030年に4兆円規模のマイクロドラマ市場へAIアニメで参入―第1作「魔法泥棒ラン」のトレイラー公開 - GameBusiness.jp",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwY2IzVlk1UnVIbk5fU3VnVFFCbDZaaGlnZ2tKTE5SWnpoZExhWnpzWFI1X29oeTZKTTFYR29BRUpwM0FUM0dySkgwYnluQXQ3dElyVFM2Y29zWGxHd0NlQktDeWZsWWdI?oc=5",
+          "published_at": "Mon, 30 Nov 2026 10:13:00 GMT",
+          "source_url": "https://www.gamebusiness.jp"
+        },
+        {
+          "title": "KLab、AI生成縦型ショートアニメの制作・配信事業に参入 第1作『魔法泥棒ラン』のトレーラー動画を公開 - MEDIAMIXI",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHaDMySFZIWE1BMXdacEJrWEFLbnV5bGFzZ1RCdHRJS3NIdWx4R09ULUtTYnJrZnJzMkpuMzJUS0w1RTZ0SkRV?oc=5",
+          "published_at": "Mon, 30 Nov 2026 01:48:51 GMT",
+          "source_url": "https://mediamixi.jp"
+        },
+        {
+          "title": "KLab（3656）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLWTBoT2ZsMXZ1bm1nSEhNSkhNVUVOckw0WHNTTHRXTzVMUzREa1VaSW1XbWpEMjJjYzZhU3d6Mm5GYmVXS08xVVFIampqUlZ4ZjRlQ094RngyeTlpZ3c?oc=5",
+          "published_at": "Wed, 02 Dec 2026 19:32:17 GMT",
+          "source_url": "https://finance.limo.media"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.038838523154182125,
+        "japan_risk": -0.19054585567978033,
+        "usd_rate_pressure": 0.2281109452859993
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

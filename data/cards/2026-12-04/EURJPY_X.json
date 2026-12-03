@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-04T07:04:03.067156+09:00",
+  "prediction_date": "2026-12-04",
+  "symbol": "EURJPY=X",
+  "name": "ユーロ円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-04T07:04:03.067156+09:00",
+  "market_data_through": "2026-12-03",
+  "reference_price": 173.8719940185547,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.20267675951119105,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5603632622424289,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.06793195348862636,
+      "direction": "DOWN",
+      "day_change": -0.0035931376501119328,
+      "momentum5": -0.0044774978431565415,
+      "trend": -0.006265843592775711,
+      "volatility": 0.05541268286173602
+    },
+    "news": {
+      "score": 0.875,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀 利上げの障壁は消えつつある | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iOHVPWEgtX0E0TEZqYjRIQ1Bxb2wwNjRFc05rYkJBSmRZSTg0MU5aQkJLTG9fV1BGQ0lRN1BTVjJscElmc2Z5c28za19TZGNwdm4zUVpiUUpITVE?oc=5",
+          "published_at": "Thu, 03 Dec 2026 02:03:59 GMT",
+          "source_url": "https://www.dlri.co.jp"
+        },
+        {
+          "title": "【10分でわかる日銀 #5】FIREするための国債の見方 元日銀マンが解説 - 新潮QUE",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4weDI2TTdDcEJLQ3R1dHJhRWNOMUZYUTA0cnpiLTJSaVRnSmEzbkVFYzFOaUI0azRmWDAyM21DTS1lVXVtZ3BTenpRekE1WFFI?oc=5",
+          "published_at": "Thu, 03 Dec 2026 21:04:12 GMT",
+          "source_url": "https://que.dailyshincho.jp"
+        },
+        {
+          "title": "日銀が追加利上げの公算 1.5%に - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94cnlwU25GUS1Hb3gwMDlMX1FNQlFEaWljOHFzWmExT09wRGREb1NsYUM1aW1VcngtRmdmdmFmbTE3RDNUdUNTX1VQNWp3QjRa?oc=5",
+          "published_at": "Wed, 02 Dec 2026 22:41:57 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "日銀12月利上げへ最終盤、円安160円台が突きつける「物価2％定着」の宿題 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IcHRYTWZnMHptUkNfQ3psZUh6M0dnZ1NvTFlBTVpndmNlUnFMX1hMT29rOXRWUlY1Z1BQQjk4TWk2NTFpUkl0dDdUVjN4OUpfaFlqbzMzOFgtT3dheHJpcXJrX3NzeEZCUk9JOU1SVkxPWVll?oc=5",
+          "published_at": "Thu, 03 Dec 2026 06:27:00 GMT",
+          "source_url": "https://finance.biggo.jp"
+        },
+        {
+          "title": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDB1NGJ4d0NQY2w1NmY0TjBCMUJ4TDdubFoxMUJXRDdDQVpoa2VNUTJIcXlVeFNWc3F6cDNYR2Y3RmZEa2FGYk1pYTFNLUp1bTdxVmY0U1MzM3o2N2w1WWl6c0ZfVi1PMmgzV2JGaWlMYkdhbjE0TDJsbkMzc25YNkd0ZFJ3UjNkMlZpTGxn?oc=5",
+          "published_at": "Tue, 01 Dec 2026 22:21:42 GMT",
+          "source_url": "https://www.reuters.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.05155354092616729,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.038838523154182125,
+        "japan_risk": -0.19054585567978033,
+        "usd_rate_pressure": 0.2281109452859993
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

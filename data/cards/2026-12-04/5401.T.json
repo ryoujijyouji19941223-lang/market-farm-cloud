@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-04T07:04:03.067156+09:00",
+  "prediction_date": "2026-12-04",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-04T07:04:03.067156+09:00",
+  "market_data_through": "2026-12-03",
+  "reference_price": 693.7000122070312,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.1443690266547529,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5787421338006531,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.17701327449228366,
+      "direction": "UP",
+      "day_change": -0.0004322590676782978,
+      "momentum5": 0.020147076775046013,
+      "trend": 0.012288668755487064,
+      "volatility": 0.21885059197263493
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "［新連載］日本製鉄・橋本CEO 執念のUSスチール買収交渉で生きた「教養」 - 日経ビジネス電子版",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rVGk5bDBLRGVDZjVSYW9QTU9OSFF5WVZ4V2hiaHhPRUZVcFl2MXBRblNuTXY5anFaNzhfSWJ6QTM4Y0JZMGNUYUZ6ZG5VZ0Y5VVhBQnRUQ01LTVh3UmFMRnBYbkpBeDA?oc=5",
+          "published_at": "Thu, 03 Dec 2026 20:00:00 GMT",
+          "source_url": "https://business.nikkei.com"
+        },
+        {
+          "title": "日本製鉄釜石シーウェイブス、12月12日(土)マッチデースポンサー・マッチデータイトル・マッチデープログラム決定のお知らせ - ジャパンラグビーリーグワン",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xZ3A5VWxvSTBnc1Nydk1QZWxGWFc3QlVON01uYU5uak9Ddkh5cDgtSkEzWkx6eTkyQ2pVY3FsRGtQOVZNTFE?oc=5",
+          "published_at": "Thu, 03 Dec 2026 03:02:24 GMT",
+          "source_url": "https://league-one.jp"
+        },
+        {
+          "title": "日本製鉄、USスチールへの残りの投資来期に決める－米政府と約束履行 - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamVJZFFreUhTN1d2ZjVabTZQaUVLWnZvVmt0WnAwY0lhTWdfVGlacVVfMUhvZGM2eTByTkw5MXNXdW5SUlFJdGhGQmxzWnp2VkRxcUV2aTA5TFJNY0RDOExPZUUwTE1mVEd1aWFOZ1NsU2JBUFdsQUpMZlBxLUlJbVZyQ3pDbTY1dnNCaTJn?oc=5",
+          "published_at": "Thu, 03 Dec 2026 08:28:01 GMT",
+          "source_url": "https://www.bloomberg.com"
+        },
+        {
+          "title": "EU域内優遇、見直し期待 日本製鉄・今井社長 - 毎日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EdkR1NEZFNWRNXzdBX0ZfQS1fZWVFdTZoTGNqczFvSjRJSzBFMlJTeGgwSTFQRmsteVRWU0U0MVlLTGMwalZZZGROZnJ0cjNTemIxUXREM0JjOHFTbEFPaGxma3BJOC1Q?oc=5",
+          "published_at": "Thu, 03 Dec 2026 17:01:02 GMT",
+          "source_url": "https://mainichi.jp"
+        },
+        {
+          "title": "日本製鉄社長、EU法案の見直しに期待 域内産EV優遇巡り（毎日新聞） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80ZkpKTXJjM19LMjNvX0dfVEZaaXdXN3hrSk5aT0x6MHhzZzhIaE1kY0NTazlURlo3MHNfc0djbUJGV04wYTNPUm9VWlR1akE4Q3FHVktJUmVWZkhNNDhxaTZmOElTczNyc3E4S091aEFteXRqNE92dDFScWYyTG8?oc=5",
+          "published_at": "Thu, 03 Dec 2026 10:56:05 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.038838523154182125,
+        "japan_risk": -0.19054585567978033,
+        "usd_rate_pressure": 0.2281109452859993
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
