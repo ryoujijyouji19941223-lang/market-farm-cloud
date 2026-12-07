@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-07T13:10:58.211685+09:00",
+  "prediction_date": "2026-12-07",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-07T13:10:58.211685+09:00",
+  "market_data_through": "2026-12-07",
+  "reference_price": 10530.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.7515897270862321,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.7455036070339299,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.9050943929576569,
+      "direction": "UP",
+      "day_change": 0.08077594170173463,
+      "momentum5": 0.10888795282224084,
+      "trend": 0.13301877664388106,
+      "volatility": 1.250866112643844
+    },
+    "news": {
+      "score": 0.75,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "今朝の注目ニュース！ ★キオクシア、日本ハウスなどに注目！ - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBORDNFYUdIMEdzd3hlb3NZeG9wWmVwOU83dUJ3Rk4wczBPQThiR0REQmdfNkFSVTduNDc3YTF0VUdDRkpvNzM3NklKcDZyOFlGZEl5NG9QV2pPUGc1bnNSRg?oc=5",
+          "published_at": "Sun, 06 Dec 2026 22:30:00 GMT",
+          "source_url": "https://kabutan.jp"
+        },
+        {
+          "title": "キオクシア、目標株価の引き下げ相次ぐ 大規模自社株買いに注目も - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRThGLWJnNHlnWGI1dFhHOENUb0xRQTQ5QTN1TlRZaVhXR0dadlZPTlZiVXBFZ0luOWZxcUxqdldTTVJaNkgxOTRSdjRnUzYzN2VnMmswVkx6MmtrbDBaX0dnZXVybmg1V01JUg?oc=5",
+          "published_at": "Sun, 06 Dec 2026 20:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "キオクシアHDが大幅反発､2.2兆円上限の自己株買いを好感 - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rcjMyWEhUTHh0RkhzTUlVRVdUb0VOUW1UanVCaDRocnIzV1VIeEZMV3RxNWg2b1plSjJSSFNycG5ST1BJTnUyVk1vV2ZKTVg3TE5saGxucw?oc=5",
+          "published_at": "Mon, 07 Dec 2026 00:47:54 GMT",
+          "source_url": "https://shikiho.toyokeizai.net"
+        },
+        {
+          "title": "キオクシアHD株が大幅高、2.2兆円自社株買い－還元巡る懸念払拭の声 - Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1pLWFhYMXlrVXBQbGZQcERSUF9WbWxaTjRqdFRrdi1HYi1yV01fZFFhUzhuNFRWVzkyM0FqSm5aSXF1Xy0xRlJtbU92Q3BQN3o5TExZejVIOWpGU0NqV1FYVExHaFBvbFJIWXh5TXVycG1nWlNYbllaNUxBQ0tCWjByazN6eURwaHllZXpR?oc=5",
+          "published_at": "Mon, 07 Dec 2026 00:13:00 GMT",
+          "source_url": "https://www.bloomberg.com"
+        },
+        {
+          "title": "キオクシアＨＤ、発行済み株式の25.0％・2.2兆円上限に自社株買い - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVF1Y2ZhYUNQLW50RTh0WFI3QnZkVno4S0pVekRqc2t1UUVxX21ySHBLa1lYNHU0MHM1MGhqdWVQc3p4UlJ5cG9MZTRJcWxyOW41cDdaWFJVZHU2UTNPalhmM1pfekZoaF9HUWp4QzRNV1VTTVNBN25HNXpxTkFTM0VOTjBSdw?oc=5",
+          "published_at": "Fri, 04 Dec 2026 07:00:00 GMT",
+          "source_url": "https://www.reuters.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.05750359916683561,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.35939749479272254,
+        "oil_pressure": 0.11893198107873149,
+        "japan_risk": 0.010440228293304044,
+        "usd_rate_pressure": 0.08684885175151469
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

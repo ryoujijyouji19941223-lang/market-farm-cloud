@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-07T13:10:58.211685+09:00",
+  "prediction_date": "2026-12-07",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-07T13:10:58.211685+09:00",
+  "market_data_through": "2026-12-07",
+  "reference_price": 1019.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.2127980372194496,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.3977253368248625,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.30025367256532975,
+      "direction": "DOWN",
+      "day_change": -0.0024473813020068347,
+      "momentum5": -0.006822612085769952,
+      "trend": -0.03531349253029059,
+      "volatility": 0.3512901335248228
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "キャンドゥ、サンリオのレトロかわいい「アクリルマーカーチャーム」など発売！ 開けるまで楽しいブラインド商品で（クランクイン！） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zN2s2czcxVFB6V3hGaUR5UkZjUy1CODZrTVB2ckEzQWNHNnoyajNhb1hkQkYtYXMxeWhKNGpuWExmRk9EY2lnOFdnN1hJY0dOQk9OeEJqTEYwZjZFSE5aRjFLYTNpYU54aHFoZ0tfNml4bl9fVzFPSDVVXzJWLW8?oc=5",
+          "published_at": "Mon, 07 Dec 2026 01:20:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "サンリオのHappyくじ、12月4日からファミマ・ローソン・ミニストップなどで発売 1回880円、特賞はクロミのぬいぐるみ - 共同通信PRワイヤー",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVm1HSVF5by1zODEzWm10UVAtMWdXeXpmRDAxTFNXUDBJdE9KSEhDaVlyRXdvREVYYXBmSHIybWtCZ3Bid1lWQ1Y4Y1Z6VXhCWU9ZZGI2dw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 08:04:29 GMT",
+          "source_url": "https://kyodonewsprwire.jp"
+        },
+        {
+          "title": "全国初となるカフェブースを併設した「サンリオハウス」が、名古屋パルコ西館に10月29日誕生！ - ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pZmJoeE9zTVBmNzEzUTZwSXpkR0ZIbVE4WWs5OFNSdTRxWVI2X1N3NFFaUDFRVWlKbWRYODRNaHlsR0ZsTFdhVGdLMEc2VmxqRmVvSXJn0gFbQVVfeXFMTlg0bkdOS1A1RVllZDNBODVreGNybGVScE5aeDFDNEJrdUVEbWhLWWRRaC0yQTlBMjFNZEdkWXRVa2xHMnZ5dDk0b0c3WjVKamJjNGVJdHFmdEdUMA?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.walkerplus.com"
+        },
+        {
+          "title": "しまむら・アベイルで「サンリオキャラクターズ」グッズが発売！はなまるおばけ、バッドばつ丸らのアパレルや雑貨など豊富なデザイン - インサイド",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wcXI1NkpjZUNSbk9KeXhSanFtNFJmakZJTVNFakUtcGoxdzdkOEU5SHpIaThUUVZSMTdLalhPS1l3MVZkUDBfaF90Wm9FMjljU0ZzSXRjNEVqQldrMTJ0Wms3ZTRLMFNFYmc?oc=5",
+          "published_at": "Fri, 04 Dec 2026 22:45:02 GMT",
+          "source_url": "https://www.inside-games.jp"
+        },
+        {
+          "title": "キャンドゥ、サンリオのレトロかわいい「アクリルマーカーチャーム」など発売！ 開けるまで楽しいブラインド商品で - クランクイン！",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5WGRUcVhOUlJGTGdET2VPUjU5Nk9lS0NVQms2SF9NY2t4cDhnS0g2dHU1Y3I0Rk02SklQM0w4ellhVjlmNUxmWVlITEwtZTJPZUIxWg?oc=5",
+          "published_at": "Mon, 07 Dec 2026 01:20:00 GMT",
+          "source_url": "https://www.crank-in.net"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.05750359916683561,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.35939749479272254,
+        "oil_pressure": 0.11893198107873149,
+        "japan_risk": 0.010440228293304044,
+        "usd_rate_pressure": 0.08684885175151469
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

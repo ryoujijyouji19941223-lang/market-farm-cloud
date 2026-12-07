@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-07T13:10:58.211685+09:00",
+  "prediction_date": "2026-12-07",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-07T13:10:58.211685+09:00",
+  "market_data_through": "2026-12-07",
+  "reference_price": 160.8679962158203,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.16485775964404029,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5896907422451126,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.07934965855891075,
+      "direction": "UP",
+      "day_change": -0.0004163254965660057,
+      "momentum5": 0.008191171646907858,
+      "trend": 0.005844017773954713,
+      "volatility": 0.04387201634062156
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "トランプ氏 FRBに大幅利下げ要求 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvb3k3U19BaVZPRGc0UVpQTlZ3OEJaQ0RvMXp4ekNOUllTVm9EeS1SazVZWFdMQ2VTbm5ITkw4RWZHNFR6dzlKUU55MXFGbXJC?oc=5",
+          "published_at": "Sun, 06 Dec 2026 23:44:26 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "【ドル円見通し総まとめ】2027年は円安加速か、円高転換か？3人のプロの相場観を徹底比較 2026年12月7日 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4XzJRQUwzR3BPSUVyVmFLN3Q2NWV3RG9HSTZHY2dxeWF0V3M4T2RZWjJOLVJ0M0hIRDVmd3lZekhZOVA2UldBRG5yMEpLTUl5bFV0UV9lVG1fSkstQzVWRl9lQQ?oc=5",
+          "published_at": "Mon, 07 Dec 2026 02:00:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "日銀、基調インフレ2%到達と判断 野村證券は12月追加利上げのメインシナリオ維持 野村證券・森田京平 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QWF9CWlVUME14Z3VLNmtJOHRoVkQ1c3RtSEtpQ3ppQzRqMDlFQUN3VFQwYmVyenZzWWxZaV9KZkVfMnRKS2tXV0FwZFdsdmVTNmVlclNhTXZMTW5XTFhr?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目 - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkVjhVc2FUeWxOYktFSFh4SExNMEFnb3JqVnk2X0lyRy1YNi03ZUJjZFRWb0NST1RTSlhrT1FqZkwxcEpaeXE5VTlYZXhsbElKSFFEU185OHBXT2F4dkxV?oc=5",
+          "published_at": "Sun, 06 Dec 2026 20:43:46 GMT",
+          "source_url": "https://news.web.nhk"
+        },
+        {
+          "title": "日銀 利上げの障壁は消えつつある | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iOHVPWEgtX0E0TEZqYjRIQ1Bxb2wwNjRFc05rYkJBSmRZSTg0MU5aQkJLTG9fV1BGQ0lRN1BTVjJscElmc2Z5c28za19TZGNwdm4zUVpiUUpITVE?oc=5",
+          "published_at": "Thu, 03 Dec 2026 02:03:59 GMT",
+          "source_url": "https://www.dlri.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.03099994549320638,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": -0.35939749479272254,
+        "oil_pressure": 0.11893198107873149,
+        "japan_risk": 0.010440228293304044,
+        "usd_rate_pressure": 0.08684885175151469
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

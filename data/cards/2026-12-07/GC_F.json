@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-07T13:10:58.211685+09:00",
+  "prediction_date": "2026-12-07",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-07T13:10:58.211685+09:00",
+  "market_data_through": "2026-12-07",
+  "reference_price": 3793.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.22864114168076421,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.606763849243385,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.06769910433853045,
+      "direction": "UP",
+      "day_change": 0.0025638863020869262,
+      "momentum5": 0.03469909691679396,
+      "trend": -0.008874196563970482,
+      "volatility": 0.33820090767783895
+    },
+    "news": {
+      "score": 1.0,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日本の10年国債金利、上昇局面終了の可能性 FRB利上げの効果確認で日銀の追随大幅利上げリスク後退 野村證券・宍戸知暁 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMWEgxVk5faC1EYklKM1VHZVhSeFRwTUJkQjAwTm9wRzhHbHYxa3Q5Tm5WdTlJVEhJYndIT2M1TldvM0NRSVRnTzhNUFhKNk8tRWp2YlNlT3FBTUZ2UVB3?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目 - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkVjhVc2FUeWxOYktFSFh4SExNMEFnb3JqVnk2X0lyRy1YNi03ZUJjZFRWb0NST1RTSlhrT1FqZkwxcEpaeXE5VTlYZXhsbElKSFFEU185OHBXT2F4dkxV?oc=5",
+          "published_at": "Sun, 06 Dec 2026 20:43:46 GMT",
+          "source_url": "https://news.web.nhk"
+        },
+        {
+          "title": "県内企業の半数「金利上昇はマイナスの影響大きい」 支払利息の増加が79.7％と最多 岩手（IBC岩手放送） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6d2dpZmVNNzNwZVpXOUg0MlRLQjRtRElKY2pGVmFUN2tXTGRpYlh5X1U2bS1fOUZBa0JlWVk0d0U4eWZ2UGh1N1FXV2RfQVJycEZucTFWQkx1Y3VKSENjZC1JWjlVclh5aWNCNFJhSDNMUTE1SjRqWEVHWk1iak0?oc=5",
+          "published_at": "Mon, 07 Dec 2026 01:41:12 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "県内企業の半数「金利上昇はマイナスの影響大きい」 支払利息の増加が79.7%と最多 岩手 - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZSUc0anRmRWtIYlJXdFEyaER3Q3dPWnJZRUs5OXJXOXFxbHo1a3VzUUh6aFQ1VFVtc3QwVVJKa1dnMHd0STJsVVFmX2ktUUUwXzF3dTZBMnRZQQ?oc=5",
+          "published_at": "Mon, 07 Dec 2026 01:40:00 GMT",
+          "source_url": "https://newsdig.tbs.co.jp"
+        },
+        {
+          "title": "「奨学金」金利上昇で影響は? 進学諦めないための“選択肢”も - NHK",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Qi1DWjR0MWVJY0hCTEZ6S01NSnBMLWZHS0VGdXM3U1gwV0RWaFBXYVZtWUdmdVBsVFQ0bEZ6dVB3UXc1U1FjMGNERHdoRHlGcUFLY0lkSVdHTnlyNkxKeGxOOFpYQUk?oc=5",
+          "published_at": "Wed, 02 Dec 2026 09:22:17 GMT",
+          "source_url": "https://www.nhk.or.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.08403833820375657,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -0.35939749479272254,
+        "oil_pressure": 0.11893198107873149,
+        "japan_risk": 0.010440228293304044,
+        "usd_rate_pressure": 0.08684885175151469
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-07T13:10:58.211685+09:00",
+  "prediction_date": "2026-12-07",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-07T13:10:58.211685+09:00",
+  "market_data_through": "2026-12-07",
+  "reference_price": 698.7999877929688,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.04559757278613802,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.5250576555586393,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.054370636633989236,
+      "direction": "UP",
+      "day_change": 0.022085674003710754,
+      "momentum5": -0.0010007322473641889,
+      "trend": 0.007303404633016486,
+      "volatility": 0.22882954129372401
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "日本製鉄が研究開発拠点の名称変更。来年4月から、「グローバル」前面に（鉄鋼新聞） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvZlFoS2lGdElEanM3TGxOLXhUeC1hekhwaWFkVEVXWHNxc3FxdGFPb2ZPdUo0QVhPZlZlS2w5ckx3QjdQRlBJV0FsZF93aWhQUm5yNkVxT2dkTlBPbjNUalVyeTRaRmVJWEVqVnhMTTUtNmFfYUpYWjQ0YW02VzA?oc=5",
+          "published_at": "Sun, 06 Dec 2026 21:02:20 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄 研究開発組織を「NIPPON STEEL Global R&D」に一新 ～グループ・グローバルでの研究開発を加速～ - Digital PR Platform",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44ay1jWWVBRUVDZnd1NURLZHJ5YkpSc2gxcnFockVmeWVNX09QaEN0UUozbTF1ZEN4Rml0bnBHeTJndkk?oc=5",
+          "published_at": "Fri, 04 Dec 2026 01:30:08 GMT",
+          "source_url": "https://digitalpr.jp"
+        },
+        {
+          "title": "【無料公開】日本製鉄グループ再編の「守りと攻めが混在」する裏事情、子会社の吸収合併で“重役の天下り先”は減少 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WN0tpNHVaaTNweFJ6YlFEdVB5ZGlwbFhoTEtPMjBRRzhidlREamdLNGZXM2ZJUWJlRzJ0Umlqc2ppQm9VQkcwQ2V1bk4?oc=5",
+          "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "日本製鉄釜石シーウェイブス、12月12日(土)マッチデースポンサー・マッチデータイトル・マッチデープログラム決定のお知らせ - ジャパンラグビーリーグワン",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xZ3A5VWxvSTBnc1Nydk1QZWxGWFc3QlVON01uYU5uak9Ddkh5cDgtSkEzWkx6eTkyQ2pVY3FsRGtQOVZNTFE?oc=5",
+          "published_at": "Thu, 03 Dec 2026 03:02:24 GMT",
+          "source_url": "https://league-one.jp"
+        },
+        {
+          "title": "日本製鉄 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLWU3cDJ0RFJKVG55RDFDVEFkWFUtajFkcHZ3QXlxYVBpQlJibElNWXE5THBuMjNuRXBVa2dMWFdqcWRDWVJQS19scE02V2prZGUtd1pYb1d4bklEdWtweE1aMzZCcWxGQmZuMVRwamszeFlWNjctd194UE9zSlFLN0lOZFc1RktzNld2TXZGTzRLMzIxWEFZdW4tRnZ2Qms2QlIzanZTQWd4eHJoZjZjZm5FWDl3a3AydjhFS0dGeGtvdzJKZDJzQUJqcE4?oc=5",
+          "published_at": "Fri, 04 Dec 2026 06:30:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.05750359916683561,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.35939749479272254,
+        "oil_pressure": 0.11893198107873149,
+        "japan_risk": 0.010440228293304044,
+        "usd_rate_pressure": 0.08684885175151469
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

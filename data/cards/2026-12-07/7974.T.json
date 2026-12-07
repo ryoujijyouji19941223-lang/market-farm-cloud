@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-07T13:10:58.211685+09:00",
+  "prediction_date": "2026-12-07",
+  "symbol": "7974.T",
+  "name": "任天堂",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-07T13:10:58.211685+09:00",
+  "market_data_through": "2026-12-07",
+  "reference_price": 8528.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.23656912319348725,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.38734087867560096,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.33521115193891454,
+      "direction": "DOWN",
+      "day_change": -0.01307719014003006,
+      "momentum5": -0.05096817271310927,
+      "trend": -0.018101867146648964,
+      "volatility": 0.39209409860776634
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Nintendo Switch 2 で新たな狩猟の世界へ。『モンスターハンターワイルズ』が本日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMkpyYkJwOUNsY0xBcDN6MGVSejQzdTNxazFUaXFUYXNjQ1BpRktDX3dwa2ZkU0pURHV3cmc2cHNRWTlXaGY3NjMxUHdKMURkTWlSRkxqRzdpVzh6R3p0ZDZQZXVqZ2plNjlsS0JadjJHYkpiVXZzd2xELWdqdUY3VmN1QWl4UQ?oc=5",
+          "published_at": "Fri, 04 Dec 2026 01:06:00 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『星のカービィ ワールドビヨンド』を2027年3月4日に発売。カービィデザインのJoy-Con 2 も同日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXVXWFpzS2N4OVd3Q2Q4YmpkS2hfb0VoamQ1cU1kdERQa0wyTEtReUZHWkxLOS1WVm9jWFE1X1JwaW5EUWhscjNReUZoUVpTNTQyOFo4RlFjUFVCeEFYbGJUbXFLXzRydE9zLVZEaDhKaldnY0JZUUhldmg0VTdaaU8zd1dSQQ?oc=5",
+          "published_at": "Wed, 02 Dec 2026 01:16:01 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『ピクロスS』が11月30日から期間限定で遊び放題。Nintendo Switch Online加入者限定イベント「いっせいトライアル」開催。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFp6VFowdHd4WnpqRl9xalBUTWZXZlo4RFBUSTdIQk9pdTk4QnlLcG80X0hjZWhSNkUtdko5YzRBTFFsNjBYUHQwVUY5azlZaXJ3LVRZYzY0eE43N3JWSVNRZmpaZy1CQ1JYQUV4aGhBN0Y3cUlkaTY2Z2NLcV91cWwwM0xvdw?oc=5",
+          "published_at": "Fri, 27 Nov 2026 01:07:10 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『ゼノブレイド3 Nintendo Switch 2 Edition』のパッケージ版 / ダウンロード版 / アップグレードパスともに、本日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDNCQU1KVEN5ZE5tUndOVVpIR1pDUE9CaFIxcjRUZUJCY0xGR28wdTFnellmLTNBYXRfUXBHeTRaTGlWM2k2cDU5ZXJlamxvM2dPaEVBZGg1enJWNFB4M1BSSGhOakxLZ1BnU2VFZzJXODRfQ3UweUdtbnlrNlc3WnZMTHAzZw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 01:11:51 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『カラオケJOYSOUND for Nintendo Switch』のNintendo Switch 2 向け無料アップデートを本日より配信。本体の内蔵マイクで、別売のマイクがなくてもカラオケが楽しめる。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZGZCdThydUVmN1MxVG1fZHozdkFvNGxqbHpSQ0g4NzZHSkNxM1NnVHFRWk10eTFQNmVDMEZ4NG5HODRaeU1FMlhqMFRLUEZWNjhGcFZiZzN1MEhaTXVUc25tSUxPcV9FUXNOb3B6S0sxa05tdUIwSkFLOFA4M3RNUTBsYnpfQQ?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.nintendo.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.05750359916683561,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.35939749479272254,
+        "oil_pressure": 0.11893198107873149,
+        "japan_risk": 0.010440228293304044,
+        "usd_rate_pressure": 0.08684885175151469
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
