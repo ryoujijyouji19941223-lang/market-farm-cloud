@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-08T17:07:44.970808+09:00",
+  "prediction_date": "2026-12-08",
+  "symbol": "CHFJPY=X",
+  "name": "スイスフラン円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-08T17:07:44.970808+09:00",
+  "market_data_through": "2026-12-08",
+  "reference_price": 187.9669952392578,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.16904730722253686,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.5304471289656243,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.08354434796772049,
+      "direction": "DOWN",
+      "day_change": -0.0017367048199858903,
+      "momentum5": -0.008879498281755938,
+      "trend": -0.006027692903962656,
+      "volatility": 0.051325652057426834
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、12月会合で1.5％へ利上げの公算 政府も容認姿勢＝関係筋 | ロイター - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QZDFSY0czX0ZQd3RTZEdhSXJPb2pzZXVTOS1nbmJCckNoOTFZVjR0bU5JTEZVckdrVm83cmVoRXV0ejBCLU8wNlNTaF9lZ2ZuckF4ZDREZHpXbVZiRGZWMGlqeXI2ZWpZZEV6emtkUDJVd011Mk85c1o2eDExUQ?oc=5",
+          "published_at": "Mon, 07 Dec 2026 07:55:00 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "【通貨別まとめと見通し】スイスフラン円：189円割れから一段安へ、SNB据え置き観測とFOMCを控え188円割れを試す弱含みの展開 先週から週明け（11月30 - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ba3V2UWU2Tjdlc19GNkF1V01va18tby1Ua2VxMlRXUDVBRHg0aFhwb1VUQUpwLTdOUGEwT3NRdXlRZFU0amFvZQ?oc=5",
+          "published_at": "Tue, 08 Dec 2026 02:40:43 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        },
+        {
+          "title": "日銀がETFの売却加速も影響は軽微 日本株の緩やかな上昇基調は継続 野村證券ストラテジストが解説 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3WkxJWjZvMnRVQ3RwcE1XQTdfcDhScFlQT3djYkJrZnBWVXhJdmRyMkpjU0k5Z3pPYVUxR004d2R4ZzRsRi1ScWlOLW9Ga2ozRVJLa0tzd0ZTdVpCOWpv?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "日銀短観（12月調査）予測～大企業製造業の業況判断DIは3ポイント上昇の27と予想、企業の物価見通しに注目 - ニッセイ基礎研究所",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjSU5pS2NITDJNaFJ1Z2NUNWZRUkdNWmhrUDFrd2hrbTRlQVhYRHVOMEk3MUkxbTdZMVBsaFNhNkJac2ZCSDd6SXlWc2V2dm1pSzhwUHhkdzZtVldVNWNqQWtnbDZTeTNBWGh3dVd0Z9IBf0FVX3lxTE8zRmttZEFkMFo0cUNacnJVaWRoMHB2dS1BWHdYWjRSekwxQ3NkUWhLWkNxQnRYWVRHMWRJZ2lrMUVFNm5NalBZZjZzdF95aFRrZUo5Rm9BQXR5a3FxWmlMcFA3c20ySUlhY2pfVGlKV0h5ZEVIcU9lZXpNX1FlY1k?oc=5",
+          "published_at": "Tue, 08 Dec 2026 00:19:00 GMT",
+          "source_url": "https://www.nli-research.co.jp"
+        },
+        {
+          "title": "外為：スイスフラン、188円05銭前後とフラン安・円高で推移 - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQT3ZtX2JSd2kxTEtGS1RlR0JzYm0wcm85X0RlRk95ck40cThfZXhveERjMHhNZnJvYnNmQkR4bGtJaFpNd2RiWFpTYTN2ODY0ZEE?oc=5",
+          "published_at": "Tue, 08 Dec 2026 04:31:04 GMT",
+          "source_url": "https://s.kabutan.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.03991433736324597,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.270067210120996,
+        "oil_pressure": -0.24823520042324132,
+        "japan_risk": 0.017074903026309207,
+        "usd_rate_pressure": 0.06592832512226776
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

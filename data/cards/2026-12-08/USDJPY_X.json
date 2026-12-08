@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-08T17:07:44.970808+09:00",
+  "prediction_date": "2026-12-08",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-08T17:07:44.970808+09:00",
+  "market_data_through": "2026-12-08",
+  "reference_price": 160.50100708007812,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.1770234984015844,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5945099135904286,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.07055236047686854,
+      "direction": "UP",
+      "day_change": -0.0014868632880326027,
+      "momentum5": 0.005576148828337679,
+      "trend": 0.006045647167188584,
+      "volatility": 0.04390595135125383
+    },
+    "news": {
+      "score": 0.75,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、12月会合で1.5％へ利上げの公算 政府も容認姿勢＝関係筋 | ロイター - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QZDFSY0czX0ZQd3RTZEdhSXJPb2pzZXVTOS1nbmJCckNoOTFZVjR0bU5JTEZVckdrVm83cmVoRXV0ejBCLU8wNlNTaF9lZ2ZuckF4ZDREZHpXbVZiRGZWMGlqeXI2ZWpZZEV6emtkUDJVd011Mk85c1o2eDExUQ?oc=5",
+          "published_at": "Mon, 07 Dec 2026 07:55:00 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "【ドル/円、今夜の見通し】ドル/円、160円割れの可能性は？FOMC開幕で様子見ムードか＿2026/12/8 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hcUNabDNlR2xReWQ2Rm9pMUYzckN6RWtvOUE3eXBrTlhvLUcyYlQ5MTJsa2l1MktJMEZlXzI1RXpsZDlfNFVzUU9oNW43RVZFZjFUdVlxakFHb3E0VDFrSFF4OA?oc=5",
+          "published_at": "Tue, 08 Dec 2026 07:36:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "ドル円はドル高円安がやや優勢＝東京為替概況 - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tTm90T3ZPN0lCUXA0aTNPRmRoQTQwbFJ3TUh1NHlYbXpnQXpOaFE4aU1BWEJULWIwTDNocFZiam0wbGl2dUdHaw?oc=5",
+          "published_at": "Tue, 08 Dec 2026 06:36:43 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        },
+        {
+          "title": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwY0Q3T0lSemxfX1Y3MVZ6U0o5czNMVld1QW1hT2pjZ1hqYWw1M1pVRW9uN0x5dFNXRjl2SXVwcVB4bnZibGRCYkVVU0pWZ2xvRC16OGxKRHktRjdBajFZ?oc=5",
+          "published_at": "Fri, 04 Dec 2026 05:30:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回（共同通信） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdVl5YTJzOEVBQTNJMk9YcW9sdk1DbFFobmswcVFzWlhVNlhhZUFiVWszbmNyaTFocEhxTzNiTGVZMmNtcVRfb2hqLXY3RDdJZ05ZMTh4ZERkNnBMN0d3Si15dVFodTJtZzNvODZXVHVaR0JOSlVuN2dtQ1R2LU0?oc=5",
+          "published_at": "Sun, 06 Dec 2026 06:33:05 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.010319288515425224,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.270067210120996,
+        "oil_pressure": -0.24823520042324132,
+        "japan_risk": 0.017074903026309207,
+        "usd_rate_pressure": 0.06592832512226776
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

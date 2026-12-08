@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-08T17:07:44.970808+09:00",
+  "prediction_date": "2026-12-08",
+  "symbol": "7974.T",
+  "name": "任天堂",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-08T17:07:44.970808+09:00",
+  "market_data_through": "2026-12-08",
+  "reference_price": 8401.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.23215567650224123,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.3791842426165876,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.3318736227343196,
+      "direction": "DOWN",
+      "day_change": -0.010366356461302906,
+      "momentum5": -0.03647207248537676,
+      "trend": -0.02488050285766441,
+      "volatility": 0.34918530664266895
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "任天堂、「Nintendo Music 2026 今年の振り返り」を公開 「今年も作業用BGMにお世話になりました」「気付けば手が止まってる」 - ASCII.jp",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3Rm1QOHhpYlNCMVduSUF4dmFtTFBYLTJNUEp6OGpXdmdhdGFnZzFEMEQtclpaQUpHX3JjMTRkVlNOZkFlNG4tVFphWFRLTGJ5WHR6eg?oc=5",
+          "published_at": "Tue, 08 Dec 2026 03:00:00 GMT",
+          "source_url": "https://ascii.jp"
+        },
+        {
+          "title": "『星のカービィ ワールドビヨンド』を2027年3月4日に発売。カービィデザインのJoy-Con 2 も同日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXVXWFpzS2N4OVd3Q2Q4YmpkS2hfb0VoamQ1cU1kdERQa0wyTEtReUZHWkxLOS1WVm9jWFE1X1JwaW5EUWhscjNReUZoUVpTNTQyOFo4RlFjUFVCeEFYbGJUbXFLXzRydE9zLVZEaDhKaldnY0JZUUhldmg0VTdaaU8zd1dSQQ?oc=5",
+          "published_at": "Tue, 01 Dec 2026 21:43:29 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "Nintendo Switch 2 で新たな狩猟の世界へ。『モンスターハンターワイルズ』が本日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMkpyYkJwOUNsY0xBcDN6MGVSejQzdTNxazFUaXFUYXNjQ1BpRktDX3dwa2ZkU0pURHV3cmc2cHNRWTlXaGY3NjMxUHdKMURkTWlSRkxqRzdpVzh6R3p0ZDZQZXVqZ2plNjlsS0JadjJHYkpiVXZzd2xELWdqdUY3VmN1QWl4UQ?oc=5",
+          "published_at": "Thu, 03 Dec 2026 10:30:27 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『カラオケJOYSOUND for Nintendo Switch』のNintendo Switch 2 向け無料アップデートを本日より配信。本体の内蔵マイクで、別売のマイクがなくてもカラオケが楽しめる。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZGZCdThydUVmN1MxVG1fZHozdkFvNGxqbHpSQ0g4NzZHSkNxM1NnVHFRWk10eTFQNmVDMEZ4NG5HODRaeU1FMlhqMFRLUEZWNjhGcFZiZzN1MEhaTXVUc25tSUxPcV9FUXNOb3B6S0sxa05tdUIwSkFLOFA4M3RNUTBsYnpfQQ?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『ゼノブレイド3 Nintendo Switch 2 Edition』のパッケージ版 / ダウンロード版 / アップグレードパスともに、本日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDNCQU1KVEN5ZE5tUndOVVpIR1pDUE9CaFIxcjRUZUJCY0xGR28wdTFnellmLTNBYXRfUXBHeTRaTGlWM2k2cDU5ZXJlamxvM2dPaEVBZGg1enJWNFB4M1BSSGhOakxLZ1BnU2VFZzJXODRfQ3UweUdtbnlrNlc3WnZMTHAzZw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 01:11:51 GMT",
+          "source_url": "https://www.nintendo.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.04321075361935936,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.270067210120996,
+        "oil_pressure": -0.24823520042324132,
+        "japan_risk": 0.017074903026309207,
+        "usd_rate_pressure": 0.06592832512226776
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

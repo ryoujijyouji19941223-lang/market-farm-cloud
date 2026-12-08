@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-08T17:07:44.970808+09:00",
+  "prediction_date": "2026-12-08",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-08T17:07:44.970808+09:00",
+  "market_data_through": "2026-12-08",
+  "reference_price": 1000.5,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.22212153698569767,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.38363332464438027,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.3171175352099908,
+      "direction": "DOWN",
+      "day_change": -0.016707616707616668,
+      "momentum5": -0.019117647058823573,
+      "trend": -0.03149606299212593,
+      "volatility": 0.3348520804433816
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "【サンリオ】コンビニ先行販売のサンリオ新食玩を開封レポ！ふわふわの感触に癒されます！（jsc） - エキスパート - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc193Ti13WFJvZVJhZWJQZE52bU5oM2E4aDBRTmZSR0dONVkxZUNpMDRpVVJHTUJLNTlWbmdDRTdWWkVmeVdvcXNmZjJ4a2tTTk1TU3FybmI2OFV3R293cVFxendQN3ZzSWxRdEE4TjZEcmRvejMyQU1DME5EMy1mQ0VUWXNRbXRL?oc=5",
+          "published_at": "Mon, 07 Dec 2026 11:25:19 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "Gメッセ群馬で、年末年始に過去最大規模のサンリオキャラクターフェス！フォトスポットやキャラクターグリーティング - au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xWDdycnJhSVhIS2ZpV3I5Z1luLVk2c01mYmc4bXpiT2IwYUFMS3JQMEVleG9yOXNXTHl5ck1pYlJyeXg5bGRmT0pfOWJtengtenZaLW5yMmtoVDNMV0JoZEZNNG1DaHlncm9qazZB?oc=5",
+          "published_at": "Tue, 08 Dec 2026 04:56:20 GMT",
+          "source_url": "https://article.auone.jp"
+        },
+        {
+          "title": "サンリオのHappyくじ、12月4日からファミマ・ローソン・ミニストップなどで発売 1回880円、特賞はクロミのぬいぐるみ - 共同通信PRワイヤー",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVm1HSVF5by1zODEzWm10UVAtMWdXeXpmRDAxTFNXUDBJdE9KSEhDaVlyRXdvREVYYXBmSHIybWtCZ3Bid1lWQ1Y4Y1Z6VXhCWU9ZZGI2dw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 08:04:29 GMT",
+          "source_url": "https://kyodonewsprwire.jp"
+        },
+        {
+          "title": "全国初となるカフェブースを併設した「サンリオハウス」が、名古屋パルコ西館に10月29日誕生！ - ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pZmJoeE9zTVBmNzEzUTZwSXpkR0ZIbVE4WWs5OFNSdTRxWVI2X1N3NFFaUDFRVWlKbWRYODRNaHlsR0ZsTFdhVGdLMEc2VmxqRmVvSXJn0gFbQVVfeXFMTlg0bkdOS1A1RVllZDNBODVreGNybGVScE5aeDFDNEJrdUVEbWhLWWRRaC0yQTlBMjFNZEdkWXRVa2xHMnZ5dDk0b0c3WjVKamJjNGVJdHFmdEdUMA?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.walkerplus.com"
+        },
+        {
+          "title": "ハローキティやクロミの耳も♪ サンリオキャラクターズの“お顔”型コームがチャームになってカプセルトイに登場 - アニメ！アニメ！",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qS1o1SVJFbS00UFNsaWRhWHBMUW5CLXdrbE9icTRzSVRoVHlQbEk2SFlQSnBQUVVxN3h1Y2RqN0Q5dXZlWHR5dWVyWUNjakdKVTloOW5GZlIxTDZvdFVHckNR?oc=5",
+          "published_at": "Tue, 08 Dec 2026 08:00:03 GMT",
+          "source_url": "https://animeanime.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.04321075361935936,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.270067210120996,
+        "oil_pressure": -0.24823520042324132,
+        "japan_risk": 0.017074903026309207,
+        "usd_rate_pressure": 0.06592832512226776
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-08T17:07:44.970808+09:00",
+  "prediction_date": "2026-12-08",
+  "symbol": "3656.T",
+  "name": "KLab",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-08T17:07:44.970808+09:00",
+  "market_data_through": "2026-12-08",
+  "reference_price": 117.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.05832442724853478,
+      "factor_agreement": 0.5,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.5221503700752461,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.4788984386104795,
+    "direction": "FLAT",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5714285714285714,
+    "heldout_signals": 49
+  },
+  "evidence": {
+    "price": {
+      "score": 0.07623943265533951,
+      "direction": "UP",
+      "day_change": -0.008474576271186418,
+      "momentum5": 0.044642857142857206,
+      "trend": -0.012772970745776657,
+      "volatility": 0.5688013145906747
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "ＫＬａｂ[3656]：KLab、グローバルサウス展開を加速 アフリカ16か国でのドローン・防衛関連事業展開に向け、Capco Energy Trading L.L.Cと基本合意 2026年12月7日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmRYTlowVmNSbGJoeDI4d1hjZGVrTjZrdElrU2FaTGtzS1RJTlhoeEkwVEtaNTY4ems0aHp1YlBiVElHUjZWX2Z5a0xody0weDNGQThLLUlPYU5yWV9yQ0s5T1pZYlNyd2EzOG5DMW9tUmJMY3lNb0l0T2Z1enRJRlBVajg3SXYzUVpjM3VUSWNTaDl5VDI0MWxqS2lCN01Bc0Jsd3FaZGcxWmczWnBYMDJ6Zm8tR3pkeHB3TFplRGxNeVZhWm5oUHpPMHQ?oc=5",
+          "published_at": "Sun, 06 Dec 2026 23:30:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "KLab、UAE企業とアフリカでドローン事業開拓 - LOGISTICS TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRNGJuQm5oWXhOdnhPRjRFUkIzNWRBQUczTmV2LUdCbDBDMlU5RWJOR1dqc2dpems1WXdWMjdNQUxqS05HUm1DekxR?oc=5",
+          "published_at": "Mon, 07 Dec 2026 22:07:46 GMT",
+          "source_url": "https://www.logi-today.com"
+        },
+        {
+          "title": "KLab、アフリカ16カ国でのドローン・防衛関連事業展開に向けUAEのキャプコと基本合意 - DRONE.jp",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xOVRXbXE5SndDZ2hpdEZvY0xaems1enZCaERNWGh6ZF84MEVfLVJvUDA0RzhTXzA0YkpXYjNtcXAyZ3BibGYtQTdnN3ZlbkduaWQzQW5SWWJDemc?oc=5",
+          "published_at": "Tue, 08 Dec 2026 01:49:40 GMT",
+          "source_url": "https://drone.jp"
+        },
+        {
+          "title": "KLab、野村屋ホールディングスと業務提携し 低圧系統用蓄電池の販売事業に参入 ―需給調整市場での運用を想定した低圧系統用蓄電池を販売― - KLab.Inc",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43bzRwbGJyNUNyQlBGUWlBZ25jR2lQWGZqNGNJX0poSUc4U2hISkxpY2ZqWlpZUktnekF6TnFoOGdSd29KV0pIUGtCdFNsNWtxdU5RVzc0cmRtcnEwOFJhVnJSdHZwbzJ2TXJQaGJ2bkU5QQ?oc=5",
+          "published_at": "Fri, 04 Dec 2026 00:30:28 GMT",
+          "source_url": "https://www.klab.com"
+        },
+        {
+          "title": "KLab【3656】 バランスシート - ストレイナー",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtZlBtOENvOHd4WmszM0pDejI4ZmM4RHJPME5IYVVaa2JqbzVBdGpHWGl5OEVZTTdjVzNFQ29qU2t2b0VseDFGTXBEcXFUZXNiN2RoSkdGeXp4a2hILXFpRnBzYnNiMjhhcDRQNUhkN0lpQ1Vj?oc=5",
+          "published_at": "Thu, 03 Dec 2026 23:13:25 GMT",
+          "source_url": "https://strainer.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.04321075361935936,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.270067210120996,
+        "oil_pressure": -0.24823520042324132,
+        "japan_risk": 0.017074903026309207,
+        "usd_rate_pressure": 0.06592832512226776
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

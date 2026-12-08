@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-08T17:07:44.970808+09:00",
+  "prediction_date": "2026-12-08",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-08T17:07:44.970808+09:00",
+  "market_data_through": "2026-12-08",
+  "reference_price": 3800.39990234375,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.19887259500357488,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6045434560004719,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.22008099048163618,
+      "direction": "UP",
+      "day_change": 0.004121711402021111,
+      "momentum5": 0.047605908288001375,
+      "trend": 0.004164698407427725,
+      "volatility": 0.3354626583164621
+    },
+    "news": {
+      "score": 0.25,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "米日金利差拡大に連動した米ドル円上昇は続くのか 野村證券・後藤祐二朗 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jZkZ4UFJwcEp0dk1mVnBQVk9RQ1dBek9xSjRtN2JSYnRqZ05Cb2I3MnZ5SUZwU0NPMHJmT1M0a3VBUjliRjZZVG1ESmpzQXpkS0tqbVBQLWpTTHZQUTlz?oc=5",
+          "published_at": "Tue, 08 Dec 2026 07:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "豪中銀、政策金利4.85％に据え置き 早期利下げ観測広がる - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDZzJONVJ6cXdtcnFMT2w5N3RzY0hKMGlPU05DUWdtMXRXbFpLRTFOc19CQmxOTG1BQnNONGg0UGZPeXd1MkJ6TUJXakR2S01ncEY4LUFxazJzbDVSZHdiU1ZHZ09YRHYzRUROYmV1QThrYlVyWVY0UG5XWTY4UQ?oc=5",
+          "published_at": "Tue, 08 Dec 2026 06:02:43 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "豪ドル円見通し｜RBAは金利据え置きもインフレ抑制を重視！FOMC・米CPIとAI株の動向に注目 2026年12月8日 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fcHlVRmVoQU41TXU4bUtBUWxpVUd5c2VHMTh4ak4xLXJjSkVYYXM5SThuZy12cW5zMjczeXJWaGNoc1lxNVRycVZHT3p2WnI3cjJnTFlQaWtfV3F3WksxS055QQ?oc=5",
+          "published_at": "Tue, 08 Dec 2026 05:46:02 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "「フラット35が3.85％に上昇」住宅ローン金利が1年で1.88ポイント上昇！借り換え前に確認したい3つのポイント（LIMO） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZ29tUk1rNF9LaFQ4anBBb1lRRmVGNzU3dmVkSDJrVE5WVnFuS281QXBSRXJPeDJIQ0hEcWhFQ0VJVW0zV1BTNUdMdVdIejdidnZ6S29rS2I0bUJXUmkxdXRZMDFxUGFxaVl4T3hYRHdZeE9TSGhBLWk5QzNVUzA?oc=5",
+          "published_at": "Tue, 08 Dec 2026 06:34:43 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "まもなく豪中銀政策金利の発表 - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tWjNoZmlMVUQyS2VuQ1dESTRDOS1ndTBUQnFkQUZNbUZYVmozRFRuUTlLUWtlVjU2VkEweUk0U3p1X2VMUktCOA?oc=5",
+          "published_at": "Tue, 08 Dec 2026 03:10:43 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.04478347650708171,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.270067210120996,
+        "oil_pressure": -0.24823520042324132,
+        "japan_risk": 0.017074903026309207,
+        "usd_rate_pressure": 0.06592832512226776
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

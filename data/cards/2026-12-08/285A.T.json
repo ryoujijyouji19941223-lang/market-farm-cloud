@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-08T17:07:44.970808+09:00",
+  "prediction_date": "2026-12-08",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-08T17:07:44.970808+09:00",
+  "market_data_through": "2026-12-08",
+  "reference_price": 9942.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.6387806283302639,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.712038350393781,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.8361014930696471,
+      "direction": "UP",
+      "day_change": -0.019526627218934944,
+      "momentum5": 0.04873417721518991,
+      "trend": 0.12664244095689647,
+      "volatility": 1.2284477662032924
+    },
+    "news": {
+      "score": 0.375,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "キオクシア---反落、米メモリー関連株の大幅安が波及する形に - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtV1A0ZWxybFNPbWFhUTR5bWU1a056anRvbWV6U0ViQTA2NWFhYXhTTXNxWWFNMFVsS0R3SkRLd0c3dWtZRm81UGZxM0F5cElRV3FHYlVzSG1VTmZvOW5Gbg?oc=5",
+          "published_at": "Tue, 08 Dec 2026 05:05:57 GMT",
+          "source_url": "https://kabutan.jp"
+        },
+        {
+          "title": "キオクシアＨＤ、発行済み株式の25.0％・2.2兆円上限に自社株買い - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVF1Y2ZhYUNQLW50RTh0WFI3QnZkVno4S0pVekRqc2t1UUVxX21ySHBLa1lYNHU0MHM1MGhqdWVQc3p4UlJ5cG9MZTRJcWxyOW41cDdaWFJVZHU2UTNPalhmM1pfekZoaF9HUWp4QzRNV1VTTVNBN25HNXpxTkFTM0VOTjBSdw?oc=5",
+          "published_at": "Fri, 04 Dec 2026 07:00:00 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "キオクシアのAI向け売上42%増｜マイクロンは66%増 - CRYPTO TIMES",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hMHNmM3c0V0N5OXNhY3hWYWxjLVNGd0xCLXpZbDc3MzZDNWZWeDFIV0R1WEtSdVB1VGx3M1kwb29QOWtJemQ5d1U3bDUxcDVFTklYTlBMVFB3bVp3LUFReE13NkUtQzVZM2JCUjFUdXJOSms?oc=5",
+          "published_at": "Mon, 07 Dec 2026 10:35:20 GMT",
+          "source_url": "https://crypto-times.jp"
+        },
+        {
+          "title": "キオクシアHD、SUMCOなどが夜間PTSで値上がり（夜間PTS注目銘柄） - QUICK Money World",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LRExnU1I2cUtZOG1VVno4ZVJhZG0wNlk3elZNVnBBSURnS2g3dXpjSFJDQ3lvYWhpWU1jSFFDbU9oWXBFTDRYMEdYekFfVmhCNFc2U213?oc=5",
+          "published_at": "Sun, 06 Dec 2026 22:50:00 GMT",
+          "source_url": "https://moneyworld.jp"
+        },
+        {
+          "title": "キオクシアホールディングス[285A]：自己株式の取得枠設定に関するお知らせ 2026年12月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMTJVY0x5MUZyalkxSGhUM0hoTFpYQ1Z0NVBUa2NMYzdfemJDcUw5U1Z2YVBpRDlmMTlqWFg0WjJ4Zy13ODVyZE1vamg2Z19ZMlc5UE1QTldYYWt6akNONEhtc2pWTkl3d0E?oc=5",
+          "published_at": "Fri, 04 Dec 2026 06:30:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.04321075361935936,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.270067210120996,
+        "oil_pressure": -0.24823520042324132,
+        "japan_risk": 0.017074903026309207,
+        "usd_rate_pressure": 0.06592832512226776
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
