@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-09T16:37:23.280510+09:00",
+  "prediction_date": "2026-12-09",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-09T16:37:23.280510+09:00",
+  "market_data_through": "2026-12-09",
+  "reference_price": 161.2740020751953,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.10990732979891643,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5545188990707808,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.06024137399669324,
+      "direction": "UP",
+      "day_change": 0.005875317082492781,
+      "momentum5": 0.003509397907824674,
+      "trend": 0.005784601737262918,
+      "volatility": 0.046468213500136635
+    },
+    "news": {
+      "score": 0.375,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
+          "published_at": "Wed, 09 Dec 2026 04:54:43 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "日銀の12月利上げ確実視 到達点引き上げは一服、専門家予想 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nY2NSX0gwQnFoMFo0b1lQekRuQ3dKbTJ1OFJDOEZlZ194d0lLQ2JVSnBQdEV1bmsyZ2dqdXBmWld1bHNZdElUdnFUV2tjYnc0YXZIQjVsb3hnR0ZnSlFzVnlkOExDOFlQbE5nQg?oc=5",
+          "published_at": "Tue, 08 Dec 2026 23:15:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "日銀短観（2026年12月調査）予測 - 三菱UFJリサーチ&コンサルティング",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXc1X09BOUJjUWtJSDVDWi16cmxndmR6QUtPd0NCdGRaOXZGV2FYZHRvbWxxdUEyS0dYUG5LZDRpZVplWEpETlZGNjlDR2hqdUlBNXdtTC1MdnVWZlJrY2dKZkR0SVZBcWlDTUpLdW5WWC11WEl4YkIxNE5rTlVhZXk0SHk?oc=5",
+          "published_at": "Wed, 09 Dec 2026 06:12:17 GMT",
+          "source_url": "https://www.murc.jp"
+        },
+        {
+          "title": "FX個人投資家動向｜NZドル円はショートが増加、ドル円・クロス円で円買い目線強まる 2026年12月9日 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OYWxuNkI3SjhjaVVwQWZJU2xRQVZYcXpZQ2hhMkRlNG9wRE5wU19UYmdtMkhTZ0NKcTUxRDJpaVpadUl2M0ZpV3FuZmNIVGlYTzcxT3MyQnN3akx1Q1pHRExTNA?oc=5",
+          "published_at": "Wed, 09 Dec 2026 06:15:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "日銀、12月会合で1.5％へ利上げの公算 政府も容認姿勢＝関係筋 | ロイター - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QZDFSY0czX0ZQd3RTZEdhSXJPb2pzZXVTOS1nbmJCckNoOTFZVjR0bU5JTEZVckdrVm83cmVoRXV0ejBCLU8wNlNTaF9lZ2ZuckF4ZDREZHpXbVZiRGZWMGlqeXI2ZWpZZEV6emtkUDJVd011Mk85c1o2eDExUQ?oc=5",
+          "published_at": "Mon, 07 Dec 2026 07:55:00 GMT",
+          "source_url": "https://www.reuters.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.03462130320776684,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.573488270105813,
+        "oil_pressure": -0.25865042594018783,
+        "japan_risk": 0.06322041796345701,
+        "usd_rate_pressure": -0.03980118460794568
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

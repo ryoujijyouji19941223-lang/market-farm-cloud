@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-09T16:37:23.280510+09:00",
+  "prediction_date": "2026-12-09",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-09T16:37:23.280510+09:00",
+  "market_data_through": "2026-12-09",
+  "reference_price": 688.2000122070312,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.026092973661218793,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.4856528041073373,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.018131257615704822,
+      "direction": "NEUTRAL",
+      "day_change": -0.010069044702368912,
+      "momentum5": -0.00835733111378778,
+      "trend": 0.001912009951140492,
+      "volatility": 0.20096618914752726
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "日本製鉄(株)【5401】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CVmx5TUl6TGxMX0lYTnVadHZ1b256QUpCY1ctQWx5ZFFaOEtGZ0ZkV0FuYlFvM3hDVF91b0J6Tk9kOFZNSVpPSWxBTUNkOUN0S1Y3TmszM2dNMmVHU2xB?oc=5",
+          "published_at": "Tue, 08 Dec 2026 06:53:42 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄／技術開発本部の英文名称を変更／２０２７年４月から - 日刊建設工業新聞",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tTy1zU1ZqcEQ3TFBRU0JfNVNYQUFra0FiMkUtNlh2MHM3RF9pQklmNkdXLTNDSTlucUZEeHl3Q1pMbHhmM29J?oc=5",
+          "published_at": "Tue, 08 Dec 2026 04:19:57 GMT",
+          "source_url": "https://www.decn.co.jp"
+        },
+        {
+          "title": "日本製鉄 研究開発組織を「NIPPON STEEL Global R&D」に一新 ～グループ・グローバルでの研究開発を加速～ - Digital PR Platform",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44ay1jWWVBRUVDZnd1NURLZHJ5YkpSc2gxcnFockVmeWVNX09QaEN0UUozbTF1ZEN4Rml0bnBHeTJndkk?oc=5",
+          "published_at": "Fri, 04 Dec 2026 01:30:08 GMT",
+          "source_url": "https://digitalpr.jp"
+        },
+        {
+          "title": "日本製鉄系IT大手「日鉄ソリューションズ」大型M＆Aへ資金調達体制を整備 借り入れを視野に信用格付け取得 - M&A Online",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hNUhQRzdYLWhxb1VUN3V6UXFfd0s2SDUxMTlmQ2N1aWw2WmxyNzgtbkE0T184MUdQU0FWQ2ZFTnRkTkFlUWZ6b0w0SDJFVm1MN0JjemdTTUZIbUJ3QWNzRmJ0VkFGZmRtdWRnMi1pVTBXQQ?oc=5",
+          "published_at": "Tue, 08 Dec 2026 21:00:00 GMT",
+          "source_url": "https://maonline.jp"
+        },
+        {
+          "title": "2部復帰へ選手、ファン一丸 日本製鉄釜石SW リーグ戦前に出陣式 開幕戦は12日うのスタで - 縁とらんす",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wS0RGdlhGTHdFbmNtUjc0aHRjQWZTcXBjZW1JREltZGtpTngzSFNrRWhQNWZNanl5blRCc1RHU054enFyVkZnbC1SZUhFRnYwZjBHdU9HYmtkVEs0aFo2elZiZjlkNVM3?oc=5",
+          "published_at": "Tue, 08 Dec 2026 01:39:25 GMT",
+          "source_url": "https://en-trance.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.0917581232169301,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.573488270105813,
+        "oil_pressure": -0.25865042594018783,
+        "japan_risk": 0.06322041796345701,
+        "usd_rate_pressure": -0.03980118460794568
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

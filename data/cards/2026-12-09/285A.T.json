@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-09T16:37:23.280510+09:00",
+  "prediction_date": "2026-12-09",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-09T16:37:23.280510+09:00",
+  "market_data_through": "2026-12-09",
+  "reference_price": 9377.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.5220671276827156,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.6728880827525483,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.6850050135296707,
+      "direction": "UP",
+      "day_change": -0.056829611748139164,
+      "momentum5": -0.027685607631688147,
+      "trend": 0.11865324728076909,
+      "volatility": 1.2130119241890256
+    },
+    "news": {
+      "score": 0.25,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "キオクシアHD株が一段安 「フラッシュメモリー価格が下落」報道 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SdUNCSVI5QXZHNlJBbFVadS1LdUVuTTZYZGFEUlNEUllnUDNVdk5vVnNRN2Z2TU9yMWdGeDliZ2ZRSHhOLWZodVc3ZXJKUi1jSUFGTU9WeDBzSDhPLWNCS0pmZHVpZDNFMnJKYg?oc=5",
+          "published_at": "Wed, 09 Dec 2026 05:26:37 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "キオクシア---大幅反発、大規模自社株買いの実施を発表 - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhMy01Z2N0elkzMk5yeXA3RUU4MTBHMjNUU1dIZE53ejZkZDJCYU1lc1BNWk9lSkc5NUJFSEVTVlduNkFwYkM3ZzBEUVc0b3A2UUNwU3NQNTJobE1RbjNXYg?oc=5",
+          "published_at": "Mon, 07 Dec 2026 01:23:43 GMT",
+          "source_url": "https://kabutan.jp"
+        },
+        {
+          "title": "キオクシアＨＤ、発行済み株式の25.0％・2.2兆円上限に自社株買い - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVF1Y2ZhYUNQLW50RTh0WFI3QnZkVno4S0pVekRqc2t1UUVxX21ySHBLa1lYNHU0MHM1MGhqdWVQc3p4UlJ5cG9MZTRJcWxyOW41cDdaWFJVZHU2UTNPalhmM1pfekZoaF9HUWp4QzRNV1VTTVNBN25HNXpxTkFTM0VOTjBSdw?oc=5",
+          "published_at": "Fri, 04 Dec 2026 07:00:00 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "キオクシアHDの自社株買い「発行済みの25%」はあくまで株数上限 足元の株価なら14%程度 - QUICK Money World",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qTWJDcmVKMUZ2SU8yeU9vWGliYlF4TGxWaW5STTVBSHhFeV9sWXdyeUFsSG1qZGpIeDg5azY2SV8zY2NNX20tVmNRcWZoZ3Q3OEZCRTNB?oc=5",
+          "published_at": "Sun, 06 Dec 2026 10:06:00 GMT",
+          "source_url": "https://moneyworld.jp"
+        },
+        {
+          "title": "キオクシア岩手社長、吸収合併後も「地域のために、方針は変わらない」 - 岩手日報",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6NkN3RmJTaHh3ZTVrTllHc21pNks3YkJDbnhabHFIN3p6TDV3UnJqaFBzdUxSQWs0RERHR2tIcGwyR3k2QlBaLVF4NmV4YVhhYnJKdVhVbzBWSjkta3pXeA?oc=5",
+          "published_at": "Wed, 09 Dec 2026 02:07:00 GMT",
+          "source_url": "https://www.iwate-np.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.0917581232169301,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.573488270105813,
+        "oil_pressure": -0.25865042594018783,
+        "japan_risk": 0.06322041796345701,
+        "usd_rate_pressure": -0.03980118460794568
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

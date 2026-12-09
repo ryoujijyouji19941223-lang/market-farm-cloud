@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-09T16:37:23.280510+09:00",
+  "prediction_date": "2026-12-09",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-09T16:37:23.280510+09:00",
+  "market_data_through": "2026-12-09",
+  "reference_price": 3782.699951171875,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.2896984648385139,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6501350555219365,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.21199704685084214,
+      "direction": "UP",
+      "day_change": -0.00379240634010769,
+      "momentum5": 0.02804727576352084,
+      "trend": 0.01288404290152112,
+      "volatility": 0.32936470115658867
+    },
+    "news": {
+      "score": 0.75,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "2027年「日米の金利」を専門家8人が大予測！日銀とFRBの利上げ回数、長期金利の水準は？ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93T1NKMnVZS0ZyVUhIejhSa0hmVEF1V2FpbGI5cU9tWllCOEtZYUFWYUlZUUNQMkZWV1JteXF6QkktLUtoVWcxaG9XbXI?oc=5",
+          "published_at": "Tue, 08 Dec 2026 19:35:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "ＮＺ中銀が予想通り0.25％利上げ、政策金利3.0％ 追加引き締め示唆 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05Rl9jRmg0V0RmeWJKNnlScVBjTXRTaTdFcjZNNDFMM042X2F2UGhlYnh6bElDbmNSSWZrdk8wOTlQWW5tQTZWY1NzTXRlRnJBdEo0TmllQUo2S0ROUURKTUVHVlBrQ3ROajdpU2Z0VGVrdnRvVDdOVUx6WlY4dw?oc=5",
+          "published_at": "Wed, 09 Dec 2026 05:12:18 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "伸び悩むNZドル、中銀利上げでも買い乏しく 米金利先高観が重荷に - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfODlSUXhCeXZYSmVYV3o0cVhpZ3o3YmNzV3gyb3NMRi12aGQ3ek9DNVlsbVVFS002YTdkUWZtR1k2azVIUVB1cTFBWmxZazRIRVlHNEZTYndMbHBZSkMxQXJ6TVdlSmlEYlhqYw?oc=5",
+          "published_at": "Wed, 09 Dec 2026 06:12:02 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "米日金利差拡大に連動した米ドル円上昇は続くのか 野村證券・後藤祐二朗 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jZkZ4UFJwcEp0dk1mVnBQVk9RQ1dBek9xSjRtN2JSYnRqZ05Cb2I3MnZ5SUZwU0NPMHJmT1M0a3VBUjliRjZZVG1ESmpzQXpkS0tqbVBQLWpTTHZQUTlz?oc=5",
+          "published_at": "Tue, 08 Dec 2026 07:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "東京為替：ドル・円は底堅い、米金利にらみ - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aU29jVDBBNDVqZC1LdVpTYmdPVTRIOHUxWS1ReGtOaElOcUR2TjFlTmdSMU5vLWVBVlR2cThMUEstdGlVYmNHbzFuUEt1Nmp6WkdmNjhhcTFxOHcya2pERw?oc=5",
+          "published_at": "Wed, 09 Dec 2026 04:22:42 GMT",
+          "source_url": "https://kabutan.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.12026981986627501,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.573488270105813,
+        "oil_pressure": -0.25865042594018783,
+        "japan_risk": 0.06322041796345701,
+        "usd_rate_pressure": -0.03980118460794568
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
