@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 684.2000122070312,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.07454441812078214,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.4590922143954517,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.0536830118773493,
+      "direction": "DOWN",
+      "day_change": -0.0058122637736842675,
+      "momentum5": -0.01369468045672284,
+      "trend": 0.00013050643980805354,
+      "volatility": 0.19490297313527544
+    },
+    "news": {
+      "score": -0.125,
+      "status": "OK",
+      "error": null,
+      "direction": "DOWN",
+      "headlines": [
+        {
+          "title": "日本製鉄(株)【5401】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CVmx5TUl6TGxMX0lYTnVadHZ1b256QUpCY1ctQWx5ZFFaOEtGZ0ZkV0FuYlFvM3hDVF91b0J6Tk9kOFZNSVpPSWxBTUNkOUN0S1Y3TmszM2dNMmVHU2xB?oc=5",
+          "published_at": "Thu, 10 Dec 2026 02:53:34 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "2026-27シーズン 日本製鉄釜石シーウェイブス 出陣式を開催しました - 釜石シーウェイブスRFC",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSGZodnN3bzNERUhqcTJKQVZUSXQ4NWZwUDBCb2VpZk5aYlRzSHRwSE0wdW5xNHcxS19RaTdPUDRwN05ES2pwd0wwR3VQM0g2WGotOUNLaDlKQQ?oc=5",
+          "published_at": "Wed, 09 Dec 2026 11:14:35 GMT",
+          "source_url": "https://kamaishi-seawaves.com"
+        },
+        {
+          "title": "話題株ピックアップ【夕刊】（2）：セーフィー、ホンダ、日本製鉄 - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nNHY2eDBWUjd0aUhjbzZmRllhRE1nbDJRbEh2NlVCbWR3YWtXMzd3X3otUTgxTEkzOTF4U2pGdGh4eWdXQ2lTVWRRdFlVM01kV082YWI2S2lYU2I3TmtLSA?oc=5",
+          "published_at": "Mon, 07 Dec 2026 06:49:42 GMT",
+          "source_url": "https://kabutan.jp"
+        },
+        {
+          "title": "日本製鉄／技術開発本部の英文名称を変更／２０２７年４月から - 日刊建設工業新聞",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tTy1zU1ZqcEQ3TFBRU0JfNVNYQUFra0FiMkUtNlh2MHM3RF9pQklmNkdXLTNDSTlucUZEeHl3Q1pMbHhmM29J?oc=5",
+          "published_at": "Tue, 08 Dec 2026 04:19:57 GMT",
+          "source_url": "https://www.decn.co.jp"
+        },
+        {
+          "title": "2部復帰へ選手、ファン一丸 日本製鉄釜石SW リーグ戦前に出陣式 開幕戦は12日うのスタで - 縁とらんす",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wS0RGdlhGTHdFbmNtUjc0aHRjQWZTcXBjZW1JREltZGtpTngzSFNrRWhQNWZNanl5blRCc1RHU054enFyVkZnbC1SZUhFRnYwZjBHdU9HYmtkVEs0aFo2elZiZjlkNVM3?oc=5",
+          "published_at": "Tue, 08 Dec 2026 01:39:25 GMT",
+          "source_url": "https://en-trance.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.11193313362789735,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

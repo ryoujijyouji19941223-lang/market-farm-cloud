@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "3656.T",
+  "name": "KLab",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 118.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.21256812736860178,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.39620831228142406,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.444766216246975,
+    "direction": "DOWN",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5714285714285714,
+    "heldout_signals": 49
+  },
+  "evidence": {
+    "price": {
+      "score": -0.25219476917456307,
+      "direction": "DOWN",
+      "day_change": 0.01724137931034475,
+      "momentum5": -0.05600000000000005,
+      "trend": -0.00421940928270037,
+      "volatility": 0.5332445240194214
+    },
+    "news": {
+      "score": -0.14285714285714285,
+      "status": "OK",
+      "error": null,
+      "direction": "DOWN",
+      "headlines": [
+        {
+          "title": "KLab、『BLEACH Brave Souls』が広告配信で利用している外部サービス「AppDriver」で広告利用の記録が外部に流出 - gamebiz【ゲームビズ】",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9BTE5CR3VyMExIbm5JNEduQVhHUGIwV0RjaUUtRTUyTGctbm5vc0JPX01QRURWZHU1QmhlQmJVbVFsOTVW?oc=5",
+          "published_at": "Thu, 10 Dec 2026 05:59:00 GMT",
+          "source_url": "https://gamebiz.jp"
+        },
+        {
+          "title": "当社が利用する外部サービス「AppDriver」における情報流出に関するお詫びとご報告 - KLab.Inc",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UZjBvSVpWQ1lYczJuMXVIZ29pZEJ0bWczOTRjQ0pTcmN1WWlWYmY5dTdpbmQ1c2FKUFRnS3U5aHhjYnFrMFR3ZVRURGZxbm5hdmNnaW5MaVJNY0RrbTA4Z1FRblFveGlBN0hN?oc=5",
+          "published_at": "Thu, 10 Dec 2026 03:18:22 GMT",
+          "source_url": "https://www.klab.com"
+        },
+        {
+          "title": "ＫＬａｂ[3656]：KLab、グローバルサウス展開を加速 アフリカ16か国でのドローン・防衛関連事業展開に向け、Capco Energy Trading L.L.Cと基本合意 2026年12月7日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmRYTlowVmNSbGJoeDI4d1hjZGVrTjZrdElrU2FaTGtzS1RJTlhoeEkwVEtaNTY4ems0aHp1YlBiVElHUjZWX2Z5a0xody0weDNGQThLLUlPYU5yWV9yQ0s5T1pZYlNyd2EzOG5DMW9tUmJMY3lNb0l0T2Z1enRJRlBVajg3SXYzUVpjM3VUSWNTaDl5VDI0MWxqS2lCN01Bc0Jsd3FaZGcxWmczWnBYMDJ6Zm8tR3pkeHB3TFplRGxNeVZhWm5oUHpPMHQ?oc=5",
+          "published_at": "Sun, 06 Dec 2026 23:30:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "【KLab FY2026 Q3 決算説明会】通期予想を売上50億円・営業利益10億円下方修正、スマグロ・ヒロサバ不振とGPUサーバー確保難が直撃 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BMXg3V0dEeW1iVGZCVWlEQ0ZlMkh1bklfWGFHb0JWdk5Jc1c5bGNpZHlRQjhiWGhxb194TzhHRXhkMlFvQ1R2RFFtVkhJUV9WYU1FNW9NZ3ZqVVZ5VGow?oc=5",
+          "published_at": "Wed, 09 Dec 2026 04:54:00 GMT",
+          "source_url": "https://finance.biggo.jp"
+        },
+        {
+          "title": "KLab、UAE企業とアフリカでドローン事業開拓 - LOGISTICS TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRNGJuQm5oWXhOdnhPRjRFUkIzNWRBQUczTmV2LUdCbDBDMlU5RWJOR1dqc2dpems1WXdWMjdNQUxqS05HUm1DekxR?oc=5",
+          "published_at": "Mon, 07 Dec 2026 22:07:46 GMT",
+          "source_url": "https://www.logi-today.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.11193313362789735,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

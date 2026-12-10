@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 9526.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.3592064282886187,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.6173782636787511,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.44105361506534424,
+      "direction": "UP",
+      "day_change": 0.015889943478724522,
+      "momentum5": -0.08138862102217936,
+      "trend": 0.09988657588975869,
+      "volatility": 1.1989927915758651
+    },
+    "news": {
+      "score": 0.25,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "2兆2,149億円の配当金！キオクシアHDで注目の「臨時決算」とは？子会社配当と株主還元の関係を解説 - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QNUpVZklUcldVWnhadTdJUlFJTk9CSVN0ZUMtQ3VuQjBKbTF3MlBBTnppVzUyMlVTZ19UWFNkYzJYaWI3eDVTQnN4V1pDXzNFSU81RkpQQjUyZw?oc=5",
+          "published_at": "Thu, 10 Dec 2026 02:00:00 GMT",
+          "source_url": "https://media.rakuten-sec.net"
+        },
+        {
+          "title": "キオクシアHD株が一段安 「フラッシュメモリー価格が下落」報道 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SdUNCSVI5QXZHNlJBbFVadS1LdUVuTTZYZGFEUlNEUllnUDNVdk5vVnNRN2Z2TU9yMWdGeDliZ2ZRSHhOLWZodVc3ZXJKUi1jSUFGTU9WeDBzSDhPLWNCS0pmZHVpZDNFMnJKYg?oc=5",
+          "published_at": "Wed, 09 Dec 2026 05:26:37 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "キオクシア巨大自社株買い「2.2兆円・25％」の数字だけでは見えてこないその本質 投資家が注目すべきは「買った株の行方」、ポイントとなる米国預託株式と臨時決算（マネーポストWEB） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTG5OZ09iQUdSb2FveFhNMHhkQm1CMEVKblZGN0wwblV0RXRQYjhCVTJlNFlhU0g4SF8ydW4ybGZFRkxBRXJQNThCeS1ldW9QZ1htcXFhYWlNNjBaZE8tdndsUW9rN3ZjZGg5VFYzQmlPQmV4OWt3LV9JR2RlOHJRajRtQjlnRGtoSXN1dGJB?oc=5",
+          "published_at": "Thu, 10 Dec 2026 08:15:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "キオクシア、一時8%高から一転失速 NAND価格急落とNscale工事停止報道が重荷 - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hNzRzR2ZfYm9zMVpjYS1PQjFVTnVUcEVYNDNlVThhWE5vbTc0N2dETkYzRUdmMlQ4MVM0TnVMdkx2LTRvUlRaR0FaaW1neENGWENEeGQ5SXM0WFB1WGJ1Qmc4RzJsVG1tQl9NVHZtMUdzbW80?oc=5",
+          "published_at": "Thu, 10 Dec 2026 08:26:00 GMT",
+          "source_url": "https://finance.biggo.jp"
+        },
+        {
+          "title": "＜特別気配＞ キオクシア、ＳＢＧ、アドテストが買い気配 - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzT2NMQlljbjkxX0FueWs1UjI0NlFHQ044amVOZEtyWXoxQzYyZ3J1S2diRkNGYU0yR1gxYzJ5SjRxMzBSNGYyMmZkRm15M0c4aW5tMlRxaUlLSE5fS3BHbw?oc=5",
+          "published_at": "Thu, 10 Dec 2026 00:03:42 GMT",
+          "source_url": "https://kabutan.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.11193313362789735,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

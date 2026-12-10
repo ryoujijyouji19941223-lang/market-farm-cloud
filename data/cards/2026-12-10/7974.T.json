@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "7974.T",
+  "name": "任天堂",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 9042.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.09704239047533701,
+      "factor_agreement": 0.5,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.5329764417982743,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.11801826533993001,
+      "direction": "UP",
+      "day_change": 0.015270604087132211,
+      "momentum5": 0.0582865168539326,
+      "trend": -0.01432190565791791,
+      "volatility": 0.4038872791434201
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "『ファイアーエムブレム 万紫千紅 エキスパンション・パス』追加コンテンツ第2弾の配信が12月16日に決定。新たな仲間「アンナ」の加入やコラボアクセサリーが手に入る無料アップデートも同日配信。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOHR1X0NLMUhUd1RScmtyWjBlZTQ0Y0d3VmEtbzBaWGRSY0FEdVExWHFOZkpMY0lwOFF2a3NqT05Qb09iRDRvUUdUMU1QYlZhN2VyLUxMOGVyR3Y0dHFudzdvSE1YakpQM29WUy1SM3otdTdWMU9WcUYxOEFVM3ZDREpfam1HQQ?oc=5",
+          "published_at": "Wed, 09 Dec 2026 11:50:52 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "「Nintendo Music 2026 〜今年の振り返り〜」を公開中。『Nintendo Music』で2026年に配信したゲームソフトをまとめてご紹介。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXgza0FPeFJ6WE80c0hPakpyQVhjZllHMHR6bWt0N2E3WENGbE9PalNrM3B1M2JjWHJDR29rTUpmdWZySDRoakZFSHI3X0xxaDBIeWRUamNUR01udG9IdktfUm9fZ2ZoM0pIVUNScVpiM3B3MHhPSGtQM3JkTXIxMVNkRGEwQQ?oc=5",
+          "published_at": "Wed, 09 Dec 2026 12:50:54 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『星のカービィ ワールドビヨンド』を2027年3月4日に発売。カービィデザインのJoy-Con 2 も同日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXVXWFpzS2N4OVd3Q2Q4YmpkS2hfb0VoamQ1cU1kdERQa0wyTEtReUZHWkxLOS1WVm9jWFE1X1JwaW5EUWhscjNReUZoUVpTNTQyOFo4RlFjUFVCeEFYbGJUbXFLXzRydE9zLVZEaDhKaldnY0JZUUhldmg0VTdaaU8zd1dSQQ?oc=5",
+          "published_at": "Wed, 02 Dec 2026 01:16:01 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "Nintendo Switch 2 で新たな狩猟の世界へ。『モンスターハンターワイルズ』が本日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMkpyYkJwOUNsY0xBcDN6MGVSejQzdTNxazFUaXFUYXNjQ1BpRktDX3dwa2ZkU0pURHV3cmc2cHNRWTlXaGY3NjMxUHdKMURkTWlSRkxqRzdpVzh6R3p0ZDZQZXVqZ2plNjlsS0JadjJHYkpiVXZzd2xELWdqdUY3VmN1QWl4UQ?oc=5",
+          "published_at": "Fri, 04 Dec 2026 01:06:00 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『ゼノブレイド3 Nintendo Switch 2 Edition』のパッケージ版 / ダウンロード版 / アップグレードパスともに、本日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDNCQU1KVEN5ZE5tUndOVVpIR1pDUE9CaFIxcjRUZUJCY0xGR28wdTFnellmLTNBYXRfUXBHeTRaTGlWM2k2cDU5ZXJlamxvM2dPaEVBZGg1enJWNFB4M1BSSGhOakxLZ1BnU2VFZzJXODRfQ3UweUdtbnlrNlc3WnZMTHAzZw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 01:11:51 GMT",
+          "source_url": "https://www.nintendo.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.11193313362789735,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

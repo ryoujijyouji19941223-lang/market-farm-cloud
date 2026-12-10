@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 3797.89990234375,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.24516548973689026,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6281764885867274,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.16979653974460973,
+      "direction": "UP",
+      "day_change": -0.0010258683871544605,
+      "momentum5": 0.007160094592598032,
+      "trend": 0.017852097167910586,
+      "volatility": 0.3292585633462247
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "2027年の金（ゴールド）価格見通し FRBの利上げ打ち止め後、上昇基調に転じるか 野村證券・髙島雄貴 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VWmN6cy03VUtNLXM3bXJmZ1MzRTZEZnFIRHVFcTZQdWM4bjlsM1dsZ1lZdEhOMnhKcEp4aFZ6TnhrRzJubndWN2VYaHVTTHN4eXh5SGo2MDAtVzFKX2tn?oc=5",
+          "published_at": "Thu, 10 Dec 2026 09:50:47 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "米FRB、金利を0.25%引き上げ　2027年に追加利上げの見込み - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMzJsVGJfbDk1bHpUXzhlZmZSbEpPYUkwdTR3YjhnaEcwWjdUYmpHZTBVR2pxZEw3YWJWNXN0czdaaHFMWkVtMVlzQWF0ZUN5TUNia2lucTB2MW5tN2I4SdIBZkFVX3lxTFAyWG1hdHVzcHlfSk1zdTZnSWNPWm9mdEwzR2RxazU0LU84YXB6bTBjeVkwUHZ5cS1BNmpNN1FlWnFuMk9ia1p4TFUxMEZ0N2tIOFV1WkxVVko1RzRkWEFfLXN6bVB4UQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 02:48:10 GMT",
+          "source_url": "https://www.bbc.com"
+        },
+        {
+          "title": "香港金融管理局も金利引き上げ、米ＦＲＢに追随 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RdmlFQTFtTk1QZWpOTm1IUi1jdGU1VzdQaTNWc2Qtam5iSUlDWE50bUx2eUwxWDBibEpiWGx6Ulg3UkJXd1ZxSEdhWmZmb1hnaXgyb0RoVmcxbFRySzlGNHdvejhBdHU4UlhpZWNqa2JVQndVN0JEVTNtMWlYQQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 07:37:09 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "FRB、政策金利を0.25%幅引き上げ 9月会合に続き今年2回目（朝日新聞） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jLWh1NU82VU53SnVmeXVpdzFkZnppTFpVU2YtRUJyeXNSbFFNQ0RzaXNrQVYxdzUtbXl4T0dkSXZHZXN2a2tqMUVrQnY1d193NTdzWkxPVUlCYjJMdmNKU3ZqWTFsZ1BjWXJ6Mjg2TlFzVmlQaklZaWt2QXZldDg?oc=5",
+          "published_at": "Wed, 09 Dec 2026 19:08:50 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "27年末の専門家予想 円相場は154円70銭、長期金利2.93% - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GcElfUEZuRjZwclp6aHJKNExSd0hXb3ZsZjdBcHVLQy1tZU42ZXNuV3FiZThCRkhCdDRscGl4a3R5NzdRd3ZTVEZJSHp1Ym56ZHZDUl9KTnlrdlF0cktKTjNodjNBc3Jwc0FlRg?oc=5",
+          "published_at": "Wed, 09 Dec 2026 19:30:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.15635895140370404,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

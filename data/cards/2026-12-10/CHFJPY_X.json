@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "CHFJPY=X",
+  "name": "スイスフラン円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 187.60899353027344,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.230033286355236,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5563047686973088,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.09354774449349737,
+      "direction": "DOWN",
+      "day_change": -0.0010314565401332576,
+      "momentum5": -0.008712585382151583,
+      "trend": -0.007371466152280681,
+      "volatility": 0.05103972686254112
+    },
+    "news": {
+      "score": 0.875,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、1．5％に利上げへ 物価上振れ警戒 12月会合（時事通信） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdHY2U01xdGxaeG9ZOURSRnJGVjZ6VGtlLUY5QmhEeHVoZzd1WnhfNWRXaTd3VzJqR1llM0hWZHpIY2diSG82NnhGQlozLVk3dzBSTk1zcTNnVEE2TTBhdlNkZ1ZpZDVVcmtfT3dqSDF0Q2ZDa194YVp2dnU3dU0?oc=5",
+          "published_at": "Thu, 10 Dec 2026 07:46:14 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "日銀12月利上げ1.5%へ、27年も引き上げ継続 物価上振れ防ぐ - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVzJMTlVsM1Y2MC01RUxmX1owSW9TVjNDUkM2OVBMTkp5eUJCd0Q2SnUtOUZQeFVnNE5UT0Yzb2RpTzQ1ZExfSkJMWl9hLVBlZUgwVDZNdmhDV2hxcVpmU2pwMkdMOTZuZ3VMbg?oc=5",
+          "published_at": "Thu, 10 Dec 2026 05:40:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "日銀、1.5%程度に利上げの公算大 12月会合、37年ぶり年3回 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HZ1c5eC1hakNZWmVxakJxZHNJVWZlQkpRYTZTRU5haE5iQzdtYjJpcG9WT2sxTDA1Y0xrYXYwaWh3TXVMY0g2cTNFNm5yQTdCb0ZseEtoR1YwQWhheGhFUS0zWE9xRFk?oc=5",
+          "published_at": "Thu, 10 Dec 2026 06:19:23 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "日銀、12月会合で利上げ方針議論 1.25％→1.5％ 物価2％からの上ぶれ防ぐ - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwYUU5OVdtVmtjQmZIV3FSX1lQR25GYzUwc0JSczFoTlpOVXRWcmttUV9qYjY5TzFqRkw5cHpsVmxuNURLMEJIY1NiYnhEY3F5SGRkSzJfUQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 09:14:21 GMT",
+          "source_url": "https://newsdig.tbs.co.jp"
+        },
+        {
+          "title": "日銀、12月会合で1.5％へ利上げの公算 政府も容認姿勢＝関係筋 | ロイター - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QZDFSY0czX0ZQd3RTZEdhSXJPb2pzZXVTOS1nbmJCckNoOTFZVjR0bU5JTEZVckdrVm83cmVoRXV0ejBCLU8wNlNTaF9lZ2ZuckF4ZDREZHpXbVZiRGZWMGlqeXI2ZWpZZEV6emtkUDJVd011Mk85c1o2eDExUQ?oc=5",
+          "published_at": "Mon, 07 Dec 2026 07:55:00 GMT",
+          "source_url": "https://www.reuters.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.11780546733105177,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

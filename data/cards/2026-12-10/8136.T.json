@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 1033.5,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.18762772634511293,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.42319823416699476,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.21998199456018872,
+      "direction": "DOWN",
+      "day_change": 0.026315789473684292,
+      "momentum5": -0.003855421686747018,
+      "trend": -0.026026937640799552,
+      "volatility": 0.3361136525640824
+    },
+    "news": {
+      "score": 0.125,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "あなたはどれ狙い？ 【ローリーズファームほか】『サンリオ』冬アイテムが明日12/11登場。ツイード柄キティや黒シナモンなど「可愛いのたくさん」 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QY1pWQzgzQlY1SzBqQkxQdDB1cnZEbnJ0RzdDWFZwblJzOTg2R0N2SGVERlJWOGJZaXg2enctNmF0SlhLOVJMblppTEJYRTNEZ0RYUS10YTF2c1B4RkVKZ2plOA?oc=5",
+          "published_at": "Thu, 10 Dec 2026 03:43:10 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "通院や買い物にちょうどいい…！しまむら×サンリオの「大人かわいいバッグ」キティちゃんだらけでテンション上がる！《購入レビュー》 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1odGtzSThXd2h3RUs0ZnlMWkV0Skx5NThTQ1NoMHR4Q0d0TXlDd29KalZqLTQ3ck9IcTFwLW9kbGMzUTFXbk9jbDBqeHI?oc=5",
+          "published_at": "Thu, 10 Dec 2026 08:41:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "「サンリオ×and ST」コラボ！ グローバルワークなど9ブランドから冬の限定アイテムが登場（ラジトピ ラジオ関西トピックス） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cy1JUXo0UGZYTWd1c1NLTGhER0JIVXEtNTRyZmZZaVhCMUxyN3QtVjlGZWctS2NWbWZwUlYxSjNDNWNNMnlsb2F0MmwxdmlQSzhpem1EQjZucW1rLWUzTThnOHlTbDZMMjl0ZmdhRWZNNjhzcmdzUndXazRmam8?oc=5",
+          "published_at": "Thu, 10 Dec 2026 09:00:52 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "「サンリオ×and ST」コラボ！ グローバルワークなど9ブランドから冬の限定アイテムが登場 - jocr.jp",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxVW1QTGtXV2N6dWhXTEdweXJHaExRd0FvRnhoLW1KNVhKVFVQdGpZZVM0czQzZWxvcnhGTWZMelU0OExoelJOSGhJNU4xM19ZNHJrZ3hB?oc=5",
+          "published_at": "Thu, 10 Dec 2026 09:03:48 GMT",
+          "source_url": "https://jocr.jp"
+        },
+        {
+          "title": "ｙｕｔｏｒｉ[5892]：yutoriが展開するストリートブランド『9090girl』×サンリオの人気キャラクター『ハローキティ』 第2弾コラボレーションアイテムを発表 2026年12月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50MmlnY2Q1TWo4eGU4WWhYLWlNWklQOEdzU0lmc2M4aXRnS21rZlFLQmZFNG9ibDV4Y0xwR1dCLWdxZG55N2w0OFp1X05MQTl2aHh2TzJfTk1BdmZLX3c4Z0NPS2JLb213elE?oc=5",
+          "published_at": "Thu, 10 Dec 2026 11:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.11193313362789735,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-10T20:13:45.949799+09:00",
+  "prediction_date": "2026-12-10",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-10T20:13:45.949799+09:00",
+  "market_data_through": "2026-12-10",
+  "reference_price": 161.1840057373047,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.19508751885621464,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5996114097562937,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.059672053922897685,
+      "direction": "UP",
+      "day_change": 0.0027997326336977046,
+      "momentum5": 0.0037738843213945827,
+      "trend": 0.005580936771819367,
+      "volatility": 0.03806931499957183
+    },
+    "news": {
+      "score": 0.875,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "米FRB、金利を0.25%引き上げ　2027年に追加利上げの見込み - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMzJsVGJfbDk1bHpUXzhlZmZSbEpPYUkwdTR3YjhnaEcwWjdUYmpHZTBVR2pxZEw3YWJWNXN0czdaaHFMWkVtMVlzQWF0ZUN5TUNia2lucTB2MW5tN2I4SdIBZkFVX3lxTFAyWG1hdHVzcHlfSk1zdTZnSWNPWm9mdEwzR2RxazU0LU84YXB6bTBjeVkwUHZ5cS1BNmpNN1FlWnFuMk9ia1p4TFUxMEZ0N2tIOFV1WkxVVko1RzRkWEFfLXN6bVB4UQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 02:48:10 GMT",
+          "source_url": "https://www.bbc.com"
+        },
+        {
+          "title": "FRBが追加利上げ 今後の動きや日本への影響は？ ポイントを解説 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KQ1FZdUEzUzJiSURWS0RJMWd0eVFXOUVVbTg3LUp5LTdpM0xiamZ2ekw1QWpyYW1QcV9GRGZHMEhHVWh2bzJaQncxNzBBMm1xdzhoQTY4aFAwRTlqMTgxZXR1aTFZMU0?oc=5",
+          "published_at": "Wed, 09 Dec 2026 22:01:05 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "日銀12月利上げ1.5%へ、27年も引き上げ継続 物価上振れ防ぐ - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVzJMTlVsM1Y2MC01RUxmX1owSW9TVjNDUkM2OVBMTkp5eUJCd0Q2SnUtOUZQeFVnNE5UT0Yzb2RpTzQ1ZExfSkJMWl9hLVBlZUgwVDZNdmhDV2hxcVpmU2pwMkdMOTZuZ3VMbg?oc=5",
+          "published_at": "Thu, 10 Dec 2026 05:40:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "日銀、1．5％に利上げへ 物価上振れ警戒 12月会合（時事通信） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdHY2U01xdGxaeG9ZOURSRnJGVjZ6VGtlLUY5QmhEeHVoZzd1WnhfNWRXaTd3VzJqR1llM0hWZHpIY2diSG82NnhGQlozLVk3dzBSTk1zcTNnVEE2TTBhdlNkZ1ZpZDVVcmtfT3dqSDF0Q2ZDa194YVp2dnU3dU0?oc=5",
+          "published_at": "Thu, 10 Dec 2026 07:46:14 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "米FRB、今年2回目の利上げ 議長はトランプ氏の利下げ要求メール「受け取ってない」 - CNN.co.jp",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54cTQwTDhFeDE0ZlczSUdiWTVXOFM2cDYwaE0tdTc2bTNUVlI4cV9ra1doUEF0YUhQLURFUV9mbGtLY3NGLWM5MnNjZ01yb09OWkE4MUo0OA?oc=5",
+          "published_at": "Wed, 09 Dec 2026 23:16:00 GMT",
+          "source_url": "https://www.cnn.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.03840348125762788,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.6995820851743584,
+        "oil_pressure": -0.12565212963748462,
+        "japan_risk": 0.08744663214248616,
+        "usd_rate_pressure": -0.11744667406308829
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
