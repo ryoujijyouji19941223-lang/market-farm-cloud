@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-11T20:59:18.255915+09:00",
+  "prediction_date": "2026-12-11",
+  "symbol": "CHFJPY=X",
+  "name": "スイスフラン円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-11T20:59:18.255915+09:00",
+  "market_data_through": "2026-12-11",
+  "reference_price": 187.73899841308594,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.15352931890913274,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5308021955010243,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.07165758705350835,
+      "direction": "DOWN",
+      "day_change": -0.00531939103894663,
+      "momentum5": -0.004881825671290474,
+      "trend": -0.006531664123520131,
+      "volatility": 0.05694673545576705
+    },
+    "news": {
+      "score": 0.5,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "【ドル/円、来週の見通し】ドル/円、日銀利上げでも円安止まらず？162円突破と為替介入警戒の攻防へ＿2026/12/11 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvekM2UWZLbk9jWDFVb2dPNng4a0lqdC1oQ1VyNXNCeUhmdVB3Mlc3T3ZpUkkydkhFTFlQX25oOWluWnZGNVU4LUt1ZGtuQ3dGWU9SS1pTSjk3YUFPYlQzN2xsTQ?oc=5",
+          "published_at": "Fri, 11 Dec 2026 09:50:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "日銀が1.5％に利上げへ、年3回は37年ぶり／防衛費の行方、米半導体流出の追及も焦点 - 日経ビジネス電子版",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qd1JhWmUzejVkT3AzSVMzdmpFcU9aai1ybEFZN3ppWVRsdlZSbUNkMUJhY01YWHZHOGgyaENQMGNaa3psZEVTbnp5Skp0bXl6bnhtSnNYcnktcUlFSlJnSUl1M1dmRlU?oc=5",
+          "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "source_url": "https://business.nikkei.com"
+        },
+        {
+          "title": "日銀、追加利上げ観測強まる 長期金利、再び3％へ。2027年は春に政策金利1.75％予想も 株式の需給、海外勢が焦点に - 健美家",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVzVQU2NjQ3hhSVlzNVczNzg0clBfTmU0MEV6QUFEaGJTYkNvNTdGMWIybUdoSzNxMllKbHNHSmxCZE5YN3lOX1Ruek1KR0drVnFSX0o2NFRURzl2c2RnanhTckFlUmVlVHVF?oc=5",
+          "published_at": "Thu, 10 Dec 2026 21:07:19 GMT",
+          "source_url": "https://www.kenbiya.com"
+        },
+        {
+          "title": "来週の日銀決定会合の関連報道、ドル円の反応鈍い＝ロンドン為替 - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05Tk9kUVhaUkltYnBsbmd2cEhPanFPZ04zTmZLRGE5V1RFSk4wZlJvQ1N1eWxhZGZRY1NIdjg4WHE0dkNESlZXaQ?oc=5",
+          "published_at": "Fri, 11 Dec 2026 10:35:43 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        },
+        {
+          "title": "地域企業、27年度も「今年度並み」賃上げ継続＝日銀調査 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UWXc4UVFOa0FPU00xMkpHSUdaNW40WkozRWRyZHRhc2c1ZERjbXBWLWx2TXJ5MGJnQlJrNi1KVXU2amxaQkdrM092VHdaN1U4SkNyWHNGZkhFOU5GMkhMcENuZXFXTEZpRk5hN0NvSTl3MVZDVE9vbkJkRER2dw?oc=5",
+          "published_at": "Fri, 11 Dec 2026 03:40:09 GMT",
+          "source_url": "https://www.reuters.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.13201439808498044,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.7911065552852758,
+        "oil_pressure": -0.35417915102594955,
+        "japan_risk": 0.11911577924222005,
+        "usd_rate_pressure": -0.1087469847867264
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-11T20:59:18.255915+09:00",
+  "prediction_date": "2026-12-11",
+  "symbol": "1736.T",
+  "name": "オーテック",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-11T20:59:18.255915+09:00",
+  "market_data_through": "2026-12-11",
+  "reference_price": 2331.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.16352854762941346,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.5686197429422228,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.21256175044495124,
+      "direction": "UP",
+      "day_change": 0.012597741094700243,
+      "momentum5": 0.020577933450087516,
+      "trend": 0.016692632984642852,
+      "volatility": 0.24053604188721384
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "(株)オーテック【1736】：決算情報 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VUVVTdVZxR3Q5aExEckpxSC1tQkNsa3IwUm9xd0d5eHl5RFVXUURmWXkyVTNOY2ZmbVBjVFpNTnNaTEpXZTQ4N1gwVXFXNmJ4Zm5mX3NrcGtXZy1qd0M2Vg?oc=5",
+          "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "オーテック[1736]：当社株式の大規模買付行為等への対応方針（買収への対応方針）の導入に関するお知らせ 2024年5月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNUlRY2dxY0t4RnI1UnBjdUN0YnRGR2hYYmN3aVVDNDFKcldkS21UYWlLQlJERHBHYTg1V25pLVVIbW9ZZUtGMmFRWk1HVkhRTmZ3YU1MT2FBOWhmR25JTTZZcFR5MHY5WHc?oc=5",
+          "published_at": "Mon, 13 May 2024 07:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "(株)オーテック【1736】：決算説明会書き起こし - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PTTgxbzZFUnlxMUUtTHF3WUtZbEtnVTktUDdFTUdPczN2TXVtb0VCbWt1dVRuZXlhN2xiM1loQVRUUFVJWUx0cFlEZDNTZWdZcUU0VGVLNzB0bGR0bnEtNC0wSjhpRnFWSFVmd19XcU4ySU9icmJwaw?oc=5",
+          "published_at": "Wed, 17 Jun 2026 07:00:00 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "オーテック（1736）の株価・業績・比較銘柄 - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VOU5QRE1MamhWYkNja1RSeUNKcjhaLWJMS0FIc1ZyUHBycDNEY0xNZS0yOTVjRFQ0RjQ3RFJmajZ2WV95RG5UR21fUVpEQnZRY1lJeA?oc=5",
+          "published_at": "Wed, 27 Apr 2022 18:03:51 GMT",
+          "source_url": "https://shikiho.toyokeizai.net"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.12657704884564414,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.7911065552852758,
+        "oil_pressure": -0.35417915102594955,
+        "japan_risk": 0.11911577924222005,
+        "usd_rate_pressure": -0.1087469847867264
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

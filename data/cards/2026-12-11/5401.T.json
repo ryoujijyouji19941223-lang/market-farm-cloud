@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-11T20:59:18.255915+09:00",
+  "prediction_date": "2026-12-11",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-11T20:59:18.255915+09:00",
+  "market_data_through": "2026-12-11",
+  "reference_price": 670.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.0805952021036825,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.45578840755485595,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.09060094820122923,
+      "direction": "DOWN",
+      "day_change": -0.020754182919737296,
+      "momentum5": -0.020038045871619392,
+      "trend": -0.0013372366391191104,
+      "volatility": 0.20249186269226843
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "日本製鉄(株)【5401】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CVmx5TUl6TGxMX0lYTnVadHZ1b256QUpCY1ctQWx5ZFFaOEtGZ0ZkV0FuYlFvM3hDVF91b0J6Tk9kOFZNSVpPSWxBTUNkOUN0S1Y3TmszM2dNMmVHU2xB?oc=5",
+          "published_at": "Fri, 11 Dec 2026 06:53:40 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄、技術開発本部の英文名称を「NIPPON STEEL Global R&D」に変更…2027年4月1日付 - レスポンス（Response.jp）",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xamdOLWx0bkV5eW0xcTZ0Q3pmYXM1UFAzeURKMERJU1ktSmdMbDZFd0h5OGs2Vm5LeUdwbWlRRkhVdmNVbV9CQkw4c0huMERLQVdNYU94Q1cxOVl2bENF?oc=5",
+          "published_at": "Fri, 11 Dec 2026 01:45:02 GMT",
+          "source_url": "https://response.jp"
+        },
+        {
+          "title": "日本製鉄／研究開発拠点の名称変更／来年4月から／「グローバル」前面に - ニッキンONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82Ym5ZVXhrVVE0UXh4dHMyclRJU05jN2FnRXdnbXhucVJ3QzJ2ZExGM0NRaWhiSzRvQ2ZQTnoydm5RMG1Ha2NQZ041ZmFiLUZlS0xoQnpB?oc=5",
+          "published_at": "Fri, 11 Dec 2026 02:10:00 GMT",
+          "source_url": "https://www.nikkinonline.com"
+        },
+        {
+          "title": "2026-27シーズン 日本製鉄釜石シーウェイブス 出陣式を開催しました - 釜石シーウェイブスRFC",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSGZodnN3bzNERUhqcTJKQVZUSXQ4NWZwUDBCb2VpZk5aYlRzSHRwSE0wdW5xNHcxS19RaTdPUDRwN05ES2pwd0wwR3VQM0g2WGotOUNLaDlKQQ?oc=5",
+          "published_at": "Wed, 09 Dec 2026 11:14:35 GMT",
+          "source_url": "https://kamaishi-seawaves.com"
+        },
+        {
+          "title": "日本製鉄[5401]：変更報告書 提出者：日本製鉄株式会社：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5RTVBTFNVS3RTWk1pRy1BSjdpakQ5RDctUE53Tm9ZS2RYLURfbXJIWnFKbUN0RXlhblU4MU1nbFJwR245NUplUEFqRDB1dWN0bUVmM0lLZGlXY01QNUxvc3ZNVnBzUFhXQnBCMA?oc=5",
+          "published_at": "Wed, 09 Dec 2026 08:59:39 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.12657704884564414,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.7911065552852758,
+        "oil_pressure": -0.35417915102594955,
+        "japan_risk": 0.11911577924222005,
+        "usd_rate_pressure": -0.1087469847867264
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-11T20:59:18.255915+09:00",
+  "prediction_date": "2026-12-11",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-11T20:59:18.255915+09:00",
+  "market_data_through": "2026-12-11",
+  "reference_price": 161.22500610351562,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.14958946190711878,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5719792233768946,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.050644300211422875,
+      "direction": "UP",
+      "day_change": 0.0008132641045341948,
+      "momentum5": 0.0018020228621575818,
+      "trend": 0.005434946722449929,
+      "volatility": 0.03765114448175561
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "FRBが0.25％利上げ 利上げに一段と積極的な姿勢が鮮明に 野村證券・小清水直和 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EcFBGSWVVdzJ6LTlLQjBmVUxlZGtsVlhCZ3R2NURnM2hQa3hSSkFPUTZyY0JaX2Rna2pYMUZGWXpwNTZQQkRud0lnQmZ6d1kyNmJxaHFvZkpkZUlMb1lR?oc=5",
+          "published_at": "Thu, 10 Dec 2026 08:59:08 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "【ドル/円、来週の見通し】ドル/円、日銀利上げでも円安止まらず？162円突破と為替介入警戒の攻防へ＿2026/12/11 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvekM2UWZLbk9jWDFVb2dPNng4a0lqdC1oQ1VyNXNCeUhmdVB3Mlc3T3ZpUkkydkhFTFlQX25oOWluWnZGNVU4LUt1ZGtuQ3dGWU9SS1pTSjk3YUFPYlQzN2xsTQ?oc=5",
+          "published_at": "Fri, 11 Dec 2026 09:50:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "トランプ氏、ＦＲＢが株価1500ポイント押し下げ 「正気でない」と批判 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRlpTSjZiZlNqMUkwUVBERS1aeGV4ZlIwSDh6cjktTmlSeEZBbVA3R3R0cERfVE1TOXNBbFhsd1BNQmFMVnc3WDhBZEswV0Va?oc=5",
+          "published_at": "Fri, 11 Dec 2026 02:52:16 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "米FRB、金利を0.25%引き上げ　2027年に追加利上げの見込み - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMzJsVGJfbDk1bHpUXzhlZmZSbEpPYUkwdTR3YjhnaEcwWjdUYmpHZTBVR2pxZEw3YWJWNXN0czdaaHFMWkVtMVlzQWF0ZUN5TUNia2lucTB2MW5tN2I4SdIBZkFVX3lxTFAyWG1hdHVzcHlfSk1zdTZnSWNPWm9mdEwzR2RxazU0LU84YXB6bTBjeVkwUHZ5cS1BNmpNN1FlWnFuMk9ia1p4TFUxMEZ0N2tIOFV1WkxVVko1RzRkWEFfLXN6bVB4UQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 02:48:10 GMT",
+          "source_url": "https://www.bbc.com"
+        },
+        {
+          "title": "FRBが追加利上げ 今後の動きや日本への影響は？ ポイントを解説 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KQ1FZdUEzUzJiSURWS0RJMWd0eVFXOUVVbTg3LUp5LTdpM0xiamZ2ekw1QWpyYW1QcV9GRGZHMEhHVWh2bzJaQncxNzBBMm1xdzhoQTY4aFAwRTlqMTgxZXR1aTFZMU0?oc=5",
+          "published_at": "Wed, 09 Dec 2026 22:01:05 GMT",
+          "source_url": "https://www.asahi.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.05934225175567476,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.7911065552852758,
+        "oil_pressure": -0.35417915102594955,
+        "japan_risk": 0.11911577924222005,
+        "usd_rate_pressure": -0.1087469847867264
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

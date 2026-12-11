@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-11T20:59:18.255915+09:00",
+  "prediction_date": "2026-12-11",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-11T20:59:18.255915+09:00",
+  "market_data_through": "2026-12-11",
+  "reference_price": 3763.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.20629252301493764,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6089585054827658,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.10886123481743837,
+      "direction": "UP",
+      "day_change": 0.004591796398009995,
+      "momentum5": -0.005365698878261882,
+      "trend": 0.016344642990808955,
+      "volatility": 0.3186649407517863
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "長期金利2.6%割れ、7カ月ぶり低さ 株安でリスク回避の債券買い - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GYUd3b3Z2dDVDVFB6RmhxOGcxOHZhcHFLWUN0Q1Y2VVVZekdkWVJndWNGQ2NnQWVya2JWYkF5eVUzTkFCT0lwQmc0bFZ0ZVkxNDlwbVUtZVRjeWg0R2ZaUnhuTHdVM1Z6WXI3UA?oc=5",
+          "published_at": "Fri, 11 Dec 2026 00:19:01 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "日銀、追加利上げ観測強まる 長期金利、再び3％へ。2027年は春に政策金利1.75％予想も 株式の需給、海外勢が焦点に - 健美家",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVzVQU2NjQ3hhSVlzNVczNzg0clBfTmU0MEV6QUFEaGJTYkNvNTdGMWIybUdoSzNxMllKbHNHSmxCZE5YN3lOX1Ruek1KR0drVnFSX0o2NFRURzl2c2RnanhTckFlUmVlVHVF?oc=5",
+          "published_at": "Thu, 10 Dec 2026 21:07:19 GMT",
+          "source_url": "https://www.kenbiya.com"
+        },
+        {
+          "title": "長短金利差縮小と11 月米ＣＰＩ | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHUHYxWkpVN0phQkdJb3E0SDc3QjBZaTZScFp6b0JpUmZOZXp5b2h0UEhOQVZfSTJiLUt2cGNsSHhpc2k4eV9aRURoaEh4N3h5ZzQxeUVBaDJWYTQ?oc=5",
+          "published_at": "Fri, 11 Dec 2026 02:24:18 GMT",
+          "source_url": "https://www.dlri.co.jp"
+        },
+        {
+          "title": "2027年の金（ゴールド）価格見通し FRBの利上げ打ち止め後、上昇基調に転じるか 野村證券・髙島雄貴 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VWmN6cy03VUtNLXM3bXJmZ1MzRTZEZnFIRHVFcTZQdWM4bjlsM1dsZ1lZdEhOMnhKcEp4aFZ6TnhrRzJubndWN2VYaHVTTHN4eXh5SGo2MDAtVzFKX2tn?oc=5",
+          "published_at": "Wed, 09 Dec 2026 01:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "米FRB、金利を0.25%引き上げ　2027年に追加利上げの見込み - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMzJsVGJfbDk1bHpUXzhlZmZSbEpPYUkwdTR3YjhnaEcwWjdUYmpHZTBVR2pxZEw3YWJWNXN0czdaaHFMWkVtMVlzQWF0ZUN5TUNia2lucTB2MW5tN2I4SdIBZkFVX3lxTFAyWG1hdHVzcHlfSk1zdTZnSWNPWm9mdEwzR2RxazU0LU84YXB6bTBjeVkwUHZ5cS1BNmpNN1FlWnFuMk9ia1p4TFUxMEZ0N2tIOFV1WkxVVko1RzRkWEFfLXN6bVB4UQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 02:48:10 GMT",
+          "source_url": "https://www.bbc.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.17344588892719687,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.7911065552852758,
+        "oil_pressure": -0.35417915102594955,
+        "japan_risk": 0.11911577924222005,
+        "usd_rate_pressure": -0.1087469847867264
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
