@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-14T19:39:00.439732+09:00",
+  "prediction_date": "2026-12-14",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-14T19:39:00.439732+09:00",
+  "market_data_through": "2026-12-14",
+  "reference_price": 161.9080047607422,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.18843996431219076,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5961344293708456,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.08120054783862225,
+      "direction": "UP",
+      "day_change": 0.0021540431258191273,
+      "momentum5": 0.00726638812780056,
+      "trend": 0.006539271344654374,
+      "volatility": 0.03882045031373619
+    },
+    "news": {
+      "score": 0.75,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "ドル円午前の為替予想、日銀利上げをほぼ織り込む 短観への反応は限定的となりそう 2026/12/14 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XeGdDWEM3NG94NmFpWE1qU19VLWU1RGJKZG5qeXNMTldfTTN1Z3QyVXV5czJMeWFWQUk3T2FQVVozUFpnVjNFMmFWdkx5ZlpkdmgyOUNCTWVGeWhmQW5rTGlYSQ?oc=5",
+          "published_at": "Sun, 13 Dec 2026 22:51:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "植田日銀、物価安定に向け追加利上げへ 18日元理事と徹底解説 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lSmsybTZSNkszT2FXbTFadzZReE81YlJabHRtWF9CR1lYU0pPUGRONE9JSVRTckpPNHBvUjY2RDlEQ0dKajZhQ3hzX0NFQlNlU0JLNVdRVUxjd2s?oc=5",
+          "published_at": "Mon, 14 Dec 2026 01:19:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "日銀の12月追加利上げ観測が急浮上…政策金利1.50％、来春1.75％で「長期金利3％台」の足音。日本株の海外勢マネーとJリート・不動産市場に迫る〈2027年・金利上昇の波〉（THE GOLD ONLINE（ゴールドオンライン）） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94VDdZaHVUd2lBc19oUzNrZDE2NE5IMEdEWC1SbW1sSnZrc0c2bWRvdWtmNl9RaXRScEFFcE5mSkJmdTFobHFJdjVuZkhsakRuVDNPamRWaUlXU3ZLd3I4RjhVWndBUjROaXZJLTZ2MEx4TWtsQnpJaTVvWjFlakU?oc=5",
+          "published_at": "Mon, 14 Dec 2026 06:09:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "製造業は91年以来の高水準、緩和環境続き「3カ月ごと利上げ」の声も＝日銀短観 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGdQN2NnaWN3MFptVGV3V25Yck1qZkhZcVhaUk9BeTA2UzZJdU9fMmEzX1lGX01QMG11VGwxdDViSGdkOHNFVXpTTEVlY0ZBbHY5ampsZEE2UVp6c0dobkpiNjhlU3p6SUdsRG5pNm1PWFZLdVhFUXdDQi1IWUlCYVRWLVhhZVA2WHRQYWRjREw?oc=5",
+          "published_at": "Mon, 14 Dec 2026 03:13:13 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "日銀短観 大企業の製造業は7期連続の改善 - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zZ3Z4WHNGN2FiSGItWEt2YUxKaDBneHRFUjhNTVhfYzk1bG5pQmZzeTVxeTlXSERBd2lsc3hwX2h4M3ROYlJWcVhfaWo4UklnY1R6VzZjU3ZNZHJPN2o0?oc=5",
+          "published_at": "Sun, 13 Dec 2026 23:56:02 GMT",
+          "source_url": "https://news.web.nhk"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.038157278546184156,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.15098990143309332,
+        "oil_pressure": -0.20713306809209187,
+        "japan_risk": 0.047286875031938735,
+        "usd_rate_pressure": -0.07929078062261352
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

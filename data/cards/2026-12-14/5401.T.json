@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-14T19:39:00.439732+09:00",
+  "prediction_date": "2026-12-14",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-14T19:39:00.439732+09:00",
+  "market_data_through": "2026-12-14",
+  "reference_price": 680.4000244140625,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.09816249926886166,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.4462194794996279,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.4867160155292879,
+    "direction": "FLAT",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5,
+    "heldout_signals": 76
+  },
+  "evidence": {
+    "price": {
+      "score": -0.13902756122715795,
+      "direction": "DOWN",
+      "day_change": 0.015522424498600751,
+      "momentum5": -0.024795739558959973,
+      "trend": -0.005093859451581029,
+      "volatility": 0.21031663436912165
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "日本製鉄(株)【5401】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CVmx5TUl6TGxMX0lYTnVadHZ1b256QUpCY1ctQWx5ZFFaOEtGZ0ZkV0FuYlFvM3hDVF91b0J6Tk9kOFZNSVpPSWxBTUNkOUN0S1Y3TmszM2dNMmVHU2xB?oc=5",
+          "published_at": "Mon, 14 Dec 2026 06:53:44 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄堺ブレイザーズ vs. ウルフドッグス名古屋(01/17) 男子 第11節【大同生命SVリーグ 2026-27】 - ABEMA",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54WUplMDBZa1E0RGpPcngwZjdKV1E3SG9ZazlQREhfc2xYZXRuNWVZVzlHeVlVNy0tQWtLSWd4Z2Rhb1BWYlR6UlItTTluc3ZBZ0lhTjlCSTNRTHM4TnRIOTFMdXNScFl5azhQWm4zSHAxQQ?oc=5",
+          "published_at": "Mon, 14 Dec 2026 08:20:48 GMT",
+          "source_url": "https://abema.tv"
+        },
+        {
+          "title": "【無料公開】日本製鉄、JFE、神戸製鋼…鉄鋼3社は“昭和な組織”を脱却したのか？社員によるSNS等への「不満投稿」の数と内容を徹底比較！ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93cjVYOVNfalNMNXVYM1U0VVkyOW9OMlc3UGo2U2pVTzVucHlDc19walAyVU1WZ21ieDVjRG1LOWQ0a3J3YkFkczNKcnk?oc=5",
+          "published_at": "Sun, 13 Dec 2026 20:30:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "大林組の低炭素型コンクリート／日本製鉄の施設整備工事で採用／鉄筋コンクリート造水槽構造物 - ニッキンONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91WEwxZDVPdEdkTlhDZUJFVC1MVW9ONU0zdTg2eURtQ1pNVW00NVdJbmdiN2tqR0ZlaGM4VVBqdWJ6UWdpb3l3ak5ZMHZ4aVNNeE0tQ2V3?oc=5",
+          "published_at": "Mon, 14 Dec 2026 02:10:00 GMT",
+          "source_url": "https://www.nikkinonline.com"
+        },
+        {
+          "title": "日本製鉄釜石SWが今季ホーム開幕戦で勝利 新加入の最上太尊選手も存在感示す 岩手・釜石市 - 日テレNEWS NNN",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXBrZk44SS1SZGpnRHhISFloZ0kyUnZPM0xyWnRLSnZWbTFLVGdKRzVvbWdfeEZCUXNUbzM5SnNSN2thVkVPU1E4R3NacVNmOG1GTDk3WWdvdVc0R0tUV3VmZzVuU0VYa1ZfWFg4a0pzN3VEVVdvbndVZVV3VU9jckRNRDVzUQ?oc=5",
+          "published_at": "Mon, 14 Dec 2026 10:20:00 GMT",
+          "source_url": "https://news.ntv.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.024158384229294932,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.15098990143309332,
+        "oil_pressure": -0.20713306809209187,
+        "japan_risk": 0.047286875031938735,
+        "usd_rate_pressure": -0.07929078062261352
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

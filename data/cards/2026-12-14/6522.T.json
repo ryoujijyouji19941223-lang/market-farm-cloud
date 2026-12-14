@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-14T19:39:00.439732+09:00",
+  "prediction_date": "2026-12-14",
+  "symbol": "6522.T",
+  "name": "アスタリスク",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-14T19:39:00.439732+09:00",
+  "market_data_through": "2026-12-14",
+  "reference_price": 824.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.6768184526248319,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.7586099244133909,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.4896727925925004,
+    "direction": "FLAT",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.6,
+    "heldout_signals": 45
+  },
+  "evidence": {
+    "price": {
+      "score": 0.9899921985153494,
+      "direction": "UP",
+      "day_change": -0.004830917874396157,
+      "momentum5": 0.24659606656580935,
+      "trend": 0.20748453297117853,
+      "volatility": 0.8861556859556564
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "(株)アスタリスク【6522】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ueG5qRGRla21DUG81YUhmQ0VKZTFtWGNTSDllYWs4YkhoelMwc3BlVXpVZWJIQkRqdk5UbEF1Y0xHZktKYi00UHBQZnVraEdkVV9wSkpzV0N5aHFt?oc=5",
+          "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "大手アパレル企業「株式会社ワールド」へRFIDリーダー『AsReader』を導入 - 株式会社アスタリスク",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DSGs3X2xPdTZka0cxOUdIQ2lDa1NsLUh0R0NJQ0hlc3Jmb0p3bHZSanNhbjFJX3oyLS04SWVmTThiYndpWnN5M2stTFU?oc=5",
+          "published_at": "Tue, 24 Feb 2026 08:00:00 GMT",
+          "source_url": "https://www.asx.co.jp"
+        },
+        {
+          "title": "アスタリスク[6522]：内部統制報告書－第20期(2025/09/01－2026/08/31) (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWnI4WUNLX3ZrOFB0a08zbU83b1lRY3ZHOEEzSzl1RjlERlJRX2ZsRTR6NlhEUVl4c09qQVBGZDZhbnFURVRvU0lHcGhJU0dmeFV5NVhoSkRaRmxseGZ3TktEOVhtOW83V19uNQ?oc=5",
+          "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "RFIDソリューション販売開始。次世代RFIDソリューション『AsReader BOX-Type』を「coca」旗艦店に導入 ～全国100店舗以上を展開するadapt retailingで店舗DXを実証、中長期の業績拡大へ本格着手～ - 株式会社アスタリスク",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoNnp1MzhONTZfSElhcFJia0pQUi16eFpCajdyQVIyODlTelhKUGpzQWd4M0czRDgxZ2p4XzBtOXJKYXY0V05NT3BUQVE2c00?oc=5",
+          "published_at": "Mon, 10 Aug 2026 07:00:00 GMT",
+          "source_url": "https://www.asx.co.jp"
+        },
+        {
+          "title": "アスタリスク[6522]：アスタリスク、レジに並ばない次世代ショッピングを実現する「RFIDスマートカート」を開発 2026年8月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OQ1pEN1ZpSVh5bk9Pd2hlaFFPQUVCakNtcGNwMHV3UExwQ3dWSWx3QVpjMUNiMmJTWld6Rl9kdDA5ODVuWnNwZE05SkVaV2Y2RFVVd2I0OEFkRXdtV2QwOUh3MVRWZ0F4RUE?oc=5",
+          "published_at": "Mon, 24 Aug 2026 07:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.024158384229294932,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.15098990143309332,
+        "oil_pressure": -0.20713306809209187,
+        "japan_risk": 0.047286875031938735,
+        "usd_rate_pressure": -0.07929078062261352
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

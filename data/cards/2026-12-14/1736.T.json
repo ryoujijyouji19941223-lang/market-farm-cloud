@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-14T19:39:00.439732+09:00",
+  "prediction_date": "2026-12-14",
+  "symbol": "1736.T",
+  "name": "オーテック",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-14T19:39:00.439732+09:00",
+  "market_data_through": "2026-12-14",
+  "reference_price": 2386.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.2667984712825551,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6389966798733324,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.3870216377178836,
+      "direction": "UP",
+      "day_change": 0.023595023595023523,
+      "momentum5": 0.05435262925320372,
+      "trend": 0.023860209331204363,
+      "volatility": 0.244868115053257
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "オーテック（1736）、アズビルと資本業務提携 既設建物の改修対応や保守サービスの拡充、新製品の共同開発へ - ログミーFinance",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LWC1qSE0zaWhKNUdFRWZKUy1GY1ZmVHhSbnF2OGdaRUhZclJPalA2Zl9QVUIzUm1WLXRMNTgyQVVuN1lFUzB4M3ZFOFJxWnVtcEE?oc=5",
+          "published_at": "Thu, 10 Dec 2026 04:00:01 GMT",
+          "source_url": "https://finance.logmi.jp"
+        },
+        {
+          "title": "(株)オーテック【1736】：決算情報 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VUVVTdVZxR3Q5aExEckpxSC1tQkNsa3IwUm9xd0d5eHl5RFVXUURmWXkyVTNOY2ZmbVBjVFpNTnNaTEpXZTQ4N1gwVXFXNmJ4Zm5mX3NrcGtXZy1qd0M2Vg?oc=5",
+          "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "(株)オーテック【1736】：決算説明会書き起こし - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PTTgxbzZFUnlxMUUtTHF3WUtZbEtnVTktUDdFTUdPczN2TXVtb0VCbWt1dVRuZXlhN2xiM1loQVRUUFVJWUx0cFlEZDNTZWdZcUU0VGVLNzB0bGR0bnEtNC0wSjhpRnFWSFVmd19XcU4ySU9icmJwaw?oc=5",
+          "published_at": "Wed, 17 Jun 2026 07:00:00 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "オーテック[1736]：当社株式の大規模買付行為等への対応方針（買収への対応方針）の導入に関するお知らせ 2024年5月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNUlRY2dxY0t4RnI1UnBjdUN0YnRGR2hYYmN3aVVDNDFKcldkS21UYWlLQlJERHBHYTg1V25pLVVIbW9ZZUtGMmFRWk1HVkhRTmZ3YU1MT2FBOWhmR25JTTZZcFR5MHY5WHc?oc=5",
+          "published_at": "Mon, 13 May 2024 07:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.024158384229294932,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.15098990143309332,
+        "oil_pressure": -0.20713306809209187,
+        "japan_risk": 0.047286875031938735,
+        "usd_rate_pressure": -0.07929078062261352
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
