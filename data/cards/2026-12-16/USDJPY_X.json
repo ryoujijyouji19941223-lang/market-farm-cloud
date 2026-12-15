@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-16T01:41:30.027576+09:00",
+  "prediction_date": "2026-12-16",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-16T01:41:30.027576+09:00",
+  "market_data_through": "2026-12-15",
+  "reference_price": 161.95799255371094,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.18203948601052336,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5897863873758233,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.09895362795714772,
+      "direction": "UP",
+      "day_change": 0.0033950119519772226,
+      "momentum5": 0.010141405420385663,
+      "trend": 0.007339111987421321,
+      "volatility": 0.039232186121527436
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "米ドル円161円台が続く FRBハト派ピボットの有無とタイミングが焦点 野村證券・後藤祐二朗 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tSjFSd1NOOUdCQkRSWllfOXJGNmpNeWxZcW1HOFg4eXZXV01yQk56UEM4eHEwWDZaMXIyWnFSV09jM1JyRTJTWV9IYi0wQ3drODlNRzVKX1FDMDRnOGJr?oc=5",
+          "published_at": "Tue, 15 Dec 2026 08:41:31 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "日銀12月利上げ織り込み済みでも161円に高止まり 2027年も続く円安戦で持つ武器 - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1adUc0YUVoSHRPT1pMY3daOGN5NjVwRkdpOFBoYUZiSEVHc2ZRdEFJNEpHb0lxWFlZdzUzbFEzLVVYMjF5NzJNOFNWRnc0MVNBMkcxTFF5ZzZadw?oc=5",
+          "published_at": "Tue, 15 Dec 2026 02:00:00 GMT",
+          "source_url": "https://media.rakuten-sec.net"
+        },
+        {
+          "title": "日銀1.5％に利上げ公算大 ローン世帯は30代で4万円負担増も 年3回の利上げか（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oVU1CMXp0dkRpekdmQXFlUW9KOFJlUW9tNkIxMHpNTGs1R1BmX3M0QjU1NGxnN1FWX2FZb1dTc2h6aTFYQUtEM1hWSlA4Zkthdi1GazJnRmRnbl9KZ2dWczFiTzJmaXp0SzhYZS1uRURGdFRpYUh4VWtYSlpWRXM?oc=5",
+          "published_at": "Tue, 15 Dec 2026 00:55:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "米FRB、金利を0.25%引き上げ　2027年に追加利上げの見込み - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMzJsVGJfbDk1bHpUXzhlZmZSbEpPYUkwdTR3YjhnaEcwWjdUYmpHZTBVR2pxZEw3YWJWNXN0czdaaHFMWkVtMVlzQWF0ZUN5TUNia2lucTB2MW5tN2I4SdIBZkFVX3lxTFAyWG1hdHVzcHlfSk1zdTZnSWNPWm9mdEwzR2RxazU0LU84YXB6bTBjeVkwUHZ5cS1BNmpNN1FlWnFuMk9ia1p4TFUxMEZ0N2tIOFV1WkxVVko1RzRkWEFfLXN6bVB4UQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 02:48:10 GMT",
+          "source_url": "https://www.bbc.com"
+        },
+        {
+          "title": "日銀は中立金利を起点に柔軟な金融政策運営へ＝ＮＹ為替 - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YMmFWQllfel9BQzNMVFNPT3FTMC15Wk9ubDFIcklIeTdOc1ViSkl5MnBKZk1nMFItWHBIYmwweHhGY1VNVWhlcw?oc=5",
+          "published_at": "Tue, 15 Dec 2026 15:31:43 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.05667345999775264,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.5420500834976638,
+        "oil_pressure": -0.3858305020946301,
+        "japan_risk": 0.047286875031938735,
+        "usd_rate_pressure": -0.08222913540131649
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

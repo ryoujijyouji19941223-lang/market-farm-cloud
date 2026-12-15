@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-16T01:41:30.027576+09:00",
+  "prediction_date": "2026-12-16",
+  "symbol": "CHFJPY=X",
+  "name": "スイスフラン円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-16T01:41:30.027576+09:00",
+  "market_data_through": "2026-12-15",
+  "reference_price": 186.50900268554688,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.08271025539010904,
+      "factor_agreement": 0.5,
+      "reason": "news_unavailable"
+    },
+    "direction_score": 0.46953565395060215,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.10159461010390476,
+      "direction": "DOWN",
+      "day_change": -0.0030148410899301092,
+      "momentum5": -0.00842474246374092,
+      "trend": -0.008530919503652812,
+      "volatility": 0.06466966043447656
+    },
+    "news": {
+      "score": null,
+      "status": "ERROR",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E3%82%B9%E3%82%A4%E3%82%B9%E3%83%95%E3%83%A9%E3%83%B3%20OR%20CHFJPY%20OR%20SNB%20OR%20%E6%97%A5%E9%8A%80&hl=ja&gl=JP&ceid=JP:ja",
+      "direction": "UNKNOWN",
+      "headlines": []
+    },
+    "outside_wind": {
+      "score": 0.09083947012969204,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.5420500834976638,
+        "oil_pressure": -0.3858305020946301,
+        "japan_risk": 0.047286875031938735,
+        "usd_rate_pressure": -0.08222913540131649
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-16T01:41:30.027576+09:00",
+  "prediction_date": "2026-12-16",
+  "symbol": "1736.T",
+  "name": "オーテック",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-16T01:41:30.027576+09:00",
+  "market_data_through": "2026-12-14",
+  "reference_price": 2386.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.2761839156521048,
+      "factor_agreement": 0.5,
+      "reason": "news_unavailable"
+    },
+    "direction_score": 0.6342200668101851,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.3870216377178836,
+      "direction": "UP",
+      "day_change": 0.023595023595023523,
+      "momentum5": 0.05435262925320372,
+      "trend": 0.023860209331204363,
+      "volatility": 0.244868115053257
+    },
+    "news": {
+      "score": null,
+      "status": "ERROR",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22%E3%82%AA%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%22%201736%20OR%20%22%E3%82%AA%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%22%20%22%E7%A9%BA%E8%AA%BF%E8%87%AA%E5%8B%95%E5%88%B6%E5%BE%A1%22%20OR%20%22%E3%82%AA%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%22%20%22%E7%AE%A1%E5%B7%A5%E6%A9%9F%E6%9D%90%22%29&hl=ja&gl=JP&ceid=JP:ja",
+      "direction": "UNKNOWN",
+      "headlines": []
+    },
+    "outside_wind": {
+      "score": -0.08672801335962621,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.5420500834976638,
+        "oil_pressure": -0.3858305020946301,
+        "japan_risk": 0.047286875031938735,
+        "usd_rate_pressure": -0.08222913540131649
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
