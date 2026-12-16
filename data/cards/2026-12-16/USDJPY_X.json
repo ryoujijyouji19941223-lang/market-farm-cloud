@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "model_version": "market-farm-live-v0.6-news-quality",
-  "status": "OPEN",
+  "status": "SETTLED",
   "created_at_jst": "2026-12-16T01:41:30.027576+09:00",
   "prediction_date": "2026-12-16",
   "symbol": "USDJPY=X",
@@ -87,6 +87,34 @@
     "live_news": "Google News RSS headlines",
     "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
   },
-  "outcome": null,
-  "review": null
+  "outcome": {
+    "market_date": "2026-12-16",
+    "price": 162.0030059814453,
+    "change": 0.00027793273443688093,
+    "direction": "FLAT",
+    "correct": false,
+    "scored_forecast": true,
+    "settled_at_jst": "2026-12-16T04:59:30.647697+00:00",
+    "target_policy": "FIRST_TRADED_MARKET_DATE_AFTER_REFERENCE",
+    "price_source": "yfinance daily adjusted close"
+  },
+  "review": {
+    "result_type": "動くと読んだが横ばい",
+    "supporting_factors": [
+      "price",
+      "news"
+    ],
+    "opposing_factors": [
+      "outside_wind"
+    ],
+    "neutral_factors": [],
+    "unknown_factors": [],
+    "factor_directions": {
+      "price": "UP",
+      "news": "UP",
+      "outside_wind": "DOWN"
+    },
+    "actual_change": 0.00027793273443688093,
+    "note": "This is a mechanical post-mortem classification, not a causal proof."
+  }
 }
