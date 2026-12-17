@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 670.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.17638302781274467,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.4345339958071245,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.4417592456636311,
+    "direction": "DOWN",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5,
+    "heldout_signals": 76
+  },
+  "evidence": {
+    "price": {
+      "score": -0.194255036523484,
+      "direction": "DOWN",
+      "day_change": -0.00044754259052948164,
+      "momentum5": -0.020754182919737296,
+      "trend": -0.014217321016585793,
+      "volatility": 0.2139078907836943
+    },
+    "news": {
+      "score": 0.16666666666666666,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日本製鉄傘下のUSスチール、4億7,500万ドルで自動車向け高級鋼を強化 28年稼働へ（ビジネス＋IT） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fVUxSMy1yd2FYdEdqdld0TGVOeGZyRlNfUXpjNHlETUxGTVRqaFA0NE9yYnhLOE5wZVhuNW8yVXJRUzhBMEp2RF9oYmh6aDBncTk3cVdra2tzOC1ydFNDY0xBVGFzcW9HUHhTUFJkSXAtcmJtSVJCQWhfOWlzLTQ?oc=5",
+          "published_at": "Thu, 17 Dec 2026 00:15:06 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄／インド鍛造合弁を子会社化／車用クランク軸、成長市場捕捉へ - ニッキンONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZjBnd3lMeENYRXpoeVBPOG1xcGpWdUVfdmJtRHZOYmNDbkNvVXN1OEtLWmZBMlpEVFdsX2M3aUVjZEJPZ2l3SUF4SFd6cnhEN3VVLW1B?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:10:00 GMT",
+          "source_url": "https://www.nikkinonline.com"
+        },
+        {
+          "title": "日本製鉄、USスチール買収の成果は？ 社長が語る利益1兆円への道筋 - マイナビニュース",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vcjZicGoweGtqcDlLRC1pcTBxNzdOTFVCZGpiRE9DbjBfemtaYzIwN2RCdm1FVVVWUGdoZkIxYTFZTEhYMnEyaHJKdkx4ektuS2VWN3FNTU9aUHZsTmhENTdjRUV5VmZw?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source_url": "https://news.mynavi.jp"
+        },
+        {
+          "title": "｢子供が将来製鉄所で働くと言っている!｣日本製鉄のUSスチール買収で一変した｢瀕死だった鉄鋼町｣の現在地【2026年10月BEST】 - PRESIDENT Online（プレジデントオンライン）",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JbERTTnc2ZV9IMFNEZ0p3MElXQ2JnN0FYc2dkeWlReEtNSTgtNkpVZXk0ejFMaW9adnpMdEU5dlVheUdvYTVlcmRxVndNMXJKQWd5YU5qMi0?oc=5",
+          "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "source_url": "https://president.jp"
+        },
+        {
+          "title": "【鉄鋼3社に明暗】日本製鉄、JFE、神戸製鋼の3社とも“増収増益”だが…「稼ぐ力が落ちている」のはどこ？ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mM1FLMW9XSTViNkl2aGRsLWw4RXhJVUYtSWZhTGs3cGtLWk1HOWUtQ2g1Y281WEtYeGVaWEVoU1lTaG5TUklzWDZxU20?oc=5",
+          "published_at": "Tue, 15 Dec 2026 19:25:00 GMT",
+          "source_url": "https://diamond.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.10637513095628123,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

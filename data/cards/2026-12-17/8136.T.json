@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 955.2999877929688,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.36301668690111744,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.3169926300142528,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.5103829665554047,
+      "direction": "DOWN",
+      "day_change": 0.004944258707911597,
+      "momentum5": -0.07566522709920775,
+      "trend": -0.032573323748081195,
+      "volatility": 0.3609375695843563
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "サンリオ新作グッズが“レトロ”可愛い！ 筆箱風ケース、がま口コインケースなど販売（インサイド） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNG5vNUprY19wZ3FzdnU1SUlvRFExLWJ0Z1Yxb3M3cHo2dDJPR09nZlktcUttQi1mM2NyN2lmY3hvM0pEdVJkSHl2WXlEZFFzeGFTbXI0NUl1MlhGbkxiUFQ1Q3ZqS0hNeUk0WTZHRTJfMHlEUHdxckxVU3ZlTG8?oc=5",
+          "published_at": "Wed, 16 Dec 2026 11:45:03 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "しまむら・アベイルで「サンリオキャラクターズ」グッズが発売！出先で活躍するショッピングバッグ、巾着など豊富なデザイン - インサイド",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByYmdld3cxWXR2UkFuUG1RUE1aYTlGdU8tbXNoZUVsMFFILXpxSzBJci1uN0oxTklMcHdqeFBsbUdveWppSjhDVDRIcmF5dmw2RmQyTmh3Wm43Y1RQaER5dUYtRmZDRU1kS3c?oc=5",
+          "published_at": "Fri, 11 Dec 2026 23:15:03 GMT",
+          "source_url": "https://www.inside-games.jp"
+        },
+        {
+          "title": "なにわ男子、サンリオキャラとこたつ囲み“仲良し” 『サンリオ パーティランド』新CM&メイキング映像公開 - オリコンニュース",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQ3VXRDFfbFpDa1FWbEVhLVp5MFdwb2lGcHhiZUU2SldKcDhvZi1kMHBaMU5nQ0tmNmpsQmlyY3VEcjR4eEVmdkVsNElHZmwyckVmQkFB?oc=5",
+          "published_at": "Wed, 16 Dec 2026 19:00:00 GMT",
+          "source_url": "https://www.oricon.co.jp"
+        },
+        {
+          "title": "サンリオキャラクターズ オーナメントチャーム＆チョコボーロ（バンダイ）2026年11月16日発売 - 日本食糧新聞・電子版",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GMTVHMC0tWTVMZXBTUmI2UW9vU0hOZ3NOMHZnRUdQdWtWSnBjUGgxYnFEdVFIdllpcERmNHEwYV8xYmwzWDIxcXhidm9jcUZ4MmJ3aUF1NndUam8?oc=5",
+          "published_at": "Wed, 16 Dec 2026 22:22:00 GMT",
+          "source_url": "https://news.nissyoku.co.jp"
+        },
+        {
+          "title": "なにわ男子、ちゃんちゃんこ姿でこたつを囲む！ サンリオキャラクターたちとの新CM＆メイキング公開 - 推し楽",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sX3IwZWxERng0WUFqVDZNaVV6STIwOVppTFhIeU1WSUh6NG43eGR2RzJpeG9Ib2FDWlBiZEQ5ODQzQU9QUDRyR1hyOUZOLVhkXzJiWkQ4bEczRXpoaUFKN0xDS0xzRFRYaVg2MWdkQWxQUW8?oc=5",
+          "published_at": "Wed, 16 Dec 2026 19:05:09 GMT",
+          "source_url": "https://fan.books.rakuten.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.10637513095628123,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

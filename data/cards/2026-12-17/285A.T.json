@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 9679.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.11340491652254883,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5294376592035177,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.049556833645745056,
+      "direction": "UP",
+      "day_change": 0.10591864716636201,
+      "momentum5": 0.016061305899643052,
+      "trend": -0.0018309701909120513,
+      "volatility": 1.2284399536154316
+    },
+    "news": {
+      "score": 0.375,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "第8世代BiCS FLASH™ QLC フラッシュメモリを採用したPCIe - KIOXIA Corporation",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RenZuazRmd29FY3dnV0VkZDc1U19VSEZkUWROWHEwcUp0MzdpbVREeWFITkJkTUxKb255R0c2eGlWclZPUkFyZnd0QWdHU3hSRE1aR2lpZzBBSENDai1uTFVnR0Zkd0JuVjZHTHZFQV8?oc=5",
+          "published_at": "Wed, 16 Dec 2026 02:11:25 GMT",
+          "source_url": "https://www.kioxia.com"
+        },
+        {
+          "title": "AI･半導体だけじゃない？キオクシア関連の銘柄に透ける新材料 - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03Zk1nOC05dHBZQm9tTEVTSXdJcEIybFl5MlVYaFJUZXJOenJ0TkxOVWl6VmFIUERHUzRUQ1hLaUNJWElrZ0xxeVRhd3JvU3ljZ08wQlg1NA?oc=5",
+          "published_at": "Wed, 16 Dec 2026 02:30:00 GMT",
+          "source_url": "https://shikiho.toyokeizai.net"
+        },
+        {
+          "title": "話題株ピックアップ【昼刊】：ペプドリ、キオクシア、ＳＢＧ - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BQm1vN19MdDJYQ1FpX0xNZ1dsSEN1NHpMY25LNHkzSTFvb1phRnVyVHlQS2pOVWljMlJjNFhIR0dNa1hRbkNfel8zUkg5WGlQUEtoRFpuMjJGV2pWNGZtVA?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:40:40 GMT",
+          "source_url": "https://kabutan.jp"
+        },
+        {
+          "title": "【日本株】キオクシアは12月22日を過ぎると需給改善か!? AI･半導体株は｢期日向かいの買い｣がおすすめだが、あくまで“逆張り戦略”なので資金管理は厳格に！ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tdy1nSjI0VnBmejIyblBMNnA3UXJ3MkJWUnhpZXF0SzhicFBlMnlkaExYUjJLSzYxaWRrMlJMMmpUbDhYSlVJWXhIZmtMVUJGd2lv?oc=5",
+          "published_at": "Tue, 15 Dec 2026 10:00:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "日経平均は492円高でスタート、キオクシアHDやニデックなどが上昇／寄り付き概況(フィスコ) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnFPeGFYWjVLZEVNZzRsX3FGOG85M3VjOVdFN0VZUUhHU0tscjNhNko1RTFtUmJLUllHUUZFX2ZkV3FmdlJWUGZzTzRQSi1xUDhzTXJITlNJVEZjcmdtYjdPY09fRDU5cUNieXZocFBGRk0zT0VRRDItM2VSUGxfbmRraXd5Y1k?oc=5",
+          "published_at": "Thu, 17 Dec 2026 00:34:26 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.10637513095628123,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

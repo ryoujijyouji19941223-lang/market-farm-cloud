@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "8316.T",
+  "name": "三井住友FG",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 2878.5,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.3913475981000375,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.3033182063286806,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.44373213836013264,
+    "direction": "DOWN",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5857142857142857,
+    "heldout_signals": 70
+  },
+  "evidence": {
+    "price": {
+      "score": -0.552046071259699,
+      "direction": "DOWN",
+      "day_change": 0.018037135278514693,
+      "momentum5": -0.057774140752864134,
+      "trend": -0.048777866867255826,
+      "volatility": 0.34762599085112156
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "三井住友フィナンシャルグループの保有銘柄一覧 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SREFrZTlzaUh6T3kzTEQ3QTI5VkhhQXpoZldJR3p3cGxSeVV4WGRQdW5STkd6MGRKRlAwZkFqT3oyV0Q4dXBTVndmcHI5RGk4S1pfeUJDaDdjRmUz?oc=5",
+          "published_at": "Tue, 15 Dec 2026 23:04:27 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "「セグメントを絞るのではなく、広げる」——SMBCグループCDIO 磯和啓雄氏が描くデジタル時代の成長戦略 - cio.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNV0RUWWY0UDBWVmpJSDhVVHVRcGY2SWhSMERxd1hpb2NxdURyQTNrZkV1RW81bmphVTI4STB0TTJVeXhjc1hqd2R5aFBJTk1Fai10Mk8tQkdMY1NYSE96QW5laFJvYk5kaFV4aXY4MkczSmpGdDNGRGo4Qjd0NFhDMGN5dDB5enBfUVVfUDdTZDRCdlVVc0NlMmp0RDYzVmJHMlYzWlZVcWdSLTBXZkdSVTBNZ1VOVEI2aTFsdWxhRXVQNDdMazFPM2lzc2lTeTBVa0VIS2d2TDZwYjQybU1obXkzcnA5Nm5MTGFXbGRCd0NRTVpHZnNreVBKWnBkSEl0NHhZQndjT2wwNDdSNkdkNjNkTjFSRGRrT3Y0R2FiSXg0dTROWUZzRHhKcVBqQnhEOWo0OHlkVXhoODA?oc=5",
+          "published_at": "Mon, 14 Dec 2026 23:47:13 GMT",
+          "source_url": "https://www.cio.com"
+        },
+        {
+          "title": "SMBCグループ、富士通、ソフトバンク、健康・医療分野での業務提携に合意し、持続可能な医療の実現に向けて国産ヘルスケア基盤を構築〜国民の健康寿命延伸と医療機関の経営効率化、国の医療費抑制に寄与〜 | 企業・IR - ソフトバンク",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Xd1lzblUxbmh1OFNEd3Q2S2R0QS1oR0E5MHplb3FVeng2QVk3al80b25FTjF6cVQ1WmQ3ZDctbE5udFdPZHhTLXFIeDdBNi1NSFlLcktSa2hNNDhHZ0IwVWx4VjZnV0NwdUFxNkw2QQ?oc=5",
+          "published_at": "Tue, 19 May 2026 07:00:00 GMT",
+          "source_url": "https://www.softbank.jp"
+        },
+        {
+          "title": "三井住友フィナンシャルグループ[8316]：剰余金の配当（中間配当）および配当予想の修正に関するお知らせ 2026年11月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sb3pIN1JSTFVHS3FYUmRiVFJhektRTFFKb1gtVUFnSG9YTEVEd1JhTlhCci05WW5ROHlqa1ZYd0Fyb3JlYnMyNnNuNHRxYVg3RTZiLTAyN09yVGVOVVhfM01FTlh1a3B0ZWc?oc=5",
+          "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.10637513095628123,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

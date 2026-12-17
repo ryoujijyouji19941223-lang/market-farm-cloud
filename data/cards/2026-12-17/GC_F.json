@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-16",
+  "reference_price": 3695.300048828125,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.17938761602707548,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5611023999039053,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.04755466641660764,
+      "direction": "DOWN",
+      "day_change": -0.011449679706265758,
+      "momentum5": -0.028013046091897364,
+      "trend": 0.008057702723824445,
+      "volatility": 0.32621376382526796
+    },
+    "news": {
+      "score": 0.75,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "ターミナルレート「1.5％」と考える企業が約3割 金利上昇と原材料高のジレンマに悩む業種も - 東京商工リサーチ",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WUWtRZjVkcEFyam54T3hITHhYNUZDR1NJZzBKS3hfeGFfd2NacXVmUlRESmhsLVRJeXowOFF0N2pEMHlfME9yZGxRY29wNlE1dFBNa05tU1UzbEczLWtrX3ZLVlk0UQ?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:02:27 GMT",
+          "source_url": "https://www.tsr-net.co.jp"
+        },
+        {
+          "title": "個人向け国債の金利2%超えで注目！過去の金利推移から今後の見通しまで解説 - イオン銀行",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QcnlvTzRQTk9RbUZqSVJlRllvTTVhWkJ6TWRjOV92OElLYThrUFFxU2ZMdVZkS2hyb3ZfaFdkeWNPa29sc0JIM1pVaU5LaUpqM2o3ZGJHczZXWmQxS3hmSkExalM5d0VQUXdxdEpSXzhFMGlwQ3c?oc=5",
+          "published_at": "Wed, 16 Dec 2026 00:00:33 GMT",
+          "source_url": "https://www.aeonbank.co.jp"
+        },
+        {
+          "title": "米利上げ継続で、長期金利は低下傾向が続くと予想 ドットコム・バブル期と比較 野村證券・宍戸知暁 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FZXdZRVliVkVDbWxqcUd4M2JUTkR4VU8wdzVmYXhzVHIzZFRGa25kSU1rX0hyUXdXR3g2cE5wMHVRVEhuUkdkRUNyZ0lOY1RlbXlwQ0QyVzNQNzRHbHhR?oc=5",
+          "published_at": "Mon, 14 Dec 2026 07:30:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "金利上昇下の東京・大阪で異なる投資用ワンルーム市場動向 TOCHU - ニッキンONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSa191cDJlQ1ROb1NSUWU3MU5QOWxNVFhyREFTanlybjl1Mk54ZzNHOHRyaldBWjJLNlN4WllKVjBMVm9RanpfR2ZiR2cxZjZoUzFhRDV3?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:00:00 GMT",
+          "source_url": "https://www.nikkinonline.com"
+        },
+        {
+          "title": "日銀利上げ継続シナリオ「27年央に金利2％」阻むリスクを総点検、警戒すべきAI市場の急変 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16ejFNN3lFSi1Ea3VkcXdyUUh1eFNSWGw5ZkthRHBjVVFNbWJUaGJVMUFoTkdxd01EQkFFVG4yd21Db210TU1VZ1owQUQ?oc=5",
+          "published_at": "Wed, 16 Dec 2026 19:13:00 GMT",
+          "source_url": "https://diamond.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.13033628575854855,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

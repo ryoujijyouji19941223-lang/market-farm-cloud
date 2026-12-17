@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "7974.T",
+  "name": "任天堂",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 8459.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.3201390434042396,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.34024430362643543,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.4473276084717609,
+      "direction": "DOWN",
+      "day_change": 0.015730067243035606,
+      "momentum5": -0.06447688564476883,
+      "trend": -0.027930850972515464,
+      "volatility": 0.420786934382108
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "【12月15日追加】「ファミリーコンピュータ＆スーパーファミコン＆ゲームボーイ Nintendo Classics」に追加タイトルを配信開始。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTMyQjE1MlhZdWlIMEs2X2VJZ0hnU3VmY1VPMEFSdFFzanR2UmgtQkJycVptU3hQVHZXZzNBQ2hKYkVCZFp1d3NGUkx2VjJLNERvbmxqLVhNb0M5NFl0UFJCTUZoV0lCcWhqay1XeklDS3g4bmdLUElkcjl3M3pxcGF2czJPdw?oc=5",
+          "published_at": "Tue, 15 Dec 2026 01:05:25 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "『ファイアーエムブレム 万紫千紅 エキスパンション・パス』追加コンテンツ第2弾の配信が12月16日に決定。新たな仲間「アンナ」の加入やコラボアクセサリーが手に入る無料アップデートも同日配信。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOHR1X0NLMUhUd1RScmtyWjBlZTQ0Y0d3VmEtbzBaWGRSY0FEdVExWHFOZkpMY0lwOFF2a3NqT05Qb09iRDRvUUdUMU1QYlZhN2VyLUxMOGVyR3Y0dHFudzdvSE1YakpQM29WUy1SM3otdTdWMU9WcUYxOEFVM3ZDREpfam1HQQ?oc=5",
+          "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "平成 新・鬼ヶ島 前編 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3kzM3lNUXphYU1lbGlYeDBUWndXdnJ5QWwxU1piVmxnZ3R4ejVVNW53YTNUM05sZnZtWjl4ME8yMlFQUlVyQnVNQVpSSVoxZE84M2ZrMXItdXhwZDRlS2ZBd0pOT0pkc0Ffc3dPMl9zaElqWHV3R2M4cTFkWFBOdkIyUDVNdw?oc=5",
+          "published_at": "Tue, 15 Dec 2026 11:26:50 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "みんなでわいわい、新感覚ナゾトキ「レイトン」シリーズ最新作『レイトン教授と蒸気の新世界』が、Nintendo Switch 2 / Nintendo Switchで本日発売。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS1NMQ1JUSEYwckFIdnFiZnZEVzVRa0UyOFlKM2RXM0tqWGxkcWY4U3c2MmNlTmhvMXE3Y3BlY2Fib1cxazVWaWF5aW81dzA3ZWEwOGRKZ2hyWWZQczJaWWpvNE80bC1GSWZLQ3FMeHpVMjVpM24ta3dfSEhRRE1DMHBla3hSQQ?oc=5",
+          "published_at": "Thu, 10 Dec 2026 01:04:43 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "「Nintendo Music 2026 〜今年の振り返り〜」を公開中。『Nintendo Music』で2026年に配信したゲームソフトをまとめてご紹介。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXgza0FPeFJ6WE80c0hPakpyQVhjZllHMHR6bWt0N2E3WENGbE9PalNrM3B1M2JjWHJDR29rTUpmdWZySDRoakZFSHI3X0xxaDBIeWRUamNUR01udG9IdktfUm9fZ2ZoM0pIVUNScVpiM3B3MHhPSGtQM3JkTXIxMVNkRGEwQQ?oc=5",
+          "published_at": "Tue, 08 Dec 2026 01:23:51 GMT",
+          "source_url": "https://www.nintendo.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.10637513095628123,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

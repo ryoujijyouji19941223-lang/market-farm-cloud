@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "6522.T",
+  "name": "アスタリスク",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 940.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.689082145971511,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.7502953004332119,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.45559582361813555,
+    "direction": "FLAT",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.6,
+    "heldout_signals": 45
+  },
+  "evidence": {
+    "price": {
+      "score": 0.9898909946001011,
+      "direction": "UP",
+      "day_change": -0.04081632653061229,
+      "momentum5": 0.13526570048309172,
+      "trend": 0.26251768033946266,
+      "volatility": 0.9329470809426702
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "エボ　ファンド（Evo Fund）とエボリューション・キャピタル・マネジメント・エルエルシー（Evolution Capital Management LLC）が株式会社アスタリスク＜6522＞株式の大量保有報告書を提出 - ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQkNTUVFCcDJBOTgyU3kxZnpuN2h6MUpTbmRKUlV5V3cwV0t0dnFwQnJKdGNJMGZpbUx1R2hVZENlM2ttdWJ4azU5WWMtNk1seFYtc1AzdHpZb3ozWWVOa0VQeWtLN1hkQUZFSzMzUGN4Y0JGTmVFRlp0VW0tNm5IYzhsRk_SAYoBQVVfeXFMT1FvWjhKREk3MkxPZU5iZjMwTlM3RXZyWTRBV3hrUGRlQy02cTR2bng5SmhJeWxoSVZQNWhrNkowMEpobnppZnlfM0VaalBYVUctZ01nbGxwQU1SbmNfSjZQVjQ5YngxUWVpV2dpR3hDNkdFZVFjLWJaQWJ3Vl9uUm5xZUFfLVpuaTNR?oc=5",
+          "published_at": "Thu, 17 Dec 2026 01:49:00 GMT",
+          "source_url": "https://topics.smt.docomo.ne.jp"
+        },
+        {
+          "title": "アスタリスク[6522]：アスタリスク、レジに並ばない次世代ショッピングを実現する「RFIDスマートカート」を開発 2026年8月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OQ1pEN1ZpSVh5bk9Pd2hlaFFPQUVCakNtcGNwMHV3UExwQ3dWSWx3QVpjMUNiMmJTWld6Rl9kdDA5ODVuWnNwZE05SkVaV2Y2RFVVd2I0OEFkRXdtV2QwOUh3MVRWZ0F4RUE?oc=5",
+          "published_at": "Mon, 24 Aug 2026 07:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "RFIDソリューション販売開始。次世代RFIDソリューション『AsReader BOX-Type』を「coca」旗艦店に導入 ～全国100店舗以上を展開するadapt retailingで店舗DXを実証、中長期の業績拡大へ本格着手～ - 株式会社アスタリスク",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoNnp1MzhONTZfSElhcFJia0pQUi16eFpCajdyQVIyODlTelhKUGpzQWd4M0czRDgxZ2p4XzBtOXJKYXY0V05NT3BUQVE2c00?oc=5",
+          "published_at": "Mon, 10 Aug 2026 07:00:00 GMT",
+          "source_url": "https://www.asx.co.jp"
+        },
+        {
+          "title": "札幌市、65歳以上の介護保険料値上げへ 749円増6522円 利用者増見込みで - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tblJfUzUtNGxzMDg0MkVlWFZtSExIanlmN21jbUNlcjRBWUE4MmhReEg3SDkxZnZLTVlnU3d5dmlDbXA2cjJwOHhCRzQybU4wU3AxaExDTXZqdw?oc=5",
+          "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.hokkaido-np.co.jp"
+        },
+        {
+          "title": "アスタリスク[6522]：2026年８月期通期連結業績予想の修正及び特別損失（投資有価証券評価損）の計上に関するお知らせ 2026年8月31日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYTEV5dFVyVDl5Njg5TTJxbDJEQk5xREh2OW1FbDJYRkNycDVLQUt4Ykx1MU9qcUFiQkZSaGxTN3M5eXB1M3hKNjJqTjlLcWQtZkw0QWhpYWp6a2dCcHN3VkdNeXBZNTBRY3c?oc=5",
+          "published_at": "Mon, 31 Aug 2026 07:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.10637513095628123,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

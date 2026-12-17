@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-17T12:11:25.031600+09:00",
+  "prediction_date": "2026-12-17",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-17T12:11:25.031600+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 162.1269989013672,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.21207761125581176,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6129678566124276,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.09086747850916334,
+      "direction": "UP",
+      "day_change": 0.002064363942204217,
+      "momentum5": 0.006412434965393121,
+      "trend": 0.008183634940688078,
+      "volatility": 0.038168614693049475
+    },
+    "news": {
+      "score": 0.875,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀が金融政策決定会合 利上げを最終判断の見通し - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1URGM1dTJsYkxHam5hak1kZnNGbUxCM2I0MWc0LXBqdUhjNExUQVZsSXpzM0x0MTFXOWhSSjNfZGNTN3Uxc01NM3Q5bTdDMVFnQ1h3Y283MzJsTEZuZVRV?oc=5",
+          "published_at": "Wed, 16 Dec 2026 19:09:07 GMT",
+          "source_url": "https://news.web.nhk"
+        },
+        {
+          "title": "27年も利上げ継続、いつまで続くか 18日の日銀総裁会見ここに注目 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03dlVIVm95MXBSendHSjY3U1dQYUwwUkw0d1dCNVk0SUowRU0yUG1yZDctUmgyN3p3WGlqZEtMRUprZVNLeTY0bklwMDlLSmkxWmFQdk1yUHFDWkhCbmNhUUN5ZXV3RWIwSGl6Yg?oc=5",
+          "published_at": "Wed, 16 Dec 2026 17:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "ドル円午前の為替予想、163円視野 2026/12/17 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EblpjRXo4WDZab0QxMzJyRWlpX0dRanhOVnFxMUkyWDZfc09hR0Z5ODdXQW4wWmRWcGR6X21vTGkta3JISE9LTEJadG1hUFpEQ25tNVpacXVPOVdadUhmaW9NVQ?oc=5",
+          "published_at": "Wed, 16 Dec 2026 22:49:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "日銀・37年ぶり年3回利上げ判断の見通し 中東情勢・AI需要・円安で物価上昇圧力 来年以降どうなる？ 今日から金融政策決定会合 - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnV3JzZy1xZXNmTExxXzdtQnFUX2thSHlPOVdxaVJTU080RU8tWklxaUdTSV9TNTVObHdiUGQ1Y0V1V0h2VkNPcFF1VWRTc1hWWktna0Q0dw?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:48:43 GMT",
+          "source_url": "https://newsdig.tbs.co.jp"
+        },
+        {
+          "title": "日銀利上げ継続シナリオ「27年央に金利2％」阻むリスクを総点検、警戒すべきAI市場の急変 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16ejFNN3lFSi1Ea3VkcXdyUUh1eFNSWGw5ZkthRHBjVVFNbWJUaGJVMUFoTkdxd01EQkFFVG4yd21Db210TU1VZ1owQUQ?oc=5",
+          "published_at": "Wed, 16 Dec 2026 19:13:00 GMT",
+          "source_url": "https://diamond.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.010251505797204423,
+      "direction": "NEUTRAL",
+      "regime_snapshot": {
+        "risk_off": 0.6648445684767577,
+        "oil_pressure": -0.14388492555037713,
+        "japan_risk": 0.01449296563293756,
+        "usd_rate_pressure": 0.01880448526287859
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
