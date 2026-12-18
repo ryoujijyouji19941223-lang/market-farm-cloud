@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-18T11:07:59.123502+09:00",
+  "prediction_date": "2026-12-18",
+  "symbol": "EURJPY=X",
+  "name": "ユーロ円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-18T11:07:59.123502+09:00",
+  "market_data_through": "2026-12-18",
+  "reference_price": 173.05999755859375,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.18463298211680162,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.56883252604558,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.04314942696124432,
+      "direction": "DOWN",
+      "day_change": 0.00016755204695684256,
+      "momentum5": -0.0046300745356256945,
+      "trend": -0.0030819922949645306,
+      "volatility": 0.06168466788413753
+    },
+    "news": {
+      "score": 0.875,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀の“利上げ”可能性を専門家が分析「景気と物価が影響している」 - テレ朝NEWS",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0taXBzOFBCTV94di0ySjdvUjZVTlBPRWZDNl9JVERENWxnYURTcXVfRmhzS1AwRi1RV1k4aWVicFdZOTZ6S0tHWmpXVTR5dUhSQ0xvQ0lJMHlwazNreXhITkhLQzJIa2tDUkk0WU1xcVRlZw?oc=5",
+          "published_at": "Fri, 18 Dec 2026 00:02:18 GMT",
+          "source_url": "https://news.tv-asahi.co.jp"
+        },
+        {
+          "title": "日銀 金融政策決定会合2日目 利上げを決定へ - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfRy1fZm9uSjVzWklkRDRfd1F6aERUQWNHUU00dW1wZzc2d1FSVVc0eEc5ZmwxWlpnZmV5eUpFOHQ0Z3IxNVhjM21FbWFIVjN3alBhMXgxTllsckdCSE1n?oc=5",
+          "published_at": "Thu, 17 Dec 2026 20:11:00 GMT",
+          "source_url": "https://news.web.nhk"
+        },
+        {
+          "title": "【日銀会見ライブ】植田和男総裁が会見 政策金利1.5％に引き上げへ 金融政策決定会合終了後（2026年12月18日午後3時30分～ LIVE配信） - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TOWV3VEdpQk5mVE9adWc0UVF0Q2NCOE1yRVVpTUdtWEg1M1IwWEZVeExzVl9CMktrSzFQUmpULUlfd01vb2hZRG5nVjlWSDVRLWNSczBxNA?oc=5",
+          "published_at": "Fri, 18 Dec 2026 01:00:00 GMT",
+          "source_url": "https://newsdig.tbs.co.jp"
+        },
+        {
+          "title": "ＥＣＢ、今年3度目の利上げ インフレ高進で追加引き締め余地 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TaVBZXzdIWjc0ZG5EX2tzTXpkWXUxMkJkenFUMWJLa0hQQko2WEpIdVBzbm5Ia0xFOEViWG1YbmM1WU9UdFV3YWJ5ZDQwc0dmWGtjYVVvYTh1WlRLU3luaDQtV3lXdW51bzFFVjFCM0x3eXRhTVpKRWFmRnZ2Zw?oc=5",
+          "published_at": "Thu, 17 Dec 2026 22:39:18 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "日銀決定会合、金利1.5%に引き上げへ 年3回利上げは37年ぶり - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EMmNQQjRKejkwXzZIeC1ZOTlqRmt4V01pSFZDbmZlZ3gwYkNrTkNGTVRKT2stcEM2QUlVODJCWnY5TzM0S2hRWmRSbWFDSkFDMlhCeDlha01aRUVRa3BBcjA4SVJpV3FONVo2Mg?oc=5",
+          "published_at": "Thu, 17 Dec 2026 20:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.0436091452210365,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.9346908449146221,
+        "oil_pressure": -0.07813492561736524,
+        "japan_risk": -0.035665618321994774,
+        "usd_rate_pressure": 0.0422886750096747
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

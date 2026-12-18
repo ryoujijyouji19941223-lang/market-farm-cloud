@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-18T11:07:59.123502+09:00",
+  "prediction_date": "2026-12-18",
+  "symbol": "3656.T",
+  "name": "KLab",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-18T11:07:59.123502+09:00",
+  "market_data_through": "2026-12-18",
+  "reference_price": 110.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.26964094440683734,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.3856407876207291,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5768431508263961,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.58,
+    "heldout_signals": 50
+  },
+  "evidence": {
+    "price": {
+      "score": -0.3635417119542447,
+      "direction": "DOWN",
+      "day_change": -0.009009009009009028,
+      "momentum5": -0.051724137931034475,
+      "trend": -0.02175805047867707,
+      "volatility": 0.41659178405995306
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開 - KLab.Inc",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTVBjTVlWLVoxV2h6eVVNbUJYcWx5a21XdWxGR1VUbXpnVkNVMlNaZUxqMmFreTJHTGRmQWgxU3dKMno5eG5vT29xbTZRbTlicTQyTVlISDhtay1ISm1rRDhMcG41NUdQWVYxbzVxQ1RnVUk?oc=5",
+          "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.klab.com"
+        },
+        {
+          "title": "KLab、「AIチューバー」と会話するアプリ 市場活性化へ - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1S3JEVUw2SWRBcHRsRE5jcGtLUWp6WHFYS2dCMG9pOW9UWkNBN2trbWVYNWxIYkZoM1Bhc0dPRWpralFsbXFBSHhwa2xodHJJVDBBUFVSSmJCZXRpUElyclQwa2gyRDdTUUZDUg?oc=5",
+          "published_at": "Thu, 17 Dec 2026 10:06:48 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "KLabが開発を担当した『うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch』が本日発売！ 追加コンテンツが楽しめる『メモリアルパック』も同時発売！ - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBSVdxanN2ZDlmUElaX1UtbnlNcDJGdVl1aUttN1NxTVU4MkhFbnZHaW9zTm9TdGRlMzRQTVQzNlFLYWhxSUV1YWVvV3hIa014TWJVakdNQ3V5bF93VnFlNzdadC1Kbkw3U2c?oc=5",
+          "published_at": "Thu, 17 Dec 2026 03:00:02 GMT",
+          "source_url": "https://prtimes.jp"
+        },
+        {
+          "title": "ブロッコリー、『うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch』を発売…リズムアクションゲームをSwitch向けに最適化、KLabが開発 - gamebiz【ゲームビズ】",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ZemFCYV8zb0h5eERsM056djVZMWlnVjlFN2cyM2FDb0hBTDdaX0pCR09iNmk4UXMwUEtXYnRyVTI0OXpT?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:56:00 GMT",
+          "source_url": "https://gamebiz.jp"
+        },
+        {
+          "title": "KLab、AI生成縦型ショートアニメの制作・配信事業に参入 第1作『魔法泥棒ラン』のトレーラー動画を公開 - MEDIAMIXI",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHaDMySFZIWE1BMXdacEJrWEFLbnV5bGFzZ1RCdHRJS3NIdWx4R09ULUtTYnJrZnJzMkpuMzJUS0w1RTZ0SkRV?oc=5",
+          "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "source_url": "https://mediamixi.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.14955053518633954,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.9346908449146221,
+        "oil_pressure": -0.07813492561736524,
+        "japan_risk": -0.035665618321994774,
+        "usd_rate_pressure": 0.0422886750096747
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

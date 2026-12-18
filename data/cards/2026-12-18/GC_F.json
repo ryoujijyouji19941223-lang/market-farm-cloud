@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-18T11:07:59.123502+09:00",
+  "prediction_date": "2026-12-18",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-18T11:07:59.123502+09:00",
+  "market_data_through": "2026-12-17",
+  "reference_price": 3722.39990234375,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.12285379302948007,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.5346921978125772,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.013125008098291516,
+      "direction": "NEUTRAL",
+      "day_change": 0.02297456644877971,
+      "momentum5": -0.006247035661098854,
+      "trend": 0.004764238060512405,
+      "volatility": 0.32991586301515397
+    },
+    "news": {
+      "score": 0.5,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、政策金利は31年ぶり高水準に 7度目の利上げで資金調達への影響は？ - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5eUVVcFo3Wm13N3F5WGFTckZpR3RXMFNWb3MzR0M4ZG15Y1J6ZWZWSC1uMTBDdVYwQUx0NzM0OWxuclB0blI0NkVKUVlDX3FFOWlwMGdGVjAwaE9hYlExX19QSF9RTGpwMnd1WA?oc=5",
+          "published_at": "Thu, 17 Dec 2026 20:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "日銀の追加利上げ、長期金利が再び上昇する可能性＝全銀協会長 | ロイター - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnlSeTJMLVhPaTEtM1NIZWRxUER4amd6YVQ4cEZlRWE5MUh0OXQtMktfZ0FaSWtFSF80OHM5eUhrcmtNWUZ1NDBCZDFiM09WV291aE43NEdjeU50aFZoWjZoYS1iMXdjdW5HZ1Aya1FIT0hVQ0hCSG5MY2xYWUVUeTNxdnJKa3c0Y2c0T18tU2c?oc=5",
+          "published_at": "Thu, 17 Dec 2026 07:04:39 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "ターミナルレート「1.5％」と考える企業が約3割 金利上昇と原材料高のジレンマに悩む業種も - 東京商工リサーチ",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WUWtRZjVkcEFyam54T3hITHhYNUZDR1NJZzBKS3hfeGFfd2NacXVmUlRESmhsLVRJeXowOFF0N2pEMHlfME9yZGxRY29wNlE1dFBNa05tU1UzbEczLWtrX3ZLVlk0UQ?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:02:27 GMT",
+          "source_url": "https://www.tsr-net.co.jp"
+        },
+        {
+          "title": "個人向け国債の金利2%超えで注目！過去の金利推移から今後の見通しまで解説 - イオン銀行",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QcnlvTzRQTk9RbUZqSVJlRllvTTVhWkJ6TWRjOV92OElLYThrUFFxU2ZMdVZkS2hyb3ZfaFdkeWNPa29sc0JIM1pVaU5LaUpqM2o3ZGJHczZXWmQxS3hmSkExalM5d0VQUXdxdEpSXzhFMGlwQ3c?oc=5",
+          "published_at": "Wed, 16 Dec 2026 00:00:33 GMT",
+          "source_url": "https://www.aeonbank.co.jp"
+        },
+        {
+          "title": "【日銀会見ライブ】植田和男総裁が会見 政策金利1.5％に引き上げへ 金融政策決定会合終了後（2026年12月18日午後3時30分～ LIVE配信） - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TOWV3VEdpQk5mVE9adWc0UVF0Q2NCOE1yRVVpTUdtWEg1M1IwWEZVeExzVl9CMktrSzFQUmpULUlfd01vb2hZRG5nVjlWSDVRLWNSczBxNA?oc=5",
+          "published_at": "Fri, 18 Dec 2026 01:00:00 GMT",
+          "source_url": "https://newsdig.tbs.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.1928585834842789,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -0.9346908449146221,
+        "oil_pressure": -0.07813492561736524,
+        "japan_risk": -0.035665618321994774,
+        "usd_rate_pressure": 0.0422886750096747
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

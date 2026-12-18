@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-18T11:07:59.123502+09:00",
+  "prediction_date": "2026-12-18",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-18T11:07:59.123502+09:00",
+  "market_data_through": "2026-12-18",
+  "reference_price": 9501.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.3072136852068136,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.6090710264266991,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.38754574254244506,
+      "direction": "UP",
+      "day_change": -0.019504643962848345,
+      "momentum5": 0.08582857142857137,
+      "trend": 0.00819931145741526,
+      "volatility": 1.232695623409852
+    },
+    "news": {
+      "score": 0.125,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "第8世代BiCS FLASH™ QLC フラッシュメモリを採用したPCIe - KIOXIA Corporation",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RenZuazRmd29FY3dnV0VkZDc1U19VSEZkUWROWHEwcUp0MzdpbVREeWFITkJkTUxKb255R0c2eGlWclZPUkFyZnd0QWdHU3hSRE1aR2lpZzBBSENDai1uTFVnR0Zkd0JuVjZHTHZFQV8?oc=5",
+          "published_at": "Wed, 16 Dec 2026 02:11:25 GMT",
+          "source_url": "https://www.kioxia.com"
+        },
+        {
+          "title": "［新連載］キオクシア、成功体験捨て実現した高難度メモリ サムスンに2年先行 - 日経ビジネス電子版",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54MWN4QjBxYm1ZNHpaZ1ZfaGFCRzVNMVBicVhKb05MX05yNEtDbUJ2RE13Y3ZuMXcyYllvbS1uNnpZdmlQZ2xMdkx4UTlIUFFBZndIS0E2UGxILVdScEd4OHpFMVFhWlk?oc=5",
+          "published_at": "Thu, 17 Dec 2026 20:00:00 GMT",
+          "source_url": "https://business.nikkei.com"
+        },
+        {
+          "title": "米シティ、キオクシアの目標株価を45%引き下げ、「買い」評価は維持 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XSFVlTGQ0NVpwMmIwRmNZODlVd0Y3ZGU3b3BqXzdMYVYwLUVPRVd2X3ZoOTJaRWhaaTRzc0RNTUNqT01QVUtVUDVlLVZmUzZYTllvR0ZxdG9VRElpRGRrZ01NcXJFY1ZWTXBPUU9xYU1KMnB0WDd3?oc=5",
+          "published_at": "Thu, 17 Dec 2026 12:56:00 GMT",
+          "source_url": "https://jp.investing.com"
+        },
+        {
+          "title": "キオクシア超え！今期営業利益が\"大膨張する\"50銘柄リスト - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UOFFldUM5eGY4WnhtSHZpWWV6Xzk1NmQ3QzNob2lUUTI2VDNXelBNeWpvNDA5ektGcFJCNXJtZkVJUDJMeGJZTHhIVXlvMmYtZ1NldEZybw?oc=5",
+          "published_at": "Wed, 16 Dec 2026 21:00:00 GMT",
+          "source_url": "https://shikiho.toyokeizai.net"
+        },
+        {
+          "title": "寄前【成行注文】買い越しランキング キオクシア、三菱ＵＦＪ、ＳＢＧ [08:36] - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qTTdmU0xwWWNzbjRFNlNzU2JGVUtzS3paV3VMLWJqbVNLYzlUc1V0WFNCT2NxTWxpY3FBNjUxWlZaWDBrNjlYWHlZUy1ILV9HZ21xbEt5SU1uWFpyQ05EdA?oc=5",
+          "published_at": "Thu, 17 Dec 2026 23:36:37 GMT",
+          "source_url": "https://kabutan.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.14955053518633954,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.9346908449146221,
+        "oil_pressure": -0.07813492561736524,
+        "japan_risk": -0.035665618321994774,
+        "usd_rate_pressure": 0.0422886750096747
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

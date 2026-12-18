@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-18T11:07:59.123502+09:00",
+  "prediction_date": "2026-12-18",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-18T11:07:59.123502+09:00",
+  "market_data_through": "2026-12-18",
+  "reference_price": 668.4000244140625,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.10412583664701276,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.4674527162782121,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5815187616405029,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5,
+    "heldout_signals": 76
+  },
+  "evidence": {
+    "price": {
+      "score": -0.12013714171920857,
+      "direction": "DOWN",
+      "day_change": 0.0016484888973729017,
+      "momentum5": -0.002388023262593242,
+      "trend": -0.013896010386942437,
+      "volatility": 0.2142149224211419
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "日本製鉄傘下のUSスチール、4億7,500万ドルで自動車向け高級鋼を強化 28年稼働へ ｜Seizo Trend - ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11SWdLRWdXUks4SnlhVkdIZmRseTl6UHdYZTJ6WFEtRkdHUFd5dzl3YUJVOFZsUzlaSUVwVkN4d1gwTUxmelFHaDBjWWk4Zms?oc=5",
+          "published_at": "Thu, 17 Dec 2026 00:05:00 GMT",
+          "source_url": "https://www.sbbit.jp"
+        },
+        {
+          "title": "100株の年間配当は日本製鉄2400円、東京海上HD1634円、セブン銀行1100円。NISAの「残り10万円」で買える3銘柄、優待があるのは？（LIMO） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvajFzUTk4QzdwV1VISTc0LTJxS0R3aEc3VmdKdmgyZDJCMnExbEFHa3UwellBYmUxV2t0N2VmVlFycGdGS1JmLUVsczAtcGJvYkxwb1FaU2R0dXJjUWRjbTdaOWJMMzZGbUEwc2JQTzZPbWFyU0p0dC1aTzB3bnc?oc=5",
+          "published_at": "Thu, 17 Dec 2026 22:50:00 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄、USスチール買収の成果は？ 社長が語る利益1兆円への道筋 - マイナビニュース",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vcjZicGoweGtqcDlLRC1pcTBxNzdOTFVCZGpiRE9DbjBfemtaYzIwN2RCdm1FVVVWUGdoZkIxYTFZTEhYMnEyaHJKdkx4ektuS2VWN3FNTU9aUHZsTmhENTdjRUV5VmZw?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source_url": "https://news.mynavi.jp"
+        },
+        {
+          "title": "2回戦 クリーンファイターズ山梨 vs 日本製鉄九州八幡 - 関西ラグビーフットボール協会 -",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxMnZPVkNFM01Jd29rYVR1TnhhdDRWZHp0VjdlWTZHSjR1UHZWN2tsdEZ6Yy12cHdkOXFBRDBoN2FtOWpZYnBCMXRsSWlrdmgyNHpPWGh3?oc=5",
+          "published_at": "Thu, 17 Dec 2026 05:04:38 GMT",
+          "source_url": "https://rugby-kansai.or.jp"
+        },
+        {
+          "title": "日本製鉄／インド鍛造合弁を子会社化／車用クランク軸、成長市場捕捉へ - ニッキンONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZjBnd3lMeENYRXpoeVBPOG1xcGpWdUVfdmJtRHZOYmNDbkNvVXN1OEtLWmZBMlpEVFdsX2M3aUVjZEJPZ2l3SUF4SFd6cnhEN3VVLW1B?oc=5",
+          "published_at": "Thu, 17 Dec 2026 02:10:00 GMT",
+          "source_url": "https://www.nikkinonline.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.14955053518633954,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -0.9346908449146221,
+        "oil_pressure": -0.07813492561736524,
+        "japan_risk": -0.035665618321994774,
+        "usd_rate_pressure": 0.0422886750096747
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
