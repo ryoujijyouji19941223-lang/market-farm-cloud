@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-21T10:58:34.736971+09:00",
+  "prediction_date": "2026-12-21",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-21T10:58:34.736971+09:00",
+  "market_data_through": "2026-12-21",
+  "reference_price": 968.0999755859375,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.37365653316083,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.3304006268253419,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.514200784060044,
+      "direction": "DOWN",
+      "day_change": 0.0007235385096242553,
+      "momentum5": -0.05458986759185791,
+      "trend": -0.04375804375804382,
+      "volatility": 0.290161541772588
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "「サンリオキャラクターズ」\"誕生石\"イメージの描き下ろしに注目！ファンシーな缶「すらいどきゃん」に、ハローキティやクロミなど全12種 - インサイド",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyb21vTnBqZjE3R0xWZ0Q3QnR6ZXV6THNhN2g4cDN1dkoxSkY1RlFwbW01eEJQWFhKVzVpVHlkc0Yteko2WnpnNE5LNE91WlhBYy02bFZEbWpEc1F1MEpDTlV5Sk8yblo1R0E?oc=5",
+          "published_at": "Sun, 20 Dec 2026 21:00:03 GMT",
+          "source_url": "https://www.inside-games.jp"
+        },
+        {
+          "title": "2027年干支ひつじ×サンリオキャラクターズのオリジナルアートを使用した『サンリオキャラクターズ もこすやおねむ』を12月25日（金）よりモーリーファンタジー・PALOにて展開開始 - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPN3ZYVy01YnppWkFtVzlJNFNXaVFjUUI2QTlYbmMxTzJkMmxhMlZJemRuNGhpLUdIWjBqNmZEcjNXVk03bUxaeTlPNzd2WS1LS1Z3MG9OM0JlYVltR2hCWkNfa3E1WFFLaTln?oc=5",
+          "published_at": "Mon, 21 Dec 2026 01:30:01 GMT",
+          "source_url": "https://prtimes.com"
+        },
+        {
+          "title": "サンリオの伝説「いちごのお家」が山梨に 85年の閉店危機には4000通の便り - WWDJAPAN",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZTRWZ1F0dGhVemNxUThUaV9ENnlXSUJZZmxsUjVpaE5JS0F2cGU4bVRtbWNKTzdSYUV0S1lyWk9VRUJkc212a2tNbml3WGtscXBZ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 00:25:48 GMT",
+          "source_url": "https://www.wwdjapan.com"
+        },
+        {
+          "title": "「サンリオキャラクターズ」いたずらこあくまスイングが限定再販！コスチュームに身を包んだハローキティ、マイメロディたち全5種 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ca1N1MmYxRjdCcEkxaDRnaWZ0b1ZSbTZOY0wxZl9HTmVQRHFyV1A0S1J2RUNHTkVBalhOSEhicFBqUGNrNjlTczdzTlJROGVrSzlFdzZfblBYemtRZzRBMDFmbktVRTlBOVBmeVBPT042aENtMUZVLVVWbEVTRk0?oc=5",
+          "published_at": "Sun, 20 Dec 2026 23:00:03 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "『たまごっち』×『サンリオ パーティランド』相互コラボ実施 - 電撃オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XN2hwOTFqbXdkZlRWOVBNcV92ckhqR2xpeGpLUVlJckhDQW5XVzNlMG1FZUIyMERjdkctX2JFSkQyLXdxUkh3dmM4cEszUFlvZEwyOFh5emZvZw?oc=5",
+          "published_at": "Fri, 18 Dec 2026 01:00:00 GMT",
+          "source_url": "https://dengekionline.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24703315253543967,
+        "japan_risk": -0.114493711671664,
+        "usd_rate_pressure": 0.08767546916168834
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

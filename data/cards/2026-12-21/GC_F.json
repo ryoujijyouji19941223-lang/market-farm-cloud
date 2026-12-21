@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-21T10:58:34.736971+09:00",
+  "prediction_date": "2026-12-21",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-21T10:58:34.736971+09:00",
+  "market_data_through": "2026-12-20",
+  "reference_price": 3691.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.13981742626085522,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.539404095427308,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.0025385903065584764,
+      "direction": "NEUTRAL",
+      "day_change": 0.0035618418130145546,
+      "momentum5": 0.0003794184482592833,
+      "trend": -0.0005070336941102038,
+      "volatility": 0.28498140764518987
+    },
+    "news": {
+      "score": 0.625,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "「まとめて金利優遇」の対象サービスを拡充 - auじぶん銀行",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yS1lGQWlad2k2bFIyd0RCU1VmamVRc1lIR2JxcW9zSFZmaDVDVW5XZm1xSHVPR25PaU8yeDBKdUUwTXphUmtFUUpQd0ppbUdmX2ZfNWt3Y1pEYnp4LVdEU3p2N1NhbU1uck4zX0llbURoY203bFRJS2VtNS0?oc=5",
+          "published_at": "Mon, 21 Dec 2026 01:03:59 GMT",
+          "source_url": "https://www.jibunbank.co.jp"
+        },
+        {
+          "title": "長期金利3％到達で日本株はどう動く？ 金利上昇に強い属性を備える銘柄リスト 野村證券ストラテジストが解説 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkVWJ3Y0NkRVVTWVRXX2dYdkJDZHlvZ1FlMTBNUm5IT3RZTnVrbF81b3BEN1FxVmZOVHloSTNIYWZPRk9ialJzeUVpTXNBX3ZLdVl0cGJuczJKMU41R3FZ?oc=5",
+          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "預金金利引き上げのお知らせ - みんなの銀行",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02cjVBZHB3RWlWZThMMTNqa2hkYXZiX2ZfNFlnUk1qVUU0TFVtT1labVRiMUlrdTZEZGdqRXVJOXJrSXRTMmxSamkyQnA5alNBUHNLRHl3Smptd3JuZVJmbGZXZXlSekF3MHRYNkpYeXR5Q05NVy1TeUNXa2FBc1E?oc=5",
+          "published_at": "Fri, 18 Dec 2026 03:09:47 GMT",
+          "source_url": "https://corporate.minna-no-ginko.com"
+        },
+        {
+          "title": "日銀が政策金利を1.5％に引き上げ！預金と住宅ローン、家計への影響は？(あるじゃん（All About マネー）) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVlVScWVONEd3MTVXY0JHMnRub2JaSEZVbHZTRm9KbW1SWGNka3NTUTBYRUp2cUk1cWhvTTR3anVyUDFXbjVnbXhqa01hdFM0Rk5TTzBuVUN3YkNzZFZaYWNrZTVlZTc0d3hiaUw5OTdGVHo3M0NUcnZGeXFXRTItTkRYb1NmdVU?oc=5",
+          "published_at": "Sun, 20 Dec 2026 10:20:00 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "長期金利再上昇、3.6%予想も 日銀利上げ継続で 27年プロ88人調査② - 日経ヴェリタス - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44RDRlcmh5OGhESGxaWDFxeXFpUDBpcXVUY055Q3R1MVZ5ajNNdmZoZENVUTcxMkt4NVMwSkFvQlJPb1psaGdMYXVsamRYR0ZEcm01cTE2VlJiY3pSZF9SVGpsVy1MMjZ4X1ZrR3gxMWc5cEI0ZVJOaHFnM01vQQ?oc=5",
+          "published_at": "Fri, 18 Dec 2026 20:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.2122745656826364,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24703315253543967,
+        "japan_risk": -0.114493711671664,
+        "usd_rate_pressure": 0.08767546916168834
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

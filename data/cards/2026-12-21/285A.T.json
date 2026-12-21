@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-21T10:58:34.736971+09:00",
+  "prediction_date": "2026-12-21",
+  "symbol": "285A.T",
+  "name": "キオクシア",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-21T10:58:34.736971+09:00",
+  "market_data_through": "2026-12-21",
+  "reference_price": 9273.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.23359731160440325,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5871081407088253,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.27251705488042494,
+      "direction": "UP",
+      "day_change": -0.036371194014340635,
+      "momentum5": 0.05136054421768699,
+      "trend": 0.009267327600852582,
+      "volatility": 1.1500435671041709
+    },
+    "news": {
+      "score": 0.14285714285714285,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "キオクシアの屋台骨は傍流から 照明消されても守った「日の丸半導体」の矜持 - 日経ビジネス電子版",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ObURoT1pHS0thR1JvdlJudGpZb0Z2TzNjUG9BMVhmdUNpem9lS2RkM19xQy02bnBtUEd1LUN2LUF2MUFfRjBLXzctZ2pWazlmbnBtbUE4ZU9qcF9qX0tNdlBLdUNJRzA?oc=5",
+          "published_at": "Sun, 20 Dec 2026 20:00:00 GMT",
+          "source_url": "https://business.nikkei.com"
+        },
+        {
+          "title": "第8世代BiCS FLASH™ QLC フラッシュメモリを採用したPCIe - KIOXIA Corporation",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RenZuazRmd29FY3dnV0VkZDc1U19VSEZkUWROWHEwcUp0MzdpbVREeWFITkJkTUxKb255R0c2eGlWclZPUkFyZnd0QWdHU3hSRE1aR2lpZzBBSENDai1uTFVnR0Zkd0JuVjZHTHZFQV8?oc=5",
+          "published_at": "Wed, 16 Dec 2026 02:11:25 GMT",
+          "source_url": "https://www.kioxia.com"
+        },
+        {
+          "title": "キオクシア太田社長にズバリ聞く「AIバブル崩壊懸念」をどう見るか？エヌビディアとの2大プロジェクト、27年の半導体メモリー需要と価格、5兆円設備投資それぞれの行方 | 総予測2027 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlSUZ5YkJzZ3hiZ0tYSS1XNUlTOC1ZSjNzUk9jdFFqV2o4N1lkcEJXUW4xdVR4OXpOLTNWZ2RUX1VJN2s2YnEybU1XdjA?oc=5",
+          "published_at": "Sun, 20 Dec 2026 19:50:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "素顔のキオクシア 異端児が挑む半導体ゲームチェンジ - 日経ビジネス電子版",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zeW9EU0tnbUh4WDcxZjBIeHpJRFFCdzAyTmhDZXdOaVl2UHdWek5JM2c3UEE0M3JiRWtXSzJNZ3Z3RWJ4MHNicjk1S0w3SHM0Ui05bGhxVWlOcENLa2tDWDc4S28?oc=5",
+          "published_at": "Mon, 21 Dec 2026 01:46:46 GMT",
+          "source_url": "https://business.nikkei.com"
+        },
+        {
+          "title": "キオクシアが東芝のフィリピンSSD生産事業を買収 AI需要増に対応：27年11月に完全子会社化 - EE Times Japan",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjOW9ab3NzS1ZfYXZOV2hReGJfdk0yUU1neXNjNUdsT2hvejJ4Q1d1Mzd0d1ZlRU8zVDRSUmo4Xy1JR21fX194N2hsNU9zU2JCWlZwTTFoTDZRZjQ3S0I3RGFDVXladkx4eFV2NVdEWQ?oc=5",
+          "published_at": "Fri, 18 Dec 2026 08:04:00 GMT",
+          "source_url": "https://eetimes.itmedia.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24703315253543967,
+        "japan_risk": -0.114493711671664,
+        "usd_rate_pressure": 0.08767546916168834
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

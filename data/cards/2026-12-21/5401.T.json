@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-21T10:58:34.736971+09:00",
+  "prediction_date": "2026-12-21",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-21T10:58:34.736971+09:00",
+  "market_data_through": "2026-12-21",
+  "reference_price": 681.7000122070312,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.09151841567920299,
+      "factor_agreement": 0.5,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.47608313757335646,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5871024895421696,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5256410256410257,
+    "heldout_signals": 78
+  },
+  "evidence": {
+    "price": {
+      "score": -0.09929178776353378,
+      "direction": "DOWN",
+      "day_change": 0.011874721471047733,
+      "momentum5": 0.0019106227900098638,
+      "trend": -0.013407815505608434,
+      "volatility": 0.19273962804973793
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Watanabe Cole(NIPPON STEEL SAKAI BLAZERS)｜SV.LEAGUE Official Website - svleague.jp",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wQ1YzN0x5U242UFF2TktIT2xVSTVDSGxFbEx2VklBbjlTajB0cHFYc01Ea2hGQUdCdWNzN0x0NmhfR0JUeUxnY0VmVTQyZ3M2aUxDUktYeUw0SkxGQnc?oc=5",
+          "published_at": "Sun, 20 Dec 2026 19:06:12 GMT",
+          "source_url": "https://www.svleague.jp"
+        },
+        {
+          "title": "日本製鉄釜石シーウェイブスは開幕2連勝ならず イエローで前半一時数的不利も ラグビーリーグワンD3 - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52OTlqR21PRjFWSWNrREd4R0NtQ29YR3FxTktLeG1UaEx3ZGtxT1BJbUd0TDUxNlRtQ28wSFh3cWhCRVpjZkk3ZjFlZEdiTFB6d2NET3BrX191UQ?oc=5",
+          "published_at": "Sun, 20 Dec 2026 10:41:00 GMT",
+          "source_url": "https://newsdig.tbs.co.jp"
+        },
+        {
+          "title": "【ラグビー】全国社会人トーナメント 初勝利で4強進出 クリーンファイターズ山梨 日本製鉄九州八幡を圧倒 - 日テレNEWS NNN",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdGl6QlBwd3RHcU9MRGFja1RndTRSYTljMjVGMXVtQWFyS2x2MDVpOWQtUmpfT2Z1QThnVzFRUmtYN1RRYzVJa1VHellCMXJsb3VwcFh3Tmtab2lvT3pLZ09HUkV5Skg3TXpVNHVCY3JjODRGWm02SVdpTWY1WEVZYVNDVUMtUQ?oc=5",
+          "published_at": "Sun, 20 Dec 2026 10:11:00 GMT",
+          "source_url": "https://news.ntv.co.jp"
+        },
+        {
+          "title": "日本製鉄 研究開発組織を「NIPPON STEEL Global R&D」に一新 ～グループ・グローバルでの研究開発を加速～ - Digital PR Platform",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44ay1jWWVBRUVDZnd1NURLZHJ5YkpSc2gxcnFockVmeWVNX09QaEN0UUozbTF1ZEN4Rml0bnBHeTJndkk?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source_url": "https://digitalpr.jp"
+        },
+        {
+          "title": "日本製鉄、USスチール買収の成果は？ 社長が語る利益1兆円への道筋 - マイナビニュース",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vcjZicGoweGtqcDlLRC1pcTBxNzdOTFVCZGpiRE9DbjBfemtaYzIwN2RCdm1FVVVWUGdoZkIxYTFZTEhYMnEyaHJKdkx4ektuS2VWN3FNTU9aUHZsTmhENTdjRUV5VmZw?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source_url": "https://news.mynavi.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24703315253543967,
+        "japan_risk": -0.114493711671664,
+        "usd_rate_pressure": 0.08767546916168834
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

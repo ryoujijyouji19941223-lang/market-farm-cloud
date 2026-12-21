@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-21T10:58:34.736971+09:00",
+  "prediction_date": "2026-12-21",
+  "symbol": "7974.T",
+  "name": "任天堂",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-21T10:58:34.736971+09:00",
+  "market_data_through": "2026-12-21",
+  "reference_price": 9027.0,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.1256543441043441,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5647798209881782,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.14949168250638836,
+      "direction": "UP",
+      "day_change": 0.0029999999999998916,
+      "momentum5": 0.056036499766027204,
+      "trend": -0.009190692563894376,
+      "volatility": 0.4138762871790034
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "映画『ゼルダの伝説』Direct 2026.12.22 | 任天堂 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoN1NtMFp4ODBxdHFlTG8tUEFXbG51bExrTlFOT1F5d0ZIQmtROGlaWWxLMDFJOHVidEZ3N3BfMkF3RDVsNTQ1MnptUGxXOG84b3RsRXlPclBDTHVkTmdJ?oc=5",
+          "published_at": "Fri, 18 Dec 2026 14:04:20 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "Nintendo Switch 2の容量不足が和らぐ可能性。任天堂がゲームデータをAIで圧縮する特許を出願 - GAZLOG",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UOVNOMUxRNEdxSENvNzNtc2ktREZDVzJrWEE4WF8tcjRFMVBtMGxfSHlaZEVlbGJtbklPVGdjRjJpTFBBSUx5dExmVWNZbWhTeWtZeEMxWWF2ZFM5ZEgxMV8xa3NGNUwtVVllTjdlUUUwOGJjSFhKV05Ob3VIQzA?oc=5",
+          "published_at": "Fri, 18 Dec 2026 22:26:00 GMT",
+          "source_url": "https://gazlog.jp"
+        },
+        {
+          "title": "年末年始にみんなで遊べるおすすめタイトルをピックアップ。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWkJxTl9FWGwxeVNzalRsSW9EMnRvOExNSjhaN2tkdS1BbjVzY0pjdFM3MWN1ZVFPNXppSkttZzlJZ1UtYlM2VG5BUEItclBObGNXRldIRUpHdGExUHB5YkJMeks0MUFrenhLelhxblQzRUlXSVN2TUtEUXBBN0RhcXRpd0kxQQ?oc=5",
+          "published_at": "Fri, 18 Dec 2026 01:18:04 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "【12月15日追加】「ファミリーコンピュータ＆スーパーファミコン＆ゲームボーイ Nintendo Classics」に追加タイトルを配信開始。 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTMyQjE1MlhZdWlIMEs2X2VJZ0hnU3VmY1VPMEFSdFFzanR2UmgtQkJycVptU3hQVHZXZzNBQ2hKYkVCZFp1d3NGUkx2VjJLNERvbmxqLVhNb0M5NFl0UFJCTUZoV0lCcWhqay1XeklDS3g4bmdLUElkcjl3M3pxcGF2czJPdw?oc=5",
+          "published_at": "Tue, 15 Dec 2026 01:05:25 GMT",
+          "source_url": "https://www.nintendo.com"
+        },
+        {
+          "title": "メトロイド ラヴェナス Direct 2027.1.7 | 任天堂 - Nintendo",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUOXNNUmFkM3NPZ3EydG9XeUZpRkZGN19iaWFMbk9QWTlRcDZSaWF5RzF5RzRqMEJkSmZpVDV3QllQb2hzZHVqUnlELVNaVE1kSDJWWlh4NVY5SXVMa0NGRmxCS3NaVThEQ1NpSlc2M1Y?oc=5",
+          "published_at": "Tue, 15 Dec 2026 15:43:50 GMT",
+          "source_url": "https://www.nintendo.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24703315253543967,
+        "japan_risk": -0.114493711671664,
+        "usd_rate_pressure": 0.08767546916168834
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
