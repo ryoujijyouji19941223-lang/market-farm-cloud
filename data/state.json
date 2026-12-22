@@ -1,456 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-29T11:33:31.072737+09:00",
-      "session": "morning",
-      "regime": {
-        "risk_off": 0.34366382299938025,
-        "oil_pressure": -0.12319903113538588,
-        "japan_risk": -0.05344840817400476,
-        "usd_rate_pressure": 0.24583521272870157
-      },
-      "results": [
-        {
-          "symbol": "USDJPY=X",
-          "name": "ドル円",
-          "kind": "fx",
-          "keywords": [
-            "ドル円",
-            "USDJPY",
-            "FRB",
-            "日銀"
-          ],
-          "history_news_query": "(yen OR USDJPY OR \"Bank of Japan\" OR \"Federal Reserve\")",
-          "price": 157.3509979248047,
-          "market_date": "2026-09-29",
-          "day_change": -0.0007112751156912456,
-          "momentum5": -0.0001144149782781323,
-          "trend": 0.010259648374261854,
-          "volatility": 0.11812240313680798,
-          "price_score": 0.08143876585458698,
-          "news_score": 0.0,
-          "macro_score": 0.041763843686775756,
-          "score": 0.06164293733413551,
-          "probability_up": 0.5338517500052414,
-          "action": "HOLD",
-          "challenger": {
-            "probability_up": 0.5005744531649584,
-            "direction": "FLAT",
-            "price_coef": -0.5,
-            "macro_coef": 1.0,
-            "edge": 0.05,
-            "heldout_accuracy": 0.5128205128205128,
-            "heldout_signals": 39
-          }
-        },
-        {
-          "symbol": "EURJPY=X",
-          "name": "ユーロ円",
-          "kind": "fx",
-          "keywords": [
-            "ユーロ円",
-            "EURJPY",
-            "ECB",
-            "日銀"
-          ],
-          "history_news_query": "(euro OR EURJPY OR ECB OR \"Bank of Japan\")",
-          "price": 178.88299560546875,
-          "market_date": "2026-09-29",
-          "day_change": -0.001529396444138409,
-          "momentum5": -0.008387106815247458,
-          "trend": -0.0012444529513802038,
-          "volatility": 0.09779315647116271,
-          "price_score": -0.04347662634236066,
-          "news_score": 0.0,
-          "macro_score": -0.02211115239538445,
-          "score": -0.032880778772112915,
-          "probability_up": 0.48192345348415166,
-          "action": "HOLD",
-          "challenger": null
-        },
-        {
-          "symbol": "CHFJPY=X",
-          "name": "スイスフラン円",
-          "kind": "fx",
-          "keywords": [
-            "スイスフラン",
-            "CHFJPY",
-            "SNB",
-            "日銀"
-          ],
-          "history_news_query": "(\"Swiss franc\" OR CHFJPY OR SNB OR \"Bank of Japan\")",
-          "price": 189.052001953125,
-          "market_date": "2026-09-29",
-          "day_change": -0.003720494886611303,
-          "momentum5": -0.013401488516331606,
-          "trend": -0.0006257200807210372,
-          "volatility": 0.1014288474346383,
-          "price_score": -0.05854468988939861,
-          "news_score": 0.0,
-          "macro_score": 0.04269445104346577,
-          "score": -0.033406221468271186,
-          "probability_up": 0.481634843792011,
-          "action": "HOLD",
-          "challenger": null
-        },
-        {
-          "symbol": "GC=F",
-          "name": "金",
-          "kind": "commodity",
-          "keywords": [
-            "金価格",
-            "gold",
-            "金利",
-            "地政学"
-          ],
-          "history_news_query": "(gold OR \"gold price\" OR bullion)",
-          "price": 4165.7001953125,
-          "market_date": "2026-09-28",
-          "day_change": -0.0359853728065368,
-          "momentum5": -0.049772967424414616,
-          "trend": -0.02126209089209985,
-          "volatility": 0.2120812994450761,
-          "price_score": -0.35328178259233234,
-          "news_score": 0.0,
-          "macro_score": 0.03431583481785783,
-          "score": -0.23508423694010736,
-          "probability_up": 0.37351063490671504,
-          "action": "RISK_OFF",
-          "challenger": null
-        },
-        {
-          "symbol": "7974.T",
-          "name": "任天堂",
-          "kind": "equity",
-          "keywords": [
-            "任天堂",
-            "Nintendo",
-            "Nintendo Switch 2"
-          ],
-          "history_news_query": "(Nintendo OR \"Nintendo Switch\")",
-          "news_query": "(\"任天堂\" OR \"Nintendo\")",
-          "news_required_any": [
-            "任天堂",
-            "Nintendo",
-            "7974",
-            "Nintendo Switch 2"
-          ],
-          "news_trusted_sources": [
-            "nintendo.co.jp",
-            "nintendo.com"
-          ],
-          "news_exclude_terms": [],
-          "price": 7887.0,
-          "market_date": "2026-09-29",
-          "day_change": -0.014001750218777365,
-          "momentum5": -0.06938053097345132,
-          "trend": -0.041750913412081814,
-          "volatility": 0.35421525109237345,
-          "price_score": -0.5452028087255225,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": -0.36516220505724817,
-          "probability_up": 0.30930791416866793,
-          "action": "RISK_OFF",
-          "challenger": null
-        },
-        {
-          "symbol": "8316.T",
-          "name": "三井住友FG",
-          "kind": "equity",
-          "keywords": [
-            "三井住友FG",
-            "SMFG",
-            "SMBCグループ"
-          ],
-          "history_news_query": "(\"Sumitomo Mitsui\" OR SMFG)",
-          "news_query": "(\"三井住友フィナンシャルグループ\" OR \"SMFG\" OR \"SMBCグループ\")",
-          "news_required_any": [
-            "三井住友フィナンシャルグループ",
-            "SMFG",
-            "SMBCグループ",
-            "8316"
-          ],
-          "news_trusted_sources": [
-            "smfg.co.jp"
-          ],
-          "news_exclude_terms": [],
-          "price": 3376.0,
-          "market_date": "2026-09-29",
-          "day_change": -0.008516886930983847,
-          "momentum5": 0.007628205553269485,
-          "trend": -0.007889582841234977,
-          "volatility": 0.24582311452592545,
-          "price_score": -0.03259229268626752,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": -0.03041069077864704,
-          "probability_up": 0.4832803561464846,
-          "action": "HOLD",
-          "challenger": {
-            "probability_up": 0.469794409457258,
-            "direction": "FLAT",
-            "price_coef": 0.0,
-            "macro_coef": 1.0,
-            "edge": 0.05,
-            "heldout_accuracy": 0.5428571428571428,
-            "heldout_signals": 70
-          }
-        },
-        {
-          "symbol": "285A.T",
-          "name": "キオクシア",
-          "kind": "equity",
-          "keywords": [
-            "キオクシア",
-            "Kioxia",
-            "285A"
-          ],
-          "history_news_query": "(Kioxia OR NAND OR SSD)",
-          "news_query": "(\"キオクシア\" OR \"Kioxia\" OR \"285A\")",
-          "news_required_any": [
-            "キオクシア",
-            "Kioxia",
-            "285A"
-          ],
-          "news_trusted_sources": [
-            "kioxia-holdings.com",
-            "kioxia.com"
-          ],
-          "news_exclude_terms": [],
-          "price": 17610.0,
-          "market_date": "2026-09-29",
-          "day_change": -0.009561304836895435,
-          "momentum5": 0.05914198212984534,
-          "trend": 0.01708905128518512,
-          "volatility": 0.7712411261135278,
-          "price_score": 0.35685765334128616,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": 0.19164986430078615,
-          "probability_up": 0.6038731572679117,
-          "action": "HOLD",
-          "challenger": {
-            "probability_up": 0.5552804295603511,
-            "direction": "FLAT",
-            "price_coef": 0.5,
-            "macro_coef": 1.0,
-            "edge": 0.12,
-            "heldout_accuracy": 0.5581395348837209,
-            "heldout_signals": 43
-          }
-        },
-        {
-          "symbol": "8136.T",
-          "name": "サンリオ",
-          "kind": "equity",
-          "keywords": [
-            "サンリオ",
-            "Sanrio",
-            "8136"
-          ],
-          "history_news_query": "(Sanrio OR \"Hello Kitty\")",
-          "news_query": "(\"サンリオ\" OR \"Sanrio\" OR \"8136\")",
-          "news_required_any": [
-            "サンリオ",
-            "Sanrio",
-            "8136"
-          ],
-          "news_trusted_sources": [
-            "corporate.sanrio.co.jp",
-            "sanrio.co.jp"
-          ],
-          "news_exclude_terms": [
-            "サンリオ掲示板"
-          ],
-          "price": 1173.5,
-          "market_date": "2026-09-29",
-          "day_change": 0.0034202650705430493,
-          "momentum5": -0.04600132918376065,
-          "trend": -0.029216516181639007,
-          "volatility": 0.3556623779118181,
-          "price_score": -0.39502264198536446,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": -0.2666244151332924,
-          "probability_up": 0.3574213891601541,
-          "action": "RISK_OFF",
-          "challenger": null
-        },
-        {
-          "symbol": "5401.T",
-          "name": "日本製鉄",
-          "kind": "equity",
-          "keywords": [
-            "日本製鉄",
-            "Nippon Steel",
-            "US Steel"
-          ],
-          "history_news_query": "(\"Nippon Steel\" OR \"US Steel\")",
-          "news_query": "(\"日本製鉄\" OR \"Nippon Steel\" OR \"U.S. Steel\" OR \"US Steel\")",
-          "news_required_any": [
-            "日本製鉄",
-            "Nippon Steel",
-            "U.S. Steel",
-            "US Steel",
-            "5401"
-          ],
-          "news_trusted_sources": [
-            "nipponsteel.com",
-            "ussteel.com"
-          ],
-          "news_exclude_terms": [],
-          "price": 655.4000244140625,
-          "market_date": "2026-09-29",
-          "day_change": -0.023103293241846456,
-          "momentum5": -0.05049420737371324,
-          "trend": -0.00555529691354284,
-          "volatility": 0.29552592092784463,
-          "price_score": -0.24154972157399054,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": -0.16975308718239715,
-          "probability_up": 0.4077060036242248,
-          "action": "RISK_OFF",
-          "challenger": null
-        },
-        {
-          "symbol": "6522.T",
-          "name": "アスタリスク",
-          "kind": "equity",
-          "keywords": [
-            "株式会社アスタリスク",
-            "AsReader",
-            "RFID",
-            "バーコード"
-          ],
-          "history_news_query": "(\"Asterisk Inc\" OR AsReader OR AsCode OR \"RFID barcode\" OR \"stock 6522\")",
-          "news_required_any": [
-            "株式会社アスタリスク",
-            "AsReader",
-            "AsCode",
-            "6522"
-          ],
-          "news_exclude_terms": [
-            "学戦都市アスタリスク",
-            "アニメ",
-            "ABEMA"
-          ],
-          "news_query": "(\"株式会社アスタリスク\" OR \"AsReader\" OR \"AsCode\" OR \"6522\")",
-          "news_trusted_sources": [
-            "asx.co.jp",
-            "asreader.jp"
-          ],
-          "price": 1243.0,
-          "market_date": "2026-09-29",
-          "day_change": -0.02202989771833197,
-          "momentum5": -0.0992753623188406,
-          "trend": -0.13619536273299993,
-          "volatility": 1.4335714413065486,
-          "price_score": -0.9027091157538486,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": -0.4043585848019915,
-          "probability_up": 0.29119467410041505,
-          "action": "RISK_OFF",
-          "challenger": {
-            "probability_up": 0.48035255117326264,
-            "direction": "FLAT",
-            "price_coef": 0.0,
-            "macro_coef": 1.0,
-            "edge": 0.05,
-            "heldout_accuracy": 0.5714285714285714,
-            "heldout_signals": 49
-          }
-        },
-        {
-          "symbol": "1736.T",
-          "name": "オーテック",
-          "kind": "equity",
-          "keywords": [
-            "オーテック 1736",
-            "空調自動制御",
-            "管工機材"
-          ],
-          "history_news_query": "(\"Otec Corporation\" OR オーテック)",
-          "news_query": "(\"オーテック\" 1736 OR \"オーテック\" \"空調自動制御\" OR \"オーテック\" \"管工機材\")",
-          "news_required_any": [
-            "1736",
-            "オーテック---",
-            "オーテック[1736]",
-            "オーテック（1736）",
-            "オーテック<1736>"
-          ],
-          "news_trusted_sources": [
-            "o-tec.co.jp"
-          ],
-          "news_exclude_terms": [
-            "自動車部品のオーテック",
-            "e-autec",
-            "有限会社オーテック",
-            "ootech.co.jp",
-            "otech.jp"
-          ],
-          "price": 2480.0,
-          "market_date": "2026-09-29",
-          "day_change": 0.01183190534475731,
-          "momentum5": 0.018349290654829042,
-          "trend": 0.028325581565354918,
-          "volatility": 0.1243607541090395,
-          "price_score": 0.29131427355439005,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": 0.18984577426500013,
-          "probability_up": 0.6029233414441393,
-          "action": "HOLD",
-          "challenger": null
-        },
-        {
-          "symbol": "3656.T",
-          "name": "KLab",
-          "kind": "equity",
-          "keywords": [
-            "KLab",
-            "KLab株式会社",
-            "KLab HOMMA"
-          ],
-          "history_news_query": "(KLab OR \"KLab Inc\")",
-          "news_query": "(\"KLab\" OR \"KLab株式会社\" OR \"3656\" OR \"KLab HOMMA\")",
-          "news_required_any": [
-            "KLab",
-            "KLab株式会社",
-            "3656",
-            "KLab HOMMA"
-          ],
-          "news_trusted_sources": [
-            "klab.com"
-          ],
-          "news_exclude_terms": [],
-          "price": 179.0,
-          "market_date": "2026-09-29",
-          "day_change": -0.011049723756906049,
-          "momentum5": -0.02717391304347827,
-          "trend": -0.0065430752453654595,
-          "volatility": 0.4052404697598566,
-          "price_score": -0.15966240822092634,
-          "news_score": 0.0,
-          "macro_score": -0.054986211679900844,
-          "score": -0.11047114085557197,
-          "probability_up": 0.4395381868387364,
-          "action": "HOLD",
-          "challenger": {
-            "probability_up": 0.47143192822978075,
-            "direction": "FLAT",
-            "price_coef": 0.0,
-            "macro_coef": 1.0,
-            "edge": 0.05,
-            "heldout_accuracy": 0.5106382978723404,
-            "heldout_signals": 47
-          }
-        }
-      ]
-    },
-    {
       "timestamp": "2026-09-30T01:51:58.817417+09:00",
       "session": "evening",
       "regime": {
@@ -72987,6 +72537,628 @@
           }
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-23T02:55:40.554270+09:00",
+      "session": "evening",
+      "regime": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.5415350726507273,
+        "japan_risk": -0.14085051372259993,
+        "usd_rate_pressure": 0.1544084855145007
+      },
+      "results": [
+        {
+          "symbol": "USDJPY=X",
+          "name": "ドル円",
+          "kind": "fx",
+          "keywords": [
+            "ドル円",
+            "USDJPY",
+            "FRB",
+            "日銀"
+          ],
+          "history_news_query": "(yen OR USDJPY OR \"Bank of Japan\" OR \"Federal Reserve\")",
+          "price": 161.66900634765625,
+          "market_date": "2026-12-22",
+          "day_change": -0.00013598725853181115,
+          "momentum5": -0.0005748387404711508,
+          "trend": 0.006093464215310984,
+          "volatility": 0.03651688303846684,
+          "price_score": 0.04641498422417405,
+          "news_score": 0.375,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": 0.08812337407826289,
+          "score": 0.10853069538417778,
+          "probability_up": 0.5594099040560903,
+          "action": "UP",
+          "forecast_qualification": {
+            "direction": "UP",
+            "decision": "FORECAST",
+            "evidence_strength": 0.10853069538417778,
+            "factor_agreement": 1.0,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "EURJPY=X",
+          "name": "ユーロ円",
+          "kind": "fx",
+          "keywords": [
+            "ユーロ円",
+            "EURJPY",
+            "ECB",
+            "日銀"
+          ],
+          "history_news_query": "(euro OR EURJPY OR ECB OR \"Bank of Japan\")",
+          "price": 173.0019989013672,
+          "market_date": "2026-12-22",
+          "day_change": 0.001818281263847643,
+          "momentum5": -0.004465473058198444,
+          "trend": -0.004756230215159585,
+          "volatility": 0.05896121960675004,
+          "price_score": -0.055853544415618295,
+          "news_score": 0.75,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": 0.0716614029060291,
+          "score": 0.10026880023328393,
+          "probability_up": 0.5549252959660352,
+          "action": "UP",
+          "forecast_qualification": {
+            "direction": "UP",
+            "decision": "FORECAST",
+            "evidence_strength": 0.17622962063852482,
+            "factor_agreement": 0.6666666666666666,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "CHFJPY=X",
+          "name": "スイスフラン円",
+          "kind": "fx",
+          "keywords": [
+            "スイスフラン",
+            "CHFJPY",
+            "SNB",
+            "日銀"
+          ],
+          "history_news_query": "(\"Swiss franc\" OR CHFJPY OR SNB OR \"Bank of Japan\")",
+          "price": 186.91900634765625,
+          "market_date": "2026-12-22",
+          "day_change": 0.003891352876965515,
+          "momentum5": 0.0014894898135624501,
+          "trend": -0.01050748276982616,
+          "volatility": 0.06719062801005617,
+          "price_score": -0.07794348464023053,
+          "news_score": 0.75,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": -0.16772042427572503,
+          "score": 0.04934036680328449,
+          "probability_up": 0.5271105869843697,
+          "action": "FLAT",
+          "forecast_qualification": {
+            "direction": "FLAT",
+            "decision": "FORECAST",
+            "evidence_strength": 0.2056596331967155,
+            "factor_agreement": 0.6666666666666666,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "GC=F",
+          "name": "金",
+          "kind": "commodity",
+          "keywords": [
+            "金価格",
+            "gold",
+            "金利",
+            "地政学"
+          ],
+          "history_news_query": "(gold OR \"gold price\" OR bullion)",
+          "price": 3605.39990234375,
+          "market_date": "2026-12-22",
+          "day_change": -0.008388569767924348,
+          "momentum5": -0.035499369156995475,
+          "trend": -0.009309767767949673,
+          "volatility": 0.2560702730282467,
+          "price_score": -0.2131563521313773,
+          "news_score": 0.5,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": -0.22161718797203012,
+          "score": -0.09299090892697351,
+          "probability_up": 0.44903263753384076,
+          "action": "DOWN",
+          "forecast_qualification": {
+            "direction": "DOWN",
+            "decision": "FORECAST",
+            "evidence_strength": 0.2631888976451411,
+            "factor_agreement": 0.6666666666666666,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "7974.T",
+          "name": "任天堂",
+          "kind": "equity",
+          "keywords": [
+            "任天堂",
+            "Nintendo",
+            "Nintendo Switch 2"
+          ],
+          "history_news_query": "(Nintendo OR \"Nintendo Switch\")",
+          "news_query": "(\"任天堂\" OR \"Nintendo\")",
+          "news_required_any": [
+            "任天堂",
+            "Nintendo",
+            "7974",
+            "Nintendo Switch 2"
+          ],
+          "news_trusted_sources": [
+            "nintendo.co.jp",
+            "nintendo.com"
+          ],
+          "news_exclude_terms": [],
+          "price": 9260.0,
+          "market_date": "2026-12-21",
+          "day_change": 0.028888888888888964,
+          "momentum5": 0.08329433785680851,
+          "trend": -0.005183597656808203,
+          "volatility": 0.4252412598807988,
+          "price_score": 0.28370662135157804,
+          "news_score": 0.0,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": 0.20361580476467667,
+          "probability_up": 0.6101528524161633,
+          "action": "UP",
+          "forecast_qualification": {
+            "direction": "UP",
+            "decision": "FORECAST",
+            "evidence_strength": 0.21692050251907308,
+            "factor_agreement": 1.0,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "8316.T",
+          "name": "三井住友FG",
+          "kind": "equity",
+          "keywords": [
+            "三井住友FG",
+            "SMFG",
+            "SMBCグループ"
+          ],
+          "history_news_query": "(\"Sumitomo Mitsui\" OR SMFG)",
+          "news_query": "(\"三井住友フィナンシャルグループ\" OR \"SMFG\" OR \"SMBCグループ\")",
+          "news_required_any": [
+            "三井住友フィナンシャルグループ",
+            "SMFG",
+            "SMBCグループ",
+            "8316"
+          ],
+          "news_trusted_sources": [
+            "smfg.co.jp"
+          ],
+          "news_exclude_terms": [],
+          "price": 2941.5,
+          "market_date": "2026-12-21",
+          "day_change": 0.014660227664711867,
+          "momentum5": 0.012564543889845181,
+          "trend": -0.045087912725584656,
+          "volatility": 0.3144437568970988,
+          "price_score": -0.30084199103359593,
+          "news_score": 0.3333333333333333,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 6,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": -0.12111115092986993,
+          "probability_up": 0.4337801645819228,
+          "action": "DOWN",
+          "forecast_qualification": {
+            "direction": "DOWN",
+            "decision": "FORECAST",
+            "evidence_strength": 0.28523922056951195,
+            "factor_agreement": 0.6666666666666666,
+            "reason": null
+          },
+          "challenger": {
+            "probability_up": 0.5851765355819231,
+            "direction": "UP",
+            "price_coef": 0.0,
+            "macro_coef": 1.0,
+            "edge": 0.05,
+            "heldout_accuracy": 0.5972222222222222,
+            "heldout_signals": 72
+          }
+        },
+        {
+          "symbol": "285A.T",
+          "name": "キオクシア",
+          "kind": "equity",
+          "keywords": [
+            "キオクシア",
+            "Kioxia",
+            "285A"
+          ],
+          "history_news_query": "(Kioxia OR NAND OR SSD)",
+          "news_query": "(\"キオクシア\" OR \"Kioxia\" OR \"285A\")",
+          "news_required_any": [
+            "キオクシア",
+            "Kioxia",
+            "285A"
+          ],
+          "news_trusted_sources": [
+            "kioxia-holdings.com",
+            "kioxia.com"
+          ],
+          "news_exclude_terms": [],
+          "price": 9296.0,
+          "market_date": "2026-12-21",
+          "day_change": -0.03398108697911251,
+          "momentum5": 0.053968253968254,
+          "trend": 0.00964425837844951,
+          "volatility": 1.1486726365856725,
+          "price_score": 0.2849185536683112,
+          "news_score": -0.125,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": 0.13469009921646583,
+          "probability_up": 0.5735422289325496,
+          "action": "UP",
+          "forecast_qualification": {
+            "direction": "UP",
+            "decision": "FORECAST",
+            "evidence_strength": 0.23899461649445164,
+            "factor_agreement": 0.6666666666666666,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "8136.T",
+          "name": "サンリオ",
+          "kind": "equity",
+          "keywords": [
+            "サンリオ",
+            "Sanrio",
+            "8136"
+          ],
+          "history_news_query": "(Sanrio OR \"Hello Kitty\")",
+          "news_query": "(\"サンリオ\" OR \"Sanrio\" OR \"8136\")",
+          "news_required_any": [
+            "サンリオ",
+            "Sanrio",
+            "8136"
+          ],
+          "news_trusted_sources": [
+            "corporate.sanrio.co.jp",
+            "sanrio.co.jp"
+          ],
+          "news_exclude_terms": [
+            "サンリオ掲示板"
+          ],
+          "price": 984.9000244140625,
+          "market_date": "2026-12-21",
+          "day_change": 0.018089724579652966,
+          "momentum5": -0.03818356990814209,
+          "trend": -0.04122894788525988,
+          "volatility": 0.29867260473156165,
+          "price_score": -0.44829616941619804,
+          "news_score": 0.0,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": -0.2760571464256728,
+          "probability_up": 0.35266947793810016,
+          "action": "DOWN",
+          "forecast_qualification": {
+            "direction": "DOWN",
+            "decision": "FORECAST",
+            "evidence_strength": 0.3288413952030147,
+            "factor_agreement": 0.5,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "5401.T",
+          "name": "日本製鉄",
+          "kind": "equity",
+          "keywords": [
+            "日本製鉄",
+            "Nippon Steel",
+            "US Steel"
+          ],
+          "history_news_query": "(\"Nippon Steel\" OR \"US Steel\")",
+          "news_query": "(\"日本製鉄\" OR \"Nippon Steel\" OR \"U.S. Steel\" OR \"US Steel\")",
+          "news_required_any": [
+            "日本製鉄",
+            "Nippon Steel",
+            "U.S. Steel",
+            "US Steel",
+            "5401"
+          ],
+          "news_trusted_sources": [
+            "nipponsteel.com",
+            "ussteel.com"
+          ],
+          "news_exclude_terms": [],
+          "price": 684.2000122070312,
+          "market_date": "2026-12-21",
+          "day_change": 0.015585571930750275,
+          "momentum5": 0.005584931888033218,
+          "trend": -0.012857163914362979,
+          "volatility": 0.19589978345247075,
+          "price_score": -0.0803440331256331,
+          "news_score": -0.14285714285714285,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 7,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": -0.054919656811144794,
+          "probability_up": 0.4698308812053213,
+          "action": "FLAT",
+          "forecast_qualification": {
+            "direction": "FLAT",
+            "decision": "FORECAST",
+            "evidence_strength": 0.10291965681114479,
+            "factor_agreement": 0.6666666666666666,
+            "reason": null
+          },
+          "challenger": {
+            "probability_up": 0.5871024895421696,
+            "direction": "UP",
+            "price_coef": 0.0,
+            "macro_coef": 1.0,
+            "edge": 0.05,
+            "heldout_accuracy": 0.5256410256410257,
+            "heldout_signals": 78
+          }
+        },
+        {
+          "symbol": "6522.T",
+          "name": "アスタリスク",
+          "kind": "equity",
+          "keywords": [
+            "株式会社アスタリスク",
+            "AsReader",
+            "RFID",
+            "バーコード"
+          ],
+          "history_news_query": "(\"Asterisk Inc\" OR AsReader OR AsCode OR \"RFID barcode\" OR \"stock 6522\")",
+          "news_required_any": [
+            "株式会社アスタリスク",
+            "AsReader",
+            "AsCode",
+            "6522"
+          ],
+          "news_exclude_terms": [
+            "学戦都市アスタリスク",
+            "アニメ",
+            "ABEMA"
+          ],
+          "news_query": "(\"株式会社アスタリスク\" OR \"AsReader\" OR \"AsCode\" OR \"6522\")",
+          "news_trusted_sources": [
+            "asx.co.jp",
+            "asreader.jp"
+          ],
+          "price": 1050.0,
+          "market_date": "2026-12-21",
+          "day_change": 0.16666666666666674,
+          "momentum5": 0.27427184466019416,
+          "trend": 0.2830138088215579,
+          "volatility": 1.0285101539785393,
+          "price_score": 0.9975955917250792,
+          "news_score": 0.0,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 8,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": 0.5109856022217497,
+          "probability_up": 0.7547610790905125,
+          "action": "UP",
+          "forecast_qualification": {
+            "direction": "UP",
+            "decision": "FORECAST",
+            "evidence_strength": 0.7023650023730539,
+            "factor_agreement": 1.0,
+            "reason": null
+          },
+          "challenger": {
+            "probability_up": 0.5636742826428145,
+            "direction": "UP",
+            "price_coef": 0.0,
+            "macro_coef": 1.0,
+            "edge": 0.05,
+            "heldout_accuracy": 0.574468085106383,
+            "heldout_signals": 47
+          }
+        },
+        {
+          "symbol": "1736.T",
+          "name": "オーテック",
+          "kind": "equity",
+          "keywords": [
+            "オーテック 1736",
+            "空調自動制御",
+            "管工機材"
+          ],
+          "history_news_query": "(\"Otec Corporation\" OR オーテック)",
+          "news_query": "(\"オーテック\" 1736 OR \"オーテック\" \"空調自動制御\" OR \"オーテック\" \"管工機材\")",
+          "news_required_any": [
+            "1736",
+            "オーテック---",
+            "オーテック[1736]",
+            "オーテック（1736）",
+            "オーテック<1736>"
+          ],
+          "news_trusted_sources": [
+            "o-tec.co.jp"
+          ],
+          "news_exclude_terms": [
+            "自動車部品のオーテック",
+            "e-autec",
+            "有限会社オーテック",
+            "ootech.co.jp",
+            "otech.jp"
+          ],
+          "price": 2448.0,
+          "market_date": "2026-12-21",
+          "day_change": 0.014084507042253502,
+          "momentum5": 0.025984911986588477,
+          "trend": 0.04476901438926739,
+          "volatility": 0.23493893020909934,
+          "price_score": 0.4317875211284385,
+          "news_score": 0.0,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 4,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": 0.3176155143673382,
+          "probability_up": 0.6679114892507243,
+          "action": "UP",
+          "forecast_qualification": {
+            "direction": "UP",
+            "decision": "FORECAST",
+            "evidence_strength": 0.3176155143673382,
+            "factor_agreement": 1.0,
+            "reason": null
+          },
+          "challenger": null
+        },
+        {
+          "symbol": "3656.T",
+          "name": "KLab",
+          "kind": "equity",
+          "keywords": [
+            "KLab",
+            "KLab株式会社",
+            "KLab HOMMA"
+          ],
+          "history_news_query": "(KLab OR \"KLab Inc\")",
+          "news_query": "(\"KLab\" OR \"KLab株式会社\" OR \"3656\" OR \"KLab HOMMA\")",
+          "news_required_any": [
+            "KLab",
+            "KLab株式会社",
+            "3656",
+            "KLab HOMMA"
+          ],
+          "news_trusted_sources": [
+            "klab.com"
+          ],
+          "news_exclude_terms": [],
+          "price": 103.0,
+          "market_date": "2026-12-21",
+          "day_change": -0.009615384615384581,
+          "momentum5": -0.1271186440677966,
+          "trend": -0.05046072838964455,
+          "volatility": 0.46191098140043835,
+          "price_score": -0.7221675645992718,
+          "news_score": 0.0,
+          "news_status": "OK",
+          "news_error": null,
+          "news_input_quality": {
+            "status": "OK",
+            "error": null,
+            "article_count": 7,
+            "usable": true
+          },
+          "macro_score": 0.16,
+          "score": -0.43243160968201705,
+          "probability_up": 0.2786134993249211,
+          "action": "DOWN",
+          "forecast_qualification": {
+            "direction": "DOWN",
+            "decision": "FORECAST",
+            "evidence_strength": 0.5150739439275048,
+            "factor_agreement": 0.5,
+            "reason": null
+          },
+          "challenger": {
+            "probability_up": 0.5807596408161063,
+            "direction": "UP",
+            "price_coef": 0.0,
+            "macro_coef": 1.0,
+            "edge": 0.05,
+            "heldout_accuracy": 0.5660377358490566,
+            "heldout_signals": 53
+          }
+        }
+      ]
     }
   ],
   "predictions": {
@@ -82857,7 +83029,10 @@
         "probability_up": 0.4973471645138653,
         "reference_price": 3633.10009765625,
         "reference_market_date": "2026-12-21",
-        "settled": false
+        "settled": true,
+        "actual_direction": "DOWN",
+        "actual_price": 3605.39990234375,
+        "correct": false
       },
       {
         "symbol": "7974.T",
@@ -82956,7 +83131,7 @@
     },
     "GC=F": {
       "correct": 24,
-      "total": 64
+      "total": 65
     },
     "7974.T": {
       "correct": 23,
