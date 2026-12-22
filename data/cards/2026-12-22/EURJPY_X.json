@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-22T12:50:52.982105+09:00",
+  "prediction_date": "2026-12-22",
+  "symbol": "EURJPY=X",
+  "name": "ユーロ円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-22T12:50:52.982105+09:00",
+  "market_data_through": "2026-12-22",
+  "reference_price": 172.8000030517578,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.11478153465440534,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5168394050102522,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.06187709618462565,
+      "direction": "DOWN",
+      "day_change": 0.0006485656758015157,
+      "momentum5": -0.005627851781346727,
+      "trend": -0.00493060526685829,
+      "volatility": 0.05859600940271359
+    },
+    "news": {
+      "score": 0.375,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
+          "published_at": "Mon, 21 Dec 2026 09:11:27 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "「私は今もリフレ派」元日銀審議委員、追加利上げには「明確に反対」 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFN2phdkhxTHZVTG1zS0F0TWU2MGZ2bHFiM1I0RTN5a1JreDhxb0kzYWxGRE9lb2plZGdSWkpHZ29PNUxqQk8xU0MtNTNrSkhYTUNZYUVzQVhwRV9Kbi1JSjJnaTZ0TDQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 21:00:00 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "【通貨別まとめと見通し】ユーロ円：日欧中銀イベント通過で一時172.45円へ下落後、173円台前半でもみ合い・クリスマス週で方向感模索 - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSNks1NGM0WFRnejNXRG9FcXpLN0E5ZjM1MTlITmhONEdENlk1eWhVTnFlRWNEeXRKdEFvOWVVOWZvc05TTWc5Vg?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:04:50 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        },
+        {
+          "title": "欧州が備える「フランス危機」 ECBデコス新総裁が背負う難題 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoMjQwU1llZC1HVTZ1T0FBSGR3YmpxUV9ibUR2MV9aR0RZOWdRU0l5LWp1LTI1cVgxZmYxZ0RYVDRvT0VUNjhIYmVtRXpYNzhBMjNtZU4zQ21aT2IxSmdiSVBwbWNzRmkzSUN5eA?oc=5",
+          "published_at": "Mon, 21 Dec 2026 21:02:49 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "ECB、非常時に備え自宅に現金を置くよう呼び掛け サイバー攻撃倍増（ＡＦＰ＝時事） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZlBxbm1Tc2lUUndlb2IybDVRVkE1MXRWYm5IdGsyRmpSZndmdjBmQ3gtak9Rc05feVpvNHR0WkhwRDA5ckg5TzRrZVlycDEtOWF6a2pXai1fU21oOUpUcHFFbV8tQVNJNnUybUFsaHNaYnUzTTZpSVFoXzBfWEU?oc=5",
+          "published_at": "Tue, 22 Dec 2026 02:17:12 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.05970072832573266,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24251820814331637,
+        "japan_risk": -0.1651637433549762,
+        "usd_rate_pressure": 0.13461465657443483
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

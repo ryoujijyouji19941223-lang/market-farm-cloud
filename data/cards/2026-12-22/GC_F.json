@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-22T12:50:52.982105+09:00",
+  "prediction_date": "2026-12-22",
+  "symbol": "GC=F",
+  "name": "金",
+  "kind": "commodity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-22T12:50:52.982105+09:00",
+  "market_data_through": "2026-12-21",
+  "reference_price": 3633.10009765625,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.17489136623436588,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.4973471645138653,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.08391832124456286,
+      "direction": "DOWN",
+      "day_change": -0.012180811299119743,
+      "momentum5": -0.015313312690958147,
+      "trend": -0.0028578624113645423,
+      "volatility": 0.2897106269133171
+    },
+    "news": {
+      "score": 0.5,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
+          "published_at": "Mon, 21 Dec 2026 09:11:27 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "長期金利低下で2027年の日経平均はどうなる？ - SBI証券",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pTDVjcmxhYXJ2V0VCMGVKd3V5YlNDMEtycHJmb0hDVXU2Nl9ZdE5HUGZNbDY5aWNUcmdfTWFHbnRWekstV29RYjJuRG9ORmIzbzVpdnlNemZFejJNMGNfa3Y4dDhLdU4xdWdmMw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:29:19 GMT",
+          "source_url": "https://go.sbisec.co.jp"
+        },
+        {
+          "title": "2027年マーケット先読み！金利と為替の行方は？ - www.tv-tokyo.co.jp",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oaFliYndITHVoRUhJcFNQVVBiUk12NFVKODdLZEhqOVVfZk1TR3dOSE02SmZvUjE5RTI5NXlzajlKc1N3UVFncWZyWGFYVk8xOHgxMXR3?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:56:36 GMT",
+          "source_url": "https://www.tv-tokyo.co.jp"
+        },
+        {
+          "title": "預金金利引き上げのお知らせ - みんなの銀行",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02cjVBZHB3RWlWZThMMTNqa2hkYXZiX2ZfNFlnUk1qVUU0TFVtT1labVRiMUlrdTZEZGdqRXVJOXJrSXRTMmxSamkyQnA5alNBUHNLRHl3Smptd3JuZVJmbGZXZXlSekF3MHRYNkpYeXR5Q05NVy1TeUNXa2FBc1E?oc=5",
+          "published_at": "Fri, 18 Dec 2026 03:09:47 GMT",
+          "source_url": "https://corporate.minna-no-ginko.com"
+        },
+        {
+          "title": "伊経済ほぼ停滞、物価高と金利上昇で 第4四半期も低成長＝産業連盟 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VLWtNSndJS3hRUmdlVTNfSmFfUDBST25tVUtkM3VEbkw3OFRBUzREZ0U1TzV1TkpIS0VnZGgtTVVQeWZlR3Y0UENuMTdxbW5QcFN0ZlR5UDI0V2F3QTQyVGVhTVU3TGVsaGs5N2VPUVhsdGEyVV9lNS1jZGpPZw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:05:22 GMT",
+          "source_url": "https://www.reuters.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.2188460519204209,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24251820814331637,
+        "japan_risk": -0.1651637433549762,
+        "usd_rate_pressure": 0.13461465657443483
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

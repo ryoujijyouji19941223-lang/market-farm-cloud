@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-22T12:50:52.982105+09:00",
+  "prediction_date": "2026-12-22",
+  "symbol": "CHFJPY=X",
+  "name": "スイスフラン円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-22T12:50:52.982105+09:00",
+  "market_data_through": "2026-12-22",
+  "reference_price": 186.61900329589844,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.2111497376262258,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5240989573132591,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.08623548191458459,
+      "direction": "DOWN",
+      "day_change": 0.0022801177469424783,
+      "momentum5": -0.00011789035134512904,
+      "trend": -0.010747330559383816,
+      "volatility": 0.06601783225306251
+    },
+    "news": {
+      "score": 0.75,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
+          "published_at": "Mon, 21 Dec 2026 09:11:27 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "「私は今もリフレ派」元日銀審議委員、追加利上げには「明確に反対」 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFN2phdkhxTHZVTG1zS0F0TWU2MGZ2bHFiM1I0RTN5a1JreDhxb0kzYWxGRE9lb2plZGdSWkpHZ29PNUxqQk8xU0MtNTNrSkhYTUNZYUVzQVhwRV9Kbi1JSjJnaTZ0TDQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 21:00:00 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "【通貨別まとめと見通し】スイスフラン円：ドル全面高のなか187円台前半で失速し一時185.24円へ下落、日銀利上げ通過後に186円台後半へ持 - みんかぶ FX/為替",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90TlNxdEZocjZLYmxvSDItMFYzZHZsUTNJV19LUWFsVHBvRFd5N3NmbVgxWmI1a0xtT2t0a2ZEY0E0YlNGRGx5Sg?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:09:50 GMT",
+          "source_url": "https://fx.minkabu.jp"
+        },
+        {
+          "title": "またしても２名が反対票 （１２月日銀金融政策決定会合） - 第一ライフ資産運用経済研究所",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTMTkxY2p2czZYcHduc05xNkVJUDlpTEN1MkpyUGlWZlN2RGZQQXZBUTlCZFNOSXdEZ3pmbVlBVlN4eklMYU1sdU52TUt6czRmWHI1S1RsWnhFenc?oc=5",
+          "published_at": "Fri, 18 Dec 2026 10:08:17 GMT",
+          "source_url": "https://www.dlri.co.jp"
+        },
+        {
+          "title": "マクロスコープ：日銀利上げ、容認の高市首相 背景にある「ショック」と変数 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PX0FJZ0hCQlYxbXpGNzJUaWtOd2hUU1B1ZDRJX3hJN0UxbklsbUI5SWc2eVpYdWJyRzlJMUhmSE5EQm5zSlVvN3dqcDlYcTJOcm84NG43Y3JLekJLTjBhRXlWMlZaYUxSN09sX2Z2VU5lOXE2MFdxWlBNVF9RUQ?oc=5",
+          "published_at": "Fri, 18 Dec 2026 03:04:00 GMT",
+          "source_url": "https://www.reuters.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": -0.16673073282872175,
+      "direction": "DOWN",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24251820814331637,
+        "japan_risk": -0.1651637433549762,
+        "usd_rate_pressure": 0.13461465657443483
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

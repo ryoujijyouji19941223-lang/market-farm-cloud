@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-22T12:50:52.982105+09:00",
+  "prediction_date": "2026-12-22",
+  "symbol": "3656.T",
+  "name": "KLab",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-22T12:50:52.982105+09:00",
+  "market_data_through": "2026-12-22",
+  "reference_price": 101.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.51489296413583,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.27845579808565274,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5808558740185841,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5660377358490566,
+    "heldout_signals": 53
+  },
+  "evidence": {
+    "price": {
+      "score": -0.7219014178468087,
+      "direction": "DOWN",
+      "day_change": -0.01941747572815533,
+      "momentum5": -0.0982142857142857,
+      "trend": -0.06484340538156153,
+      "volatility": 0.4587027285641642
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開 - KLab.Inc",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTVBjTVlWLVoxV2h6eVVNbUJYcWx5a21XdWxGR1VUbXpnVkNVMlNaZUxqMmFreTJHTGRmQWgxU3dKMno5eG5vT29xbTZRbTlicTQyTVlISDhtay1ISm1rRDhMcG41NUdQWVYxbzVxQ1RnVUk?oc=5",
+          "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "source_url": "https://www.klab.com"
+        },
+        {
+          "title": "KLab、経産省「IP360」採択のAI VTuber制作・配信基盤を発表。2027年初めの一般提供へ - PRONEWS",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpcFAzYm56SG1ZdFB3ZmdseG1GSWlLVTJXeVUxN0xvN2xSTkJSMlNWczBXNzFIWU84akRhM3JBbTM1RFVWVFlTUm8xdEgtTEROdVJ6ZVB5dzRJRDZMMmR3MQ?oc=5",
+          "published_at": "Sat, 19 Dec 2026 05:49:00 GMT",
+          "source_url": "https://jp.pronews.com"
+        },
+        {
+          "title": "ＫＬａｂ[3656]：「ゆめかいろプロダクション」経済産業省「IP360」採択事業の進捗と開発成果を発表 ―対話・3D配信の技術をまとめ、2027年初めの一般提供を目指す― 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FMDNrTmthVlhSLW50ZzBHWHM2VUVzYTc1QndSRHQ0UGdPYkZuMm5HUUNhVXlUV0YzZmFIU2pUaTQzMnFiRG5HNENWclBZZWd6ZVVFOWVVLXJSd1Jvdmx1d1F2UEUxdVlVRkE?oc=5",
+          "published_at": "Fri, 18 Dec 2026 06:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "KLab、AI対話とWebカメラ1台での3D配信に対応するVTuber制作環境、2027年初めの一般提供を目指す - PANORA",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tdmxsYTZhTTFnN0FMOEo1UG00bkNsbWJGdVVIdnhtMEpKbFd3TTA3TUxQa0ZYQWlVQUloQ3l0NzlUNWhtbzlYYmFZanY?oc=5",
+          "published_at": "Fri, 18 Dec 2026 06:25:20 GMT",
+          "source_url": "https://panora.tokyo"
+        },
+        {
+          "title": "KLab、「ゆめかいろプロダクション」がAI VTuber向けの新技術を一挙披露 音声合成AIからWebカメラ1台で動く3D配信アプリまで - gamebiz【ゲームビズ】",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxa2o2WWZ1LTU0eW5MbElBb1VodkdURHhQekp2QWxBY01sTlZfcEQwT01MRk1KektsY0lIYmJ4RTFyS21H?oc=5",
+          "published_at": "Fri, 18 Dec 2026 03:15:00 GMT",
+          "source_url": "https://gamebiz.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24251820814331637,
+        "japan_risk": -0.1651637433549762,
+        "usd_rate_pressure": 0.13461465657443483
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

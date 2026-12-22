@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-22T12:50:52.982105+09:00",
+  "prediction_date": "2026-12-22",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-22T12:50:52.982105+09:00",
+  "market_data_through": "2026-12-22",
+  "reference_price": 977.0,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.257948185464417,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.388341229180646,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.3440414492123779,
+      "direction": "DOWN",
+      "day_change": -0.008021143484855164,
+      "momentum5": -0.008021143484855164,
+      "trend": -0.04082310067147532,
+      "volatility": 0.29698657661207584
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "「サンリオ×VICKSのコラボ商品」をドラッグストアで発見！全4種デザインのマルチケースをGET♪（ぴあ） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vQnQ1cmFKTXowU1JnQU5GUEk4enRIY0lBVG9JdVc3Wl9TUEdHdTlLWkZ4YnJYX09KTXNLSDVnLVoxMGFoajhtdWljZVpJcm95MHpzeUpidUNGSjVtWTM5M0NGdm5fOV9ZSVVKa1pYLXZOOTl5c0dFcmVxel92TEE?oc=5",
+          "published_at": "Mon, 21 Dec 2026 11:03:32 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "サンリオの伝説「いちごのお家」が山梨に 85年の閉店危機には4000通の便り - WWDJAPAN",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZTRWZ1F0dGhVemNxUThUaV9ENnlXSUJZZmxsUjVpaE5JS0F2cGU4bVRtbWNKTzdSYUV0S1lyWk9VRUJkc212a2tNbml3WGtscXBZ?oc=5",
+          "published_at": "Tue, 22 Dec 2026 03:35:12 GMT",
+          "source_url": "https://www.wwdjapan.com"
+        },
+        {
+          "title": "なにわ男子とサンリオキャラクターが共演！ゲーム「サンリオ パーティランド」新TVCM - 装苑ONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FZVhqTk1VRlVHNVpwLTBkRmJQbXpMR1ZXeWhTeHNsWVdCNTlFU19tSllRQmlFOFpXM2gteU50dnk3RFljak9RcXFtenVIcVJrdmV3N0UySTl6LTZY?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:08:00 GMT",
+          "source_url": "https://soen.tokyo"
+        },
+        {
+          "title": "GU×「サンリオ」コラボグッズが1月18日に発売前倒し！ハローキティ、シナモロールの“ハートモチーフ”パジャマやTシャツ全8種 1枚目の写真・画像 - インサイド",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lYzRFOU5zb01hYXQ2SF94ZE5mQUJxRURtMVdlVEZEYl9RS0dRSXVaaHNoYXc3cUlzaV8yTVRWRlV2OVBzX21XSUFCclpKQUc1SVQxUnRsVGtEYTFlRm1VTUYtbW5xOUkxajNyX0hwVEoyTDk3MkctalRn?oc=5",
+          "published_at": "Mon, 14 Dec 2026 10:45:03 GMT",
+          "source_url": "https://www.inside-games.jp"
+        },
+        {
+          "title": "サンリオのキャラと水族館の生き物が仲良くぎゅっ コップに掛けられるフィギュア - ナタリー",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lSXBQNWZ3NWJkcFB1UFRVTzZQcmIwVEhoSGxEMGFQeXZyd0U5U0JDVUR5ZW5vNkRYeEt6N2drMVpjaWVBRzZqdjlaTW0?oc=5",
+          "published_at": "Tue, 22 Dec 2026 02:04:00 GMT",
+          "source_url": "https://natalie.mu"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24251820814331637,
+        "japan_risk": -0.1651637433549762,
+        "usd_rate_pressure": 0.13461465657443483
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

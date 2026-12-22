@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-22T12:50:52.982105+09:00",
+  "prediction_date": "2026-12-22",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-22T12:50:52.982105+09:00",
+  "market_data_through": "2026-12-22",
+  "reference_price": 691.5999755859375,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.04182941736804725,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.5033937683284246,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5871024895421696,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5256410256410257,
+    "heldout_signals": 78
+  },
+  "evidence": {
+    "price": {
+      "score": -0.026219731423598902,
+      "direction": "NEUTRAL",
+      "day_change": 0.010815497291553733,
+      "momentum5": 0.01586367213075368,
+      "trend": -0.011210053861275604,
+      "volatility": 0.19827640974140942
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "日本製鉄関連発電所で作業中に体調不良5人病院搬送「ガスを吸った」と通報1人重症（KBC九州朝日放送） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COHJVdlR5eDVZUjNIRHNLaWx4V011MXJ2VTN4M25fVXQtVVk4VUdzUGV3dUpvdGR1Y2QtS2VGWHdzOEhlb0g5cFZISVkySVUzS3ZzdXZDdFFBSkpFZy03SVJxb3NSQjNaSGhBb042bm9yOE5GZl9HRTUxbHlZdzg?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:15:02 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄、光地区に380億円の新鋳造設備 150mm厚ステンレス厚板に挑む - BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3dF9zZFJkdEVJeTMtN05DWGg5ckM0Q3hOZ1pWTHNWakJGS3JrczVVUWwtV19scVNWMW54aUtUSXdUUkttcDlocGYycHNMajJNTVJwWHZLSUJUUHlNcVJ6a3JfNWFfVGs2Rm43bkNoS1JsR0dB?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:05:00 GMT",
+          "source_url": "https://finance.biggo.jp"
+        },
+        {
+          "title": "日本製鉄、薄鋼板を今年4回目の値上げ 原料の石炭価格が高止まり - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rTzZqdnN6TER0azFqRDJpWWlyRDhNdFM5c3E0QUxzb1cwdVhvQUtSajkwWUM0dWZHVWdEZkxZSm1HU1hZUHlrOHc1VDJoSUJIYzVHQjVOTVpvd1dvREtKUU1mWXZKTVJUZ1MyTg?oc=5",
+          "published_at": "Mon, 21 Dec 2026 17:00:00 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "日本製鉄関連発電所で作業中に体調不良5人病院搬送「ガスを吸った」と通報1人重症｜KBCニュース - KBC九州朝日放送",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55MS1tUlQ5VWdyUDU3ZHpZYXJubmdIUnppOS1BV2J2TGdEczVkTDJnOU5lNzFKMTlyM2ItRGstZlB5bkl3UXVnbFhKM3FlQUZXd283dnBQWWFnQQ?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:40:37 GMT",
+          "source_url": "https://kbc.co.jp"
+        },
+        {
+          "title": "日本製鉄・山口製鉄所（光）／新スラブ連鋳が営業運転を開始／ステンレス厚板で世界最大級の板厚・大単重／高品質・高性能製品の供給体制強化 - 日刊鉄鋼新聞 Japan Metal Daily",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rYml4Rk13cFJaejFLdDMwT0tQSWxPd0tDVl95b1c4MmRUZmk2MTd5TTJoekJzSUV0VFdaeFR0b2VWdlpzcTNpUldQdkJaQll2ekpDWTI5QUkxY1cxVGc?oc=5",
+          "published_at": "Mon, 21 Dec 2026 20:00:00 GMT",
+          "source_url": "https://www.japanmetaldaily.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.24251820814331637,
+        "japan_risk": -0.1651637433549762,
+        "usd_rate_pressure": 0.13461465657443483
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
