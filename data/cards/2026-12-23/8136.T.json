@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-23T12:16:17.898470+09:00",
+  "prediction_date": "2026-12-23",
+  "symbol": "8136.T",
+  "name": "サンリオ",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-23T12:16:17.898470+09:00",
+  "market_data_through": "2026-12-23",
+  "reference_price": 964.2000122070312,
+  "prediction": {
+    "direction": "DOWN",
+    "qualification": {
+      "direction": "DOWN",
+      "decision": "FORECAST",
+      "evidence_strength": 0.1694607697549926,
+      "factor_agreement": 0.5,
+      "reason": null
+    },
+    "direction_score": 0.4345180500148801,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.21391289669851854,
+      "direction": "DOWN",
+      "day_change": -0.015318627260013318,
+      "momentum5": 0.014306792520913714,
+      "trend": -0.034311934716306225,
+      "volatility": 0.29034013726588115
+    },
+    "news": {
+      "score": 0.0,
+      "status": "OK",
+      "error": null,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "サンリオの「クロミ」とグラニフの「ビューティフルシャドー」がコラボレーション！「クロミ・シャドー同盟」2027年1月5日（火）発売 - Digital PR Platform",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5rY3hvdl9LQndidUtVSXNIdElnTG1BbmFoQmN1STNOOFE5a0lybGlVbmJyeU54S0tBVGM0MVNLNFlGcEU?oc=5",
+          "published_at": "Wed, 23 Dec 2026 03:00:00 GMT",
+          "source_url": "https://digitalpr.jp"
+        },
+        {
+          "title": "ペコちゃんとハローキティたちがお揃いの装いで仲良くポーズ！サンリオコラボ文具は透ける付箋や箔押しカードなど - インサイド",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VRG8xcW5KMmZqVjdOZjdNQkcydjA0VlAycUhfdGduQnZXZTJrYlBxQV9XMmNrT3JMSUx3eGZkbWtoUlBJVWYtamVUNmJlcGl5VWRqMTRrQzlDdDMybGY4RXlxU2NSdG9VVkE?oc=5",
+          "published_at": "Wed, 23 Dec 2026 00:25:03 GMT",
+          "source_url": "https://www.inside-games.jp"
+        },
+        {
+          "title": "「サンリオ×VICKSのコラボ商品」をドラッグストアで発見！全4種デザインのマルチケースをGET♪（ぴあ） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vQnQ1cmFKTXowU1JnQU5GUEk4enRIY0lBVG9JdVc3Wl9TUEdHdTlLWkZ4YnJYX09KTXNLSDVnLVoxMGFoajhtdWljZVpJcm95MHpzeUpidUNGSjVtWTM5M0NGdm5fOV9ZSVVKa1pYLXZOOTl5c0dFcmVxel92TEE?oc=5",
+          "published_at": "Mon, 21 Dec 2026 11:03:32 GMT",
+          "source_url": "https://news.yahoo.co.jp"
+        },
+        {
+          "title": "サンリオ「いちごのお家」が山梨へ 開館1周年迎えるミュージアムで来春公開 山梨・甲斐市 - 日テレNEWS NNN",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnFEUGlpWnBkZVNxQnpUbV9IVWFqM1hIUGZobld3SlhVVTRsTjNURExUb1JJNU1BcVA4VjBmVF9FclBLTjZocUg0R0dhYWNNNmxNVC1iT3NDUTlwcmVCSy14ejhYVVBqNmhJYnhtR05RNVNxWHFUWGtFdXFoUnJiTVhGT1RuVnc?oc=5",
+          "published_at": "Tue, 22 Dec 2026 09:57:00 GMT",
+          "source_url": "https://news.ntv.co.jp"
+        },
+        {
+          "title": "サンリオの伝説「いちごのお家」が山梨に 85年の閉店危機には4000通の便り - WWDJAPAN",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZTRWZ1F0dGhVemNxUThUaV9ENnlXSUJZZmxsUjVpaE5JS0F2cGU4bVRtbWNKTzdSYUV0S1lyWk9VRUJkc212a2tNbml3WGtscXBZ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "source_url": "https://www.wwdjapan.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.5277338713219615,
+        "japan_risk": -0.11050637698135879,
+        "usd_rate_pressure": 0.15557194651726802
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

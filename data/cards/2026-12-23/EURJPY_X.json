@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-23T12:16:17.898470+09:00",
+  "prediction_date": "2026-12-23",
+  "symbol": "EURJPY=X",
+  "name": "ユーロ円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-23T12:16:17.898470+09:00",
+  "market_data_through": "2026-12-23",
+  "reference_price": 172.80499267578125,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.1250016240468263,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5131041487844035,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": -0.07439003061602134,
+      "direction": "DOWN",
+      "day_change": -0.0015715732324385057,
+      "momentum5": -0.007329927005763737,
+      "trend": -0.005651000221741254,
+      "volatility": 0.05385992398260045
+    },
+    "news": {
+      "score": 0.375,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
+          "published_at": "Wed, 23 Dec 2026 01:15:47 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "「日銀は後手に回り気味」元理事が見通す終着点「すでに7～8合目」 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LZy1TeHNiNkl3b1VmRjFkWnNNUFhNSjdVb3FFQ3lTU2F3Q3VOWkNhMzNzX2FwWnpfVkZvbnpkbEh5YlpTQlhJb0dSOXZONDU1c2hlN3k4aU9tMjNoOWoxWTE5dFJYN1E?oc=5",
+          "published_at": "Tue, 22 Dec 2026 21:00:00 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "日銀「政策金利を早く中立水準に」 10月議事要旨 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Uci1sZnJMXzhHQlJoVVpSby1MMWtmR0RWOENsWUhQcGVHV2J1Uk1hMEZBMkhZZXZPT2hwRTdScm5TTk92RjB1bHBrNHlneDhITHFwQXB6SF9YdWZEc3o2OTdsUy1IRTJFbVhlcg?oc=5",
+          "published_at": "Wed, 23 Dec 2026 01:58:04 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "政策金利を「早く中立水準へ」と何人かの委員、基調物価2％到達で＝日銀10月会合要旨 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGtXenJGdzUwQzA5Z2JXTEtXUUdLb19BTFJwVmw3NWxZS0QwcjIxQl9sMFpIcU9jUjBESWZhcjBNWGZhWUx4cGstN2xmNG1tbzk5cUN2OFJaN05fVlQtMjZFRnVVNlAtZWZXWnptRkpidzJrTkhpZk4tbGJVZ296d0N2SkxmYzk3ZWQxeUVKUkw?oc=5",
+          "published_at": "Wed, 23 Dec 2026 01:47:01 GMT",
+          "source_url": "https://www.reuters.com"
+        },
+        {
+          "title": "【速報】複数の日銀委員から早期利上げ求める声 - 47NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rRU9NSEdYaXE5bjFsb09VUHIxeXI5SHdFUTBwYVVUbkRXNWszVkhhSHhnemtXWmlic2RSVHo4RjBpXzVZTU84bHplQQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 00:23:29 GMT",
+          "source_url": "https://www.47news.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.07110935485287846,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.5277338713219615,
+        "japan_risk": -0.11050637698135879,
+        "usd_rate_pressure": 0.15557194651726802
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

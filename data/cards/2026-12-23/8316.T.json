@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-23T12:16:17.898470+09:00",
+  "prediction_date": "2026-12-23",
+  "symbol": "8316.T",
+  "name": "三井住友FG",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-23T12:16:17.898470+09:00",
+  "market_data_through": "2026-12-23",
+  "reference_price": 2943.0,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "FORECAST",
+      "evidence_strength": 0.1312257492682994,
+      "factor_agreement": 0.6666666666666666,
+      "reason": null
+    },
+    "direction_score": 0.5286626635185325,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5861269806714836,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5972222222222222,
+    "heldout_signals": 72
+  },
+  "evidence": {
+    "price": {
+      "score": -0.057684925394557954,
+      "direction": "DOWN",
+      "day_change": -0.009591115598182709,
+      "momentum5": 0.04084880636604771,
+      "trend": -0.027643032759651853,
+      "volatility": 0.2826522200624759
+    },
+    "news": {
+      "score": 0.4,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "SMBCグループが挑む、経理の「経営インテリジェンス」への進化。業務効率化から経営管理の高度化へ - DIAMOND ハーバード・ビジネス・レビュー",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02OUMwNF85YUZUZDNsbktXQ3JwMkNNbmVTNUoyYmpsQjZmZmFaTzRETVBiWm9TcGNaeEhWdkZvenFTa0N0XzNsTTc3OFlZTTJIVkE?oc=5",
+          "published_at": "Mon, 21 Dec 2026 04:00:00 GMT",
+          "source_url": "https://dhbr.diamond.jp"
+        },
+        {
+          "title": "三井住友フィナンシャルグループの保有銘柄一覧 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SREFrZTlzaUh6T3kzTEQ3QTI5VkhhQXpoZldJR3p3cGxSeVV4WGRQdW5STkd6MGRKRlAwZkFqT3oyV0Q4dXBTVndmcHI5RGk4S1pfeUJDaDdjRmUz?oc=5",
+          "published_at": "Thu, 17 Dec 2026 23:04:43 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "三井住友フィナンシャルグループ (8316) の株価・株式 - QUICK Money World",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPY0VNbldlR1JER2lJZVozYkdSSm5CUHZwcTJ3a1BHalhmZ2xNdDFyM21SU285d3VrS1BuajB6RVR1WUNjRHNNblIzaWthNmUzanZjdHVhNA?oc=5",
+          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "source_url": "https://moneyworld.jp"
+        },
+        {
+          "title": "三井住友フィナンシャルグループ株が続伸 日米利上げ継続で見直し買いの動き - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vek5RY3Z0OVNVT1FUZFdqZlN3bEYtaHFOZV9YcHJnSFhtRjNiOGs1Ny1ycE5IVi1WcWhwWDhzakY1dVhBRXdiY1hfNGNkMng3TXhKWkQ5bG1oTkVIUFA5Z0hzNVVocjVYVF8yNw?oc=5",
+          "published_at": "Mon, 21 Dec 2026 02:25:46 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "「セグメントを絞るのではなく、広げる」——SMBCグループCDIO 磯和啓雄氏が描くデジタル時代の成長戦略 - www.cio.com",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNkI0X0g0b29WYU1ITTVtZy1aamxQSW5YT0R4UUp3dUJFd0ktS2RJQVlBY3p3RGppWlNwZ0R3WXVadHRWUTRVemZJVV9EdEJGcVFmSjhheXhyOHlOVWpBNnpHeGtWdmhYblFQdmN6NFhtVDFEUklRMGNnMi1zbm1OYTN2TmZtNWJfUi1Cd2M2aEpWelQzUm42M0dISDQyclFsTDZkd2pXV2JsdlluLUdBUWhNOGdEVENiSjJ3Q05vNUpveC1VVy03ZGpnT3JRb3VjXy1xR3B6SVBzWTZqZHJVQUZZTHBFZlF2c3I5ZG1xak9BRk15YUFJOENXWlFCQ25VTERsOFRMNlVjdlZWV0loLVZlRFJKV1dJdUx0V1dteV9ibkd1YVd2YUpYS243UThITk9hcWdpOF9fbzM1emc?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:57:49 GMT",
+          "source_url": "https://www.cio.com"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.5277338713219615,
+        "japan_risk": -0.11050637698135879,
+        "usd_rate_pressure": 0.15557194651726802
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

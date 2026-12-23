@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-23T12:16:17.898470+09:00",
+  "prediction_date": "2026-12-23",
+  "symbol": "USDJPY=X",
+  "name": "ドル円",
+  "kind": "fx",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-23T12:16:17.898470+09:00",
+  "market_data_through": "2026-12-23",
+  "reference_price": 161.656005859375,
+  "prediction": {
+    "direction": "FLAT",
+    "qualification": {
+      "direction": "FLAT",
+      "decision": "ABSTAIN",
+      "evidence_strength": 0.0815009512949608,
+      "factor_agreement": 1.0,
+      "reason": "insufficient_evidence"
+    },
+    "direction_score": 0.5447058158370995,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": null,
+  "evidence": {
+    "price": {
+      "score": 0.038163336750090475,
+      "direction": "NEUTRAL",
+      "day_change": -0.0002226175883749404,
+      "momentum5": -0.0008467202463844359,
+      "trend": 0.0051960951854035375,
+      "volatility": 0.03654275337247499
+    },
+    "news": {
+      "score": 0.25,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
+          "published_at": "Wed, 23 Dec 2026 01:15:47 GMT",
+          "source_url": "https://www.nomura.co.jp"
+        },
+        {
+          "title": "「日銀は後手に回り気味」元理事が見通す終着点「すでに7～8合目」 - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LZy1TeHNiNkl3b1VmRjFkWnNNUFhNSjdVb3FFQ3lTU2F3Q3VOWkNhMzNzX2FwWnpfVkZvbnpkbEh5YlpTQlhJb0dSOXZONDU1c2hlN3k4aU9tMjNoOWoxWTE5dFJYN1E?oc=5",
+          "published_at": "Tue, 22 Dec 2026 21:00:00 GMT",
+          "source_url": "https://www.asahi.com"
+        },
+        {
+          "title": "ドル円午前の為替予想、161円台でこう着 年内最後の米重要指標PCEに注目 2026/12/23 - 外為どっとコム",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56LUhLV0VFZkVWM21fei1CN0czNHJieGpXbXRBMldzRldZYTU0dTRKd2hxQVNLbE5GMkFuYXhpaGM2UHlwTGJ6bkhuMUszZ0o1Y0NEVUpodExhVTIteXRmbUwtTQ?oc=5",
+          "published_at": "Tue, 22 Dec 2026 22:38:00 GMT",
+          "source_url": "https://www.gaitame.com"
+        },
+        {
+          "title": "日銀「政策金利を早く中立水準に」 10月議事要旨 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Uci1sZnJMXzhHQlJoVVpSby1MMWtmR0RWOENsWUhQcGVHV2J1Uk1hMEZBMkhZZXZPT2hwRTdScm5TTk92RjB1bHBrNHlneDhITHFwQXB6SF9YdWZEc3o2OTdsUy1IRTJFbVhlcg?oc=5",
+          "published_at": "Wed, 23 Dec 2026 01:58:04 GMT",
+          "source_url": "https://www.nikkei.com"
+        },
+        {
+          "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場 - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 01:42:24 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.08699921536599511,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.5277338713219615,
+        "japan_risk": -0.11050637698135879,
+        "usd_rate_pressure": 0.15557194651726802
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}

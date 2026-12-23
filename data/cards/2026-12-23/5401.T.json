@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_version": "market-farm-live-v0.6-news-quality",
+  "status": "OPEN",
+  "created_at_jst": "2026-12-23T12:16:17.898470+09:00",
+  "prediction_date": "2026-12-23",
+  "symbol": "5401.T",
+  "name": "日本製鉄",
+  "kind": "equity",
+  "horizon": "NEXT_TRADING_DAY",
+  "information_cutoff_jst": "2026-12-23T12:16:17.898470+09:00",
+  "market_data_through": "2026-12-23",
+  "reference_price": 695.5999755859375,
+  "prediction": {
+    "direction": "UP",
+    "qualification": {
+      "direction": "UP",
+      "decision": "FORECAST",
+      "evidence_strength": 0.1278650837937443,
+      "factor_agreement": 1.0,
+      "reason": null
+    },
+    "direction_score": 0.5698656879449598,
+    "note": "direction_score is a model score, not a calibrated probability"
+  },
+  "challenger": {
+    "probability_up": 0.5871024895421696,
+    "direction": "UP",
+    "price_coef": 0.0,
+    "macro_coef": 1.0,
+    "edge": 0.05,
+    "heldout_accuracy": 0.5256410256410257,
+    "heldout_signals": 78
+  },
+  "evidence": {
+    "price": {
+      "score": 0.11702848457063236,
+      "direction": "UP",
+      "day_change": 0.0008632742243706026,
+      "momentum5": 0.03774427607595743,
+      "trend": -0.004176240633241068,
+      "volatility": 0.19638905195222497
+    },
+    "news": {
+      "score": 0.14285714285714285,
+      "status": "OK",
+      "error": null,
+      "direction": "UP",
+      "headlines": [
+        {
+          "title": "【27年の鉄鋼業界】日本製鉄が「次に止める高炉」を大胆予測！海外は好調でも国内は縮小必至【稼働中＆休止が一目で分かる全国製鉄所マップ付き】 - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEMFZJZ3pxc3VfczB3dFZGYkZ4UzhHSENoTVI0X0lHb3dGaTZXLV9mcWI1NkQ3aWQ2Ykowb0E5aGliQzRKbnMzVl9WZkE?oc=5",
+          "published_at": "Tue, 22 Dec 2026 19:45:00 GMT",
+          "source_url": "https://diamond.jp"
+        },
+        {
+          "title": "［日本製鉄㈱］年間50万トン生産へ商業運転開始 山口製鉄所（光）に連続鋳造設備完成 - 新周南新聞社",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13OWxkM1FuWS1VRVczR21nUnlDdl8yb2FmTGZ6RjB5c3EzTy1VdG16aFd0cm1FdUhIaXBmNWppVjRSdkZWMnZwZ1A2cVpjcnpoOG5oRHF6SGZoT1NQZzdZUFhadlZISnhmSUVyQUtyLUtiQnNxSHc?oc=5",
+          "published_at": "Wed, 23 Dec 2026 02:26:15 GMT",
+          "source_url": "https://www.shinshunan.co.jp"
+        },
+        {
+          "title": "テクニカルで選ぶ注目銘柄：日本製鉄＝２５日線突破、ミニＧＣ射程内に(ウエルスアドバイザー) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNmJNNkhUQmdFVWJFVkNzSlR4RGw1RGhlbTZfYm1hMTVtOTgyS05JMVVIMUpCXy1TbldhOXNvTEI4T2hxcllOTTRVNE5OTjdCLUhpUndkRzkyN3NXYk8zMzhOd1V2ZDVDWHd2TmJNbG0xeUtyYk1rTHpWcXBYTUY2VFBoUXZVZDg?oc=5",
+          "published_at": "Tue, 22 Dec 2026 23:41:46 GMT",
+          "source_url": "https://finance.yahoo.co.jp"
+        },
+        {
+          "title": "日本製鉄 世界最大級のテクノロジー見本市「CES 2027」に出展 - Digital PR Platform",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4T1V5amVGWkZrV2FFMVFfSVh3TnRBa01kbGE2Vk5NdlFINUszV1MxUHBiYzJFNGc4bmg2WmZHVGRpUWM?oc=5",
+          "published_at": "Mon, 21 Dec 2026 02:33:07 GMT",
+          "source_url": "https://digitalpr.jp"
+        },
+        {
+          "title": "日本製鉄、約380億円の新鋳造設備が稼働 過去最大厚150mmのステンレス厚板に挑む ｜Seizo Trend - ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kaFFzUlJuMzFFXzhHOGhWWGItVUNEejFFWnVWRG1FdVprd3JSTmgtWHdRSDhYYVVsbVhNVENLNmpGUzdqMXRIVlFjVFJGY28?oc=5",
+          "published_at": "Mon, 21 Dec 2026 05:43:00 GMT",
+          "source_url": "https://www.sbbit.jp"
+        }
+      ]
+    },
+    "outside_wind": {
+      "score": 0.16,
+      "direction": "UP",
+      "regime_snapshot": {
+        "risk_off": -1.0,
+        "oil_pressure": 0.5277338713219615,
+        "japan_risk": -0.11050637698135879,
+        "usd_rate_pressure": 0.15557194651726802
+      }
+    }
+  },
+  "sources": {
+    "price": "yfinance daily market data",
+    "live_news": "Google News RSS headlines",
+    "outside_wind": "market proxies: VIX, S&P500, US10Y, DXY, oil, Nikkei"
+  },
+  "outcome": null,
+  "review": null
+}
