@@ -598,7 +598,7 @@
         "theme": "labor",
         "check": "採用案件と出荷を確認。実証実験止まりなら棄却",
         "priority": "COLLECT",
-        "conflicting": false
+        "conflicting": true
       },
       {
         "symbol": "1736.T",
@@ -618,12 +618,12 @@
     ]
   },
   "brief_type": "market_farm_handoff",
-  "generated_at_jst": "2026-12-23T13:01:06.133401+09:00",
-  "generated_by": "newspaper",
+  "generated_at_jst": "2026-12-24T02:50:35.261939+09:00",
+  "generated_by": "evening",
   "timezone": "Asia/Tokyo",
-  "workflow_commit_sha": "c8197804442e9085bba8e13f417219d07923b6c5",
+  "workflow_commit_sha": "7cec978679dfee11f8b38705d8c80bef71d83281",
   "date_semantics": {
-    "brief_date": "2026-12-23",
+    "brief_date": "2026-12-24",
     "brief_date_means": "handoff generation date, not a universal market price date",
     "market_dates": {
       "dates_present": [
@@ -634,13 +634,13 @@
       "single_market_date": "2026-12-22",
       "note": "Each asset keeps its own market_date. Never describe generated_at as the price date."
     },
-    "latest_state_run_at_jst": "2026-12-23T12:59:11.580090+09:00",
-    "cards_index_updated_at": "2026-12-23T03:59:11.549172+00:00",
-    "research_report_generated_at": "2026-12-23T04:00:10.796443+00:00"
+    "latest_state_run_at_jst": "2026-12-24T02:50:34.594550+09:00",
+    "cards_index_updated_at": "2026-12-23T17:50:34.573799+00:00",
+    "research_report_generated_at": "2026-12-23T17:50:35.246122+00:00"
   },
   "snapshot_consistency": {
     "status": "CONSISTENT",
-    "latest_state_run_at_jst": "2026-12-23T12:59:11.580090+09:00",
+    "latest_state_run_at_jst": "2026-12-24T02:50:34.594550+09:00",
     "latest_state_session": "evening",
     "mismatches": [],
     "authority_rule": "Use current_analysis asset rows for the current snapshot. Use frozen prediction cards for historical predictions/outcomes. state.json is fallback/history, not authority over a newer analysis."
@@ -648,9 +648,9 @@
   "current_analysis": {
     "regime": {
       "risk_off": -1.0,
-      "oil_pressure": 0.5113037981106616,
+      "oil_pressure": 0.5428492578889721,
       "japan_risk": -0.14085051372259993,
-      "usd_rate_pressure": 0.15619611065403416
+      "usd_rate_pressure": 0.13110316499181196
     },
     "assets": [
       {
@@ -660,8 +660,8 @@
         "price": 161.69200134277344,
         "market_date": "2026-12-22",
         "day_change": 6.228424054954829e-06,
-        "direction_score": 0.5479160359437679,
-        "direction_meter": 55,
+        "direction_score": 0.5935048491791862,
+        "direction_meter": 59,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -916,7 +916,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [],
           "unverified": true
@@ -938,10 +938,10 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge",
         "price_score": 0.047153254939712674,
-        "news_score": 0.25,
+        "news_score": 0.75,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.08549352415495368,
+        "macro_score": 0.08312762208709584,
         "data_status": "OK",
         "error": null
       },
@@ -952,8 +952,8 @@
         "price": 173.07699584960938,
         "market_date": "2026-12-22",
         "day_change": 0.0022525728573850046,
-        "direction_score": 0.5208103505326066,
-        "direction_meter": 52,
+        "direction_score": 0.5441859130556442,
+        "direction_meter": 54,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -1208,7 +1208,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [],
           "unverified": true
@@ -1230,10 +1230,10 @@
         "factor_agreement": null,
         "decision_reason": "unstable_halves",
         "price_score": -0.053616104346692665,
-        "news_score": 0.375,
+        "news_score": 0.625,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.07045215192442647,
+        "macro_score": 0.07171397031555889,
         "data_status": "OK",
         "error": null
       },
@@ -1244,8 +1244,8 @@
         "price": 186.7429962158203,
         "market_date": "2026-12-22",
         "day_change": 0.002946050134235545,
-        "direction_score": 0.4902486003567876,
-        "direction_meter": 49,
+        "direction_score": 0.513722425238517,
+        "direction_meter": 51,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -1500,7 +1500,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [],
           "unverified": true
@@ -1522,10 +1522,10 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
         "price_score": -0.08280969869995985,
-        "news_score": 0.375,
+        "news_score": 0.625,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": -0.16780980553270172,
+        "macro_score": -0.1665551582495906,
         "data_status": "OK",
         "error": null
       },
@@ -1533,10 +1533,10 @@
         "symbol": "GC=F",
         "name": "金",
         "kind": "commodity",
-        "price": 3614.0,
+        "price": 3607.300048828125,
         "market_date": "2026-12-22",
-        "day_change": -0.006023241269550117,
-        "direction_score": 0.4417087063627067,
+        "day_change": -0.007865962838302876,
+        "direction_score": 0.4387117473672057,
         "direction_meter": 44,
         "direction": null,
         "direction_label": "見送り",
@@ -1793,7 +1793,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [],
           "unverified": true
@@ -1814,11 +1814,11 @@
         "evidence_strength": null,
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
-        "price_score": -0.20166741414424588,
+        "price_score": -0.21062282534795407,
         "news_score": 0.375,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": -0.22186745549156478,
+        "macro_score": -0.21835444309885368,
         "data_status": "OK",
         "error": null
       },
@@ -2087,7 +2087,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [],
           "unverified": true
@@ -2381,7 +2381,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [
             {
@@ -2392,8 +2392,14 @@
                 {
                   "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
                   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
-                  "at": "2026-12-23T01:15:47+00:00",
+                  "at": "2026-12-21T09:11:27+00:00",
                   "publisher": "https://www.nomura.co.jp"
+                },
+                {
+                  "title": "マクロスコープ：日銀利上げ、中小企業に迫る経営の選択 重み増す金利負担 - ニューズウィーク日本版",
+                  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Wc0JTNnZIcDhXalRCcVNqNTQ3NmN2Mjl4d05qWVQ2YnlwcENBdzNCNzRlTWlNRG9Nd1ozOWVlNTZGdjA4SkpYbk9KV2JMRW1EN2lLMS1rZGxrdw?oc=5",
+                  "at": "2026-12-23T05:43:00+00:00",
+                  "publisher": "https://www.newsweekjapan.jp"
                 }
               ],
               "counterevidence": [],
@@ -2473,8 +2479,8 @@
         "price": 9150.0,
         "market_date": "2026-12-22",
         "day_change": -0.01570567986230642,
-        "direction_score": 0.579499172238386,
-        "direction_meter": 58,
+        "direction_score": 0.5874496089513824,
+        "direction_meter": 59,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -2728,7 +2734,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [
             {
@@ -2737,16 +2743,16 @@
               "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
               "evidence": [
                 {
-                  "title": "“データセンター銀座”千葉・印西市 自宅前に突然「巨大な壁」…富士山の眺望失う住民も AI普及で建設ラッシュ地域との摩擦課題に【報道の日】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-                  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NV9pbDI4WUFXcHZQTlU4SFRnZkRUUWd2b1NTaDlWWlNVcEQ5T25LaEVvQWJNZXpaa3RPZmJtZ2dyMGdiT0wwWjEtZndHNzBuSnp6cFpLZG5VNmZWOUZrMVNsV0tSZGNtX1FUNVlGa1hERWpBSWJXRnMxaW8zSzA?oc=5",
-                  "at": "2026-12-23T03:20:46+00:00",
-                  "publisher": "https://news.yahoo.co.jp"
+                  "title": "企業・事業主の生成AI利用経験率は84％、会計事務所も2倍近くの75％に急拡大 - 日経クロステック Active",
+                  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZm1zM2ZILTF1Yk1uZFNidzdYa3BZbXBkNGpxOWtCV05CeW15ZjJaWWdkc2w3bWlOTTJnWmNTZmNod3pESGsydWN1UW1yZTNqQ3NNUEFqbmdvVmNjdk93Si1rbThOVmRkZFZJbnRhZ1ZIVml5QmY4SEw4Ry1mTFF2eWxwTHp6SEVXdlA5SDVCQQ?oc=5",
+                  "at": "2026-12-23T15:00:00+00:00",
+                  "publisher": "https://active.nikkeibp.co.jp"
                 },
                 {
-                  "title": "日本のデータセンター建設ラッシュ - Indeed Hiring Lab",
-                  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZWNBSDNFa0lEZGFXSkJ1ZEZEckQ5SnVoc2tFd2xoNnpVNkZlUXZleS1CZ1FtRXk3eFo4NjVOSnp4UVBxdkdnTC1WeDFGTzhPeEtib2lhUFNtb1gtY0ZsQkliOHlwTWR6bkFYdW1NM05obkcwVnB5aTNMUEJMLWFVMHI0YmRDRllJNk1xSnVWVm1sbnNQQnFxcDVlNUNNa3RDbldPTF9aWWFtZ0owWExLWUdpUHlzRndtUVdtUk5QNENzYVRPVUNPWEtaLTdwejRRTkpUVDV6Wmx2V19Ic2hvaFNfRkNRR3E4UGotOGVtV0JhWlZFRXJHZU4wNmhYR2RBdXVWcmJ1WVFlOTZxTGdqcXhUNE1tYzc5SUZPaGR3?oc=5",
-                  "at": "2026-12-22T17:40:54+00:00",
-                  "publisher": "https://hiringlab.indeed.com"
+                  "title": "AIデータセンターの電力消費が急増、米最大の送電網PJMが警告：6500メガワットの不足で来夏の計画停電の恐れ - BigGo ファイナンス",
+                  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BeFVXOHRaV21yM2ZiQnVEV1c3RFRlelRmcnVNU2tRelNBeWdkN2dnMzVJbV9RS2dIb3dTOVdLR2IxTlNYbWR0MGdCMEVIc01Gb1MtNHVCaTNfdHF4UjVYNGt0VU5HVGdEVUdDNWZ3cGYxWGU5?oc=5",
+                  "at": "2026-12-22T06:25:00+00:00",
+                  "publisher": "https://finance.biggo.jp"
                 }
               ],
               "counterevidence": [
@@ -2826,7 +2832,7 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
         "price_score": 0.3023180244227314,
-        "news_score": -0.125,
+        "news_score": 0.0,
         "news_status": "OK",
         "news_error": null,
         "macro_score": 0.16,
@@ -3099,7 +3105,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [],
           "unverified": true
@@ -3135,7 +3141,7 @@
         "price": 695.0,
         "market_date": "2026-12-22",
         "day_change": 0.015784840105645515,
-        "direction_score": 0.5264303995566575,
+        "direction_score": 0.5286498324452221,
         "direction_meter": 53,
         "direction": null,
         "direction_label": "見送り",
@@ -3393,7 +3399,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [
             {
@@ -3491,7 +3497,7 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
         "price_score": -0.0002729521549653704,
-        "news_score": 0.14285714285714285,
+        "news_score": 0.16666666666666666,
         "news_status": "OK",
         "news_error": null,
         "macro_score": 0.16,
@@ -3763,7 +3769,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [
             {
@@ -3772,22 +3778,35 @@
               "verify_or_reject": "採用案件と出荷を確認。実証実験止まりなら棄却",
               "evidence": [
                 {
-                  "title": "【チームみらい 安野貴博氏が登壇。】人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催 - PR TIMES",
-                  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5ZVA4VDBHcnBiZ20yTHhCRjR0UE5BM2FlTElqOGZrV1lzOGRjMnYwMEtCcmJqQVRzeUpkU1ZEdVB3cFhUT1FZcE5vc3lpbW1wcjI2a2lBbWw5R0NOeUhMU0VGQWlkV1B6akg0?oc=5",
-                  "at": "2026-12-23T02:50:01+00:00",
-                  "publisher": "https://prtimes.com"
+                  "title": "「国民も人手不足」 衆院定数削減、唯一賛成の識者が見解表明 - 毎日新聞",
+                  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWTHNfd1R5MnBxZjhacWtMdDd4MWVWaUxCeGU5TTFDU2Fud1NLa0FHY0FuTDFPRlhPU1h0SktDQUpjbU9iWlRGVG9wY2l0VS0xNUJ2WWtMckpzQTdFQ3EtNVl6VU0tVVdI?oc=5",
+                  "at": "2026-12-23T08:34:09+00:00",
+                  "publisher": "https://mainichi.jp"
                 },
                 {
-                  "title": "人手不足に向き合い、長く働ける職場へ。ドトールコーヒーが退職金制度で支えるパート・アルバイトの安心 - オリックス株式会社",
-                  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hMl9kaWVYWjczTWRwQVJMZ2tOM1lGM3lSenp6YUxnSWgwT1NvN2x5cXRuMEVLOHA1cUp3NFZJNWZuTlJsU2pROXluUlV1c3k5cWtFNjk0U2U0VGk3VktIckF2emhMSlJBV1E?oc=5",
-                  "at": "2026-12-23T01:00:00+00:00",
-                  "publisher": "https://www.orix.co.jp"
+                  "title": "ベトナム建設業界で人手不足深刻化、職長の月給31万円も［経済］ - VIETJOベトナムニュース",
+                  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByU2lLVnNta1oyYTRxREZ5NGtHeXNtbkIweV9xMjYyRy1PMGVzRFA0dC1QUHRRamdIcVg4Q2h4V3VwZEVTMWlBd2U5RlgwNkZST2w1S2NkV1lVZ0tXZlpiSXRyZ2Y?oc=5",
+                  "at": "2026-12-23T04:08:00+00:00",
+                  "publisher": "https://www.viet-jo.com"
                 }
               ],
-              "counterevidence": [],
+              "counterevidence": [
+                {
+                  "title": "人手不足解消に多彩な案 岡崎市で「こども会議」発表会 - 中日新聞Web",
+                  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UN0NUR2FPQUYwbnlQbGRCMUJFLTBuZmdQRXo2TmVyY2JVaURpTVZVeVdNUmFxWHdrYmg4YzZTZEpsaHotQWVyaGNkX2xVLTNTenp4SQ?oc=5",
+                  "at": "2026-12-23T06:21:35+00:00",
+                  "publisher": "https://www.chunichi.co.jp"
+                },
+                {
+                  "title": "ローソン、人手不足解消につながる「アバター接客」を4県に拡大。2026年度末に約300店舗体制 - AIsmiley",
+                  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JMTI4dDhKXzkzWEEyLWxuZUQzcVJzNTNiQURmQnYwWGllYlZVVnpBd3lUZl9XMkRzQkJlbUJ6a3dlNkdfUm1tTnRJQ09zZkk2dUJFUFB6T2Ric1d1QU9oZ0RINFdRT2F6N1BrellYRQ?oc=5",
+                  "at": "2026-12-23T08:11:21+00:00",
+                  "publisher": "https://aismiley.co.jp"
+                }
+              ],
               "already_moved_5d": 0.1515151515151516,
               "priced_in": "UNKNOWN",
-              "test": "UP_20D",
+              "test": "CONFLICT_OR_REVERSAL",
               "issuer_leads": [],
               "run_up": true,
               "history": {
@@ -4126,7 +4145,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [
             {
@@ -4135,16 +4154,16 @@
               "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
               "evidence": [
                 {
-                  "title": "“データセンター銀座”千葉・印西市 自宅前に突然「巨大な壁」…富士山の眺望失う住民も AI普及で建設ラッシュ地域との摩擦課題に【報道の日】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-                  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NV9pbDI4WUFXcHZQTlU4SFRnZkRUUWd2b1NTaDlWWlNVcEQ5T25LaEVvQWJNZXpaa3RPZmJtZ2dyMGdiT0wwWjEtZndHNzBuSnp6cFpLZG5VNmZWOUZrMVNsV0tSZGNtX1FUNVlGa1hERWpBSWJXRnMxaW8zSzA?oc=5",
-                  "at": "2026-12-23T03:20:46+00:00",
-                  "publisher": "https://news.yahoo.co.jp"
+                  "title": "企業・事業主の生成AI利用経験率は84％、会計事務所も2倍近くの75％に急拡大 - 日経クロステック Active",
+                  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZm1zM2ZILTF1Yk1uZFNidzdYa3BZbXBkNGpxOWtCV05CeW15ZjJaWWdkc2w3bWlOTTJnWmNTZmNod3pESGsydWN1UW1yZTNqQ3NNUEFqbmdvVmNjdk93Si1rbThOVmRkZFZJbnRhZ1ZIVml5QmY4SEw4Ry1mTFF2eWxwTHp6SEVXdlA5SDVCQQ?oc=5",
+                  "at": "2026-12-23T15:00:00+00:00",
+                  "publisher": "https://active.nikkeibp.co.jp"
                 },
                 {
-                  "title": "日本のデータセンター建設ラッシュ - Indeed Hiring Lab",
-                  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZWNBSDNFa0lEZGFXSkJ1ZEZEckQ5SnVoc2tFd2xoNnpVNkZlUXZleS1CZ1FtRXk3eFo4NjVOSnp4UVBxdkdnTC1WeDFGTzhPeEtib2lhUFNtb1gtY0ZsQkliOHlwTWR6bkFYdW1NM05obkcwVnB5aTNMUEJMLWFVMHI0YmRDRllJNk1xSnVWVm1sbnNQQnFxcDVlNUNNa3RDbldPTF9aWWFtZ0owWExLWUdpUHlzRndtUVdtUk5QNENzYVRPVUNPWEtaLTdwejRRTkpUVDV6Wmx2V19Ic2hvaFNfRkNRR3E4UGotOGVtV0JhWlZFRXJHZU4wNmhYR2RBdXVWcmJ1WVFlOTZxTGdqcXhUNE1tYzc5SUZPaGR3?oc=5",
-                  "at": "2026-12-22T17:40:54+00:00",
-                  "publisher": "https://hiringlab.indeed.com"
+                  "title": "AIデータセンターの電力消費が急増、米最大の送電網PJMが警告：6500メガワットの不足で来夏の計画停電の恐れ - BigGo ファイナンス",
+                  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BeFVXOHRaV21yM2ZiQnVEV1c3RFRlelRmcnVNU2tRelNBeWdkN2dnMzVJbV9RS2dIb3dTOVdLR2IxTlNYbWR0MGdCMEVIc01Gb1MtNHVCaTNfdHF4UjVYNGt0VU5HVGdEVUdDNWZ3cGYxWGU5?oc=5",
+                  "at": "2026-12-22T06:25:00+00:00",
+                  "publisher": "https://finance.biggo.jp"
                 }
               ],
               "counterevidence": [
@@ -4238,7 +4257,7 @@
         "price": 98.0,
         "market_date": "2026-12-22",
         "day_change": -0.04854368932038833,
-        "direction_score": 0.26369358435315204,
+        "direction_score": 0.25543795861721064,
         "direction_meter": 26,
         "direction": null,
         "direction_label": "見送り",
@@ -4496,7 +4515,7 @@
             "compute": "OK",
             "grid": "OK",
             "labor": "OK",
-            "rates": "HTTPError"
+            "rates": "OK"
           },
           "routes": [],
           "unverified": true
@@ -4518,9 +4537,9 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
         "price_score": -0.7822867147685368,
-        "news_score": null,
-        "news_status": "ERROR",
-        "news_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22KLab%22%20OR%20%22KLab%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%22%20OR%20%223656%22%20OR%20%22KLab%20HOMMA%22%29&hl=ja&gl=JP&ceid=JP:ja",
+        "news_score": -0.125,
+        "news_status": "OK",
+        "news_error": null,
         "macro_score": 0.16,
         "data_status": "OK",
         "error": null
@@ -4533,19 +4552,19 @@
       {
         "symbol": "USDJPY=X",
         "name": "ドル円",
-        "direction_meter": 55,
+        "direction_meter": 59,
         "reason": "no_baseline_edge"
       },
       {
         "symbol": "EURJPY=X",
         "name": "ユーロ円",
-        "direction_meter": 52,
+        "direction_meter": 54,
         "reason": "unstable_halves"
       },
       {
         "symbol": "CHFJPY=X",
         "name": "スイスフラン円",
-        "direction_meter": 49,
+        "direction_meter": 51,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
@@ -4569,7 +4588,7 @@
       {
         "symbol": "285A.T",
         "name": "キオクシア",
-        "direction_meter": 58,
+        "direction_meter": 59,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
@@ -4599,7 +4618,7 @@
       {
         "symbol": "3656.T",
         "name": "KLab",
-        "direction_meter": 25,
+        "direction_meter": 26,
         "reason": "no_baseline_edge,unstable_halves"
       }
     ]
@@ -4628,7 +4647,7 @@
     "learning": null
   },
   "research_status": {
-    "generated_at": "2026-12-23T04:00:10.796443+00:00",
+    "generated_at": "2026-12-23T17:50:35.246122+00:00",
     "replay_month_count": 60,
     "replay_rows": 41973,
     "live_settled_rows": 780,
@@ -4673,5 +4692,5 @@
     "fresh_macro_news",
     "fresh_company_news"
   ],
-  "snapshot_id": "0f5c30c1f0d370b97aef"
+  "snapshot_id": "8e331734d996860be016"
 }
