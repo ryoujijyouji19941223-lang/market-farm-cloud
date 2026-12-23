@@ -1,0 +1,298 @@
+{
+  "version": "farm-2.0",
+  "symbol": "6522.T",
+  "anchor": "2026-12-22",
+  "frozen_at": "2026-12-23T12:59:10.191017+09:00",
+  "reference_price": 1026.0,
+  "proxy_dates": {
+    "oil": "2026-12-22",
+    "vix": "2026-12-22",
+    "sp500": "2026-12-22",
+    "nikkei": "2026-12-21",
+    "us10y": "2026-12-22",
+    "dxy": "2026-12-22"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-23T12:59:10.112147+09:00",
+  "news_score": 0.0,
+  "run_up": true,
+  "price_score": 0.9934454552712345,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "labor",
+        "possible_channel": "省人化投資 → 読取機器導入",
+        "verify_or_reject": "採用案件と出荷を確認。実証実験止まりなら棄却",
+        "evidence": [
+          {
+            "title": "【チームみらい 安野貴博氏が登壇。】人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5ZVA4VDBHcnBiZ20yTHhCRjR0UE5BM2FlTElqOGZrV1lzOGRjMnYwMEtCcmJqQVRzeUpkU1ZEdVB3cFhUT1FZcE5vc3lpbW1wcjI2a2lBbWw5R0NOeUhMU0VGQWlkV1B6akg0?oc=5",
+            "at": "2026-12-23T02:50:01+00:00",
+            "publisher": "https://prtimes.com"
+          },
+          {
+            "title": "人手不足に向き合い、長く働ける職場へ。ドトールコーヒーが退職金制度で支えるパート・アルバイトの安心 - オリックス株式会社",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hMl9kaWVYWjczTWRwQVJMZ2tOM1lGM3lSenp6YUxnSWgwT1NvN2x5cXRuMEVLOHA1cUp3NFZJNWZuTlJsU2pROXluUlV1c3k5cWtFNjk0U2U0VGk3VktIckF2emhMSlJBV1E?oc=5",
+            "at": "2026-12-23T01:00:00+00:00",
+            "publisher": "https://www.orix.co.jp"
+          }
+        ],
+        "counterevidence": [
+          {
+            "title": "SOMPO、事故受付をAI活用で自動化 災害時の人手不足解消に - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pb3dxeUpkUFpMYkw5QVhScE1OUnYxMkpRNG5TV2RYNU9sNXZsSUFpckhLSGpaWFpZRTFqMGdDbFBVU1djb1FhUFZaa2ttV1BDQkZjRndsVm1kTXd2SU9USkhsY1Y3SUFYVExYNA?oc=5",
+            "at": "2026-12-21T10:15:00+00:00",
+            "publisher": "https://www.nikkei.com"
+          }
+        ],
+        "already_moved_5d": 0.1515151515151516,
+        "priced_in": "UNKNOWN",
+        "test": "CONFLICT_OR_REVERSAL",
+        "issuer_leads": [],
+        "run_up": true,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.6995429095844395,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.7521450451547831
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "DOWN",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1244,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 465
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 173,
+      "analog_counts": {
+        "DOWN": 90,
+        "UP": 74,
+        "FLAT": 9
+      },
+      "last_cases": [
+        [
+          "2026-12-07",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1107,
+        "hits": {
+          "trial": 576,
+          "majority": 581,
+          "momentum": 502,
+          "UP": 456,
+          "DOWN": 581,
+          "FLAT": 70
+        },
+        "lead_hits": -5,
+        "paired_old": {
+          "n": 305,
+          "trial": 153,
+          "old": 117
+        }
+      },
+      "half_leads_vs_majority": [
+        -9,
+        4
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "DOWN",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1243,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 464
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 172,
+      "analog_counts": {
+        "UP": 68,
+        "DOWN": 89,
+        "FLAT": 15
+      },
+      "last_cases": [
+        [
+          "2026-12-03",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-07",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 561,
+        "hits": {
+          "trial": 279,
+          "majority": 288,
+          "momentum": 251,
+          "UP": 218,
+          "DOWN": 288,
+          "FLAT": 55
+        },
+        "lead_hits": -9,
+        "paired_old": {
+          "n": 153,
+          "trial": 76,
+          "old": 67
+        }
+      },
+      "half_leads_vs_majority": [
+        -10,
+        1
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "DOWN",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1225,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 168,
+      "analog_counts": {
+        "UP": 50,
+        "DOWN": 111,
+        "FLAT": 7
+      },
+      "last_cases": [
+        [
+          "2026-08-12",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-08-13",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-08-28",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 56,
+        "hits": {
+          "trial": 27,
+          "majority": 27,
+          "momentum": 29,
+          "UP": 21,
+          "DOWN": 27,
+          "FLAT": 8
+        },
+        "lead_hits": -2,
+        "paired_old": {
+          "n": 14,
+          "trial": 10,
+          "old": 8
+        }
+      },
+      "half_leads_vs_majority": [
+        0,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}

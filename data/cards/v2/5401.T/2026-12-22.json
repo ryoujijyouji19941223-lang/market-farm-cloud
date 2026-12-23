@@ -1,0 +1,298 @@
+{
+  "version": "farm-2.0",
+  "symbol": "5401.T",
+  "anchor": "2026-12-22",
+  "frozen_at": "2026-12-23T12:59:10.111473+09:00",
+  "reference_price": 695.0,
+  "proxy_dates": {
+    "oil": "2026-12-22",
+    "vix": "2026-12-22",
+    "sp500": "2026-12-22",
+    "nikkei": "2026-12-21",
+    "us10y": "2026-12-22",
+    "dxy": "2026-12-22"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-23T12:59:10.032643+09:00",
+  "news_score": 0.14285714285714285,
+  "run_up": false,
+  "price_score": -0.0002729521549653704,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "grid",
+        "possible_channel": "送配電投資 → 電磁鋼板の需要",
+        "verify_or_reject": "設備発注と電磁鋼板の受注を確認。延期・在庫増なら棄却",
+        "evidence": [
+          {
+            "title": "AIデータセンターの電力消費が急増、米最大の送電網PJMが警告：6500メガワットの不足で来夏の計画停電の恐れ - BigGo ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BeFVXOHRaV21yM2ZiQnVEV1c3RFRlelRmcnVNU2tRelNBeWdkN2dnMzVJbV9RS2dIb3dTOVdLR2IxTlNYbWR0MGdCMEVIc01Gb1MtNHVCaTNfdHF4UjVYNGt0VU5HVGdEVUdDNWZ3cGYxWGU5?oc=5",
+            "at": "2026-12-22T06:25:00+00:00",
+            "publisher": "https://finance.biggo.jp"
+          },
+          {
+            "title": "台湾重電4社が増産加速、変圧器の受注見通し30年まで - 亜州ビジネス中国",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZzZqVDN1Y0pOalpSdlY3dURIa2RWSlNUWHJkNlR6LTUwa0ctTG9JbHRxSi1kQm1WdmM2T1diOHZWVHlvSDRrd19hUjR3SXMyQ3lXQlRpcXI4RTlWZUg2M1R0NUlxYkp2?oc=5",
+            "at": "2026-12-23T03:16:00+00:00",
+            "publisher": "https://ashu-chinastatistics.com"
+          }
+        ],
+        "counterevidence": [
+          {
+            "title": "データセンターの電力使用申請撤回が昨年の２倍に 電力不足と住民の反対で - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XWUI5UVJhaFg1OW03NUx2ZmVsUlc4WHhNZHpQTkZhOG5RX1J0Mzlnb2dLU2VDZDhmdExjV2NRRXBMdkkzMGY0djJfaXNGRG12V09lZElQNWRyTlZvZnJaR2ZETDgxZw?oc=5",
+            "at": "2026-12-21T23:50:07+00:00",
+            "publisher": "https://www.donga.com"
+          }
+        ],
+        "already_moved_5d": 0.020857832640486906,
+        "priced_in": "UNKNOWN",
+        "test": "CONFLICT_OR_REVERSAL",
+        "issuer_leads": [],
+        "run_up": false,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "FLAT",
+    "decision": "ABSTAIN",
+    "evidence_strength": 0.048471321751090736,
+    "factor_agreement": 1.0,
+    "reason": "insufficient_evidence",
+    "meter": 0.5264303995566575
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1283,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 465
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "FLAT",
+        "UP"
+      ],
+      "analog_n": 35,
+      "analog_counts": {
+        "FLAT": 4,
+        "UP": 18,
+        "DOWN": 13
+      },
+      "last_cases": [
+        [
+          "2026-06-01",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-07-06",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-09-24",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1147,
+        "hits": {
+          "trial": 534,
+          "majority": 552,
+          "momentum": 461,
+          "UP": 552,
+          "DOWN": 456,
+          "FLAT": 139
+        },
+        "lead_hits": -18,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -16,
+        -2
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1282,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 464
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "FLAT",
+        "UP"
+      ],
+      "analog_n": 35,
+      "analog_counts": {
+        "DOWN": 14,
+        "UP": 15,
+        "FLAT": 6
+      },
+      "last_cases": [
+        [
+          "2026-06-01",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-07-06",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-09-24",
+          "FLAT",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 577,
+        "hits": {
+          "trial": 255,
+          "majority": 270,
+          "momentum": 232,
+          "UP": 270,
+          "DOWN": 236,
+          "FLAT": 71
+        },
+        "lead_hits": -15,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -4,
+        -11
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1264,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "FLAT",
+        "UP"
+      ],
+      "analog_n": 35,
+      "analog_counts": {
+        "DOWN": 13,
+        "UP": 17,
+        "FLAT": 5
+      },
+      "last_cases": [
+        [
+          "2026-06-01",
+          "FLAT",
+          "rebuilt"
+        ],
+        [
+          "2026-07-06",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-09-24",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 58,
+        "hits": {
+          "trial": 35,
+          "majority": 33,
+          "momentum": 20,
+          "UP": 34,
+          "DOWN": 18,
+          "FLAT": 6
+        },
+        "lead_hits": 1,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        2,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}

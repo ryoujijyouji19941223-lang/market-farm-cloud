@@ -1,0 +1,298 @@
+{
+  "version": "farm-2.0",
+  "symbol": "1736.T",
+  "anchor": "2026-12-22",
+  "frozen_at": "2026-12-23T12:59:10.271331+09:00",
+  "reference_price": 2485.0,
+  "proxy_dates": {
+    "oil": "2026-12-22",
+    "vix": "2026-12-22",
+    "sp500": "2026-12-22",
+    "nikkei": "2026-12-21",
+    "us10y": "2026-12-22",
+    "dxy": "2026-12-22"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-23T12:59:10.191705+09:00",
+  "news_score": 0.0,
+  "run_up": false,
+  "price_score": 0.39756549617275716,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "compute",
+        "possible_channel": "空調設備 → 制御機器の受注",
+        "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
+        "evidence": [
+          {
+            "title": "“データセンター銀座”千葉・印西市 自宅前に突然「巨大な壁」…富士山の眺望失う住民も AI普及で建設ラッシュ地域との摩擦課題に【報道の日】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NV9pbDI4WUFXcHZQTlU4SFRnZkRUUWd2b1NTaDlWWlNVcEQ5T25LaEVvQWJNZXpaa3RPZmJtZ2dyMGdiT0wwWjEtZndHNzBuSnp6cFpLZG5VNmZWOUZrMVNsV0tSZGNtX1FUNVlGa1hERWpBSWJXRnMxaW8zSzA?oc=5",
+            "at": "2026-12-23T03:20:46+00:00",
+            "publisher": "https://news.yahoo.co.jp"
+          },
+          {
+            "title": "日本のデータセンター建設ラッシュ - Indeed Hiring Lab",
+            "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZWNBSDNFa0lEZGFXSkJ1ZEZEckQ5SnVoc2tFd2xoNnpVNkZlUXZleS1CZ1FtRXk3eFo4NjVOSnp4UVBxdkdnTC1WeDFGTzhPeEtib2lhUFNtb1gtY0ZsQkliOHlwTWR6bkFYdW1NM05obkcwVnB5aTNMUEJMLWFVMHI0YmRDRllJNk1xSnVWVm1sbnNQQnFxcDVlNUNNa3RDbldPTF9aWWFtZ0owWExLWUdpUHlzRndtUVdtUk5QNENzYVRPVUNPWEtaLTdwejRRTkpUVDV6Wmx2V19Ic2hvaFNfRkNRR3E4UGotOGVtV0JhWlZFRXJHZU4wNmhYR2RBdXVWcmJ1WVFlOTZxTGdqcXhUNE1tYzc5SUZPaGR3?oc=5",
+            "at": "2026-12-22T17:40:54+00:00",
+            "publisher": "https://hiringlab.indeed.com"
+          }
+        ],
+        "counterevidence": [
+          {
+            "title": "データセンターの電力使用申請撤回が昨年の２倍に 電力不足と住民の反対で - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XWUI5UVJhaFg1OW03NUx2ZmVsUlc4WHhNZHpQTkZhOG5RX1J0Mzlnb2dLU2VDZDhmdExjV2NRRXBMdkkzMGY0djJfaXNGRG12V09lZElQNWRyTlZvZnJaR2ZETDgxZw?oc=5",
+            "at": "2026-12-21T23:50:07+00:00",
+            "publisher": "https://www.donga.com"
+          }
+        ],
+        "already_moved_5d": 0.02221308103661035,
+        "priced_in": "UNKNOWN",
+        "test": "CONFLICT_OR_REVERSAL",
+        "issuer_leads": [],
+        "run_up": false,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.2943445373974749,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.6564599487542542
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1283,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 465
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 225,
+      "analog_counts": {
+        "FLAT": 52,
+        "UP": 87,
+        "DOWN": 86
+      },
+      "last_cases": [
+        [
+          "2026-12-07",
+          "FLAT",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1156,
+        "hits": {
+          "trial": 424,
+          "majority": 424,
+          "momentum": 405,
+          "UP": 469,
+          "DOWN": 402,
+          "FLAT": 285
+        },
+        "lead_hits": -45,
+        "paired_old": {
+          "n": 171,
+          "trial": 64,
+          "old": 52
+        }
+      },
+      "half_leads_vs_majority": [
+        12,
+        -12
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1282,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 464
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 224,
+      "analog_counts": {
+        "UP": 95,
+        "FLAT": 37,
+        "DOWN": 92
+      },
+      "last_cases": [
+        [
+          "2026-12-04",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-07",
+          "FLAT",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 579,
+        "hits": {
+          "trial": 240,
+          "majority": 249,
+          "momentum": 223,
+          "UP": 257,
+          "DOWN": 216,
+          "FLAT": 106
+        },
+        "lead_hits": -17,
+        "paired_old": {
+          "n": 89,
+          "trial": 33,
+          "old": 31
+        }
+      },
+      "half_leads_vs_majority": [
+        -4,
+        -5
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1264,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 217,
+      "analog_counts": {
+        "FLAT": 24,
+        "UP": 104,
+        "DOWN": 89
+      },
+      "last_cases": [
+        [
+          "2026-10-08",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-09",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-30",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 58,
+        "hits": {
+          "trial": 28,
+          "majority": 25,
+          "momentum": 20,
+          "UP": 28,
+          "DOWN": 17,
+          "FLAT": 13
+        },
+        "lead_hits": 0,
+        "paired_old": {
+          "n": 9,
+          "trial": 5,
+          "old": 2
+        }
+      },
+      "half_leads_vs_majority": [
+        5,
+        -2
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}

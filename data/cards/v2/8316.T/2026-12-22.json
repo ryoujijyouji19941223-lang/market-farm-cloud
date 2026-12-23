@@ -1,0 +1,291 @@
+{
+  "version": "farm-2.0",
+  "symbol": "8316.T",
+  "anchor": "2026-12-22",
+  "frozen_at": "2026-12-23T12:59:09.889243+09:00",
+  "reference_price": 2971.5,
+  "proxy_dates": {
+    "oil": "2026-12-22",
+    "vix": "2026-12-22",
+    "sp500": "2026-12-22",
+    "nikkei": "2026-12-21",
+    "us10y": "2026-12-22",
+    "dxy": "2026-12-22"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-23T12:59:09.810130+09:00",
+  "news_score": 0.4,
+  "run_up": false,
+  "price_score": -0.12194187710271912,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "rates",
+        "possible_channel": "政策金利 → 貸出利回りと預金費用の差",
+        "verify_or_reject": "利ざやと与信費用を確認。調達費用や貸倒増で相殺なら棄却",
+        "evidence": [
+          {
+            "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
+            "at": "2026-12-23T01:15:47+00:00",
+            "publisher": "https://www.nomura.co.jp"
+          },
+          {
+            "title": "【速報】複数の日銀委員から早期利上げ求める声 - 47NEWS",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rRU9NSEdYaXE5bjFsb09VUHIxeXI5SHdFUTBwYVVUbkRXNWszVkhhSHhnemtXWmlic2RSVHo4RjBpXzVZTU84bHplQQ?oc=5",
+            "at": "2026-12-23T00:23:29+00:00",
+            "publisher": "https://www.47news.jp"
+          }
+        ],
+        "counterevidence": [],
+        "already_moved_5d": 0.04153522607781279,
+        "priced_in": "UNKNOWN",
+        "test": "UP_20D",
+        "issuer_leads": [],
+        "run_up": false,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "FLAT",
+    "decision": "FORECAST",
+    "evidence_strength": 0.174920476429849,
+    "factor_agreement": 0.6666666666666666,
+    "reason": null,
+    "meter": 0.5049288839081607
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1283,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 465
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "DOWN",
+        "UP"
+      ],
+      "analog_n": 66,
+      "analog_counts": {
+        "DOWN": 24,
+        "UP": 37,
+        "FLAT": 5
+      },
+      "last_cases": [
+        [
+          "2026-10-09",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1153,
+        "hits": {
+          "trial": 547,
+          "majority": 563,
+          "momentum": 473,
+          "UP": 566,
+          "DOWN": 463,
+          "FLAT": 124
+        },
+        "lead_hits": -19,
+        "paired_old": {
+          "n": 10,
+          "trial": 5,
+          "old": 3
+        }
+      },
+      "half_leads_vs_majority": [
+        -11,
+        -5
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1282,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 464
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "DOWN",
+        "UP"
+      ],
+      "analog_n": 65,
+      "analog_counts": {
+        "DOWN": 16,
+        "UP": 44,
+        "FLAT": 5
+      },
+      "last_cases": [
+        [
+          "2026-10-08",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-10-09",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 581,
+        "hits": {
+          "trial": 293,
+          "majority": 298,
+          "momentum": 236,
+          "UP": 298,
+          "DOWN": 207,
+          "FLAT": 76
+        },
+        "lead_hits": -5,
+        "paired_old": {
+          "n": 5,
+          "trial": 3,
+          "old": 3
+        }
+      },
+      "half_leads_vs_majority": [
+        -5,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1264,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-22T18:00:00+09:00",
+      "context": [
+        "DOWN",
+        "UP"
+      ],
+      "analog_n": 64,
+      "analog_counts": {
+        "DOWN": 12,
+        "FLAT": 7,
+        "UP": 45
+      },
+      "last_cases": [
+        [
+          "2026-10-07",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-08",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-09",
+          "FLAT",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 58,
+        "hits": {
+          "trial": 37,
+          "majority": 38,
+          "momentum": 24,
+          "UP": 38,
+          "DOWN": 11,
+          "FLAT": 9
+        },
+        "lead_hits": -1,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -1,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}
