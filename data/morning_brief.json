@@ -618,8 +618,8 @@
     ]
   },
   "brief_type": "market_farm_handoff",
-  "generated_at_jst": "2026-12-23T13:01:04.752813+09:00",
-  "generated_by": "evening",
+  "generated_at_jst": "2026-12-23T13:01:06.133401+09:00",
+  "generated_by": "newspaper",
   "timezone": "Asia/Tokyo",
   "workflow_commit_sha": "c8197804442e9085bba8e13f417219d07923b6c5",
   "date_semantics": {
@@ -634,13 +634,13 @@
       "single_market_date": "2026-12-22",
       "note": "Each asset keeps its own market_date. Never describe generated_at as the price date."
     },
-    "latest_state_run_at_jst": "2026-12-23T13:01:04.120217+09:00",
-    "cards_index_updated_at": "2026-12-23T04:01:04.101081+00:00",
-    "research_report_generated_at": "2026-12-23T04:01:04.729346+00:00"
+    "latest_state_run_at_jst": "2026-12-23T12:59:11.580090+09:00",
+    "cards_index_updated_at": "2026-12-23T03:59:11.549172+00:00",
+    "research_report_generated_at": "2026-12-23T04:00:10.796443+00:00"
   },
   "snapshot_consistency": {
     "status": "CONSISTENT",
-    "latest_state_run_at_jst": "2026-12-23T13:01:04.120217+09:00",
+    "latest_state_run_at_jst": "2026-12-23T12:59:11.580090+09:00",
     "latest_state_session": "evening",
     "mismatches": [],
     "authority_rule": "Use current_analysis asset rows for the current snapshot. Use frozen prediction cards for historical predictions/outcomes. state.json is fallback/history, not authority over a newer analysis."
@@ -4599,7 +4599,7 @@
       {
         "symbol": "3656.T",
         "name": "KLab",
-        "direction_meter": 26,
+        "direction_meter": 25,
         "reason": "no_baseline_edge,unstable_halves"
       }
     ]
@@ -4628,7 +4628,7 @@
     "learning": null
   },
   "research_status": {
-    "generated_at": "2026-12-23T04:01:04.729346+00:00",
+    "generated_at": "2026-12-23T04:00:10.796443+00:00",
     "replay_month_count": 60,
     "replay_rows": 41973,
     "live_settled_rows": 780,
@@ -4673,5 +4673,5 @@
     "fresh_macro_news",
     "fresh_company_news"
   ],
-  "snapshot_id": "105a9a161a0ade619fb9"
+  "snapshot_id": "0f5c30c1f0d370b97aef"
 }
