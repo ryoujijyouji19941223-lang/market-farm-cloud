@@ -1,0 +1,1072 @@
+{
+  "version": "farm-2.0",
+  "cutoff": "2026-12-23T12:30:00+09:00",
+  "archive": {
+    "market_only_labels": 27408,
+    "labels_without_complete_news": 23850,
+    "legacy_months_held_out": 20
+  },
+  "legacy_cards": {
+    "counts": {
+      "settled": 780,
+      "timing_excluded": 758,
+      "timing_passed": 22
+    },
+    "control_only": {
+      "1736.T": {
+        "n": 4,
+        "hits": 1
+      },
+      "285A.T": {
+        "n": 2,
+        "hits": 1
+      },
+      "5401.T": {
+        "n": 1,
+        "hits": 0
+      },
+      "6522.T": {
+        "n": 2,
+        "hits": 0
+      },
+      "7974.T": {
+        "n": 1,
+        "hits": 0
+      },
+      "8136.T": {
+        "n": 2,
+        "hits": 1
+      },
+      "8316.T": {
+        "n": 2,
+        "hits": 1
+      },
+      "3656.T": {
+        "n": 1,
+        "hits": 0
+      }
+    }
+  },
+  "scope": "Offline walk-forward. Same-symbol adjusted replay only. No current calls, live results or P&L.",
+  "by_symbol": {
+    "1736.T": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 691,
+          "hits": {
+            "trial": 233,
+            "majority": 208,
+            "momentum": 232,
+            "UP": 252,
+            "DOWN": 231,
+            "FLAT": 208
+          },
+          "lead_hits": -19,
+          "paired_old": {
+            "n": 171,
+            "trial": 64,
+            "old": 52
+          }
+        },
+        "half_leads_vs_majority": [
+          -2,
+          27
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 347,
+          "hits": {
+            "trial": 128,
+            "majority": 129,
+            "momentum": 127,
+            "UP": 137,
+            "DOWN": 135,
+            "FLAT": 75
+          },
+          "lead_hits": -9,
+          "paired_old": {
+            "n": 89,
+            "trial": 33,
+            "old": 31
+          }
+        },
+        "half_leads_vs_majority": [
+          -2,
+          1
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 35,
+          "hits": {
+            "trial": 20,
+            "majority": 14,
+            "momentum": 10,
+            "UP": 17,
+            "DOWN": 10,
+            "FLAT": 8
+          },
+          "lead_hits": 3,
+          "paired_old": {
+            "n": 9,
+            "trial": 5,
+            "old": 2
+          }
+        },
+        "half_leads_vs_majority": [
+          4,
+          2
+        ],
+        "validation_blocks": [
+          "short_validation"
+        ]
+      }
+    },
+    "3656.T": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 680,
+          "hits": {
+            "trial": 343,
+            "majority": 351,
+            "momentum": 301,
+            "UP": 292,
+            "DOWN": 351,
+            "FLAT": 37
+          },
+          "lead_hits": -8,
+          "paired_old": {
+            "n": 239,
+            "trial": 114,
+            "old": 106
+          }
+        },
+        "half_leads_vs_majority": [
+          -2,
+          -6
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 346,
+          "hits": {
+            "trial": 179,
+            "majority": 185,
+            "momentum": 147,
+            "UP": 130,
+            "DOWN": 185,
+            "FLAT": 31
+          },
+          "lead_hits": -6,
+          "paired_old": {
+            "n": 121,
+            "trial": 54,
+            "old": 50
+          }
+        },
+        "half_leads_vs_majority": [
+          -6,
+          0
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 35,
+          "hits": {
+            "trial": 21,
+            "majority": 21,
+            "momentum": 15,
+            "UP": 10,
+            "DOWN": 21,
+            "FLAT": 4
+          },
+          "lead_hits": 0,
+          "paired_old": {
+            "n": 13,
+            "trial": 5,
+            "old": 3
+          }
+        },
+        "half_leads_vs_majority": [
+          0,
+          0
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "5401.T": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 682,
+          "hits": {
+            "trial": 320,
+            "majority": 336,
+            "momentum": 279,
+            "UP": 336,
+            "DOWN": 262,
+            "FLAT": 84
+          },
+          "lead_hits": -16,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -16,
+          0
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 345,
+          "hits": {
+            "trial": 152,
+            "majority": 157,
+            "momentum": 141,
+            "UP": 157,
+            "DOWN": 142,
+            "FLAT": 46
+          },
+          "lead_hits": -5,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -3,
+          -2
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 35,
+          "hits": {
+            "trial": 22,
+            "majority": 19,
+            "momentum": 8,
+            "UP": 20,
+            "DOWN": 12,
+            "FLAT": 3
+          },
+          "lead_hits": 2,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          2,
+          1
+        ],
+        "validation_blocks": [
+          "short_validation"
+        ]
+      }
+    },
+    "6522.T": {
+      "next_day": {
+        "first": "2021-10-28",
+        "last": "2024-12-30",
+        "train_n": 779,
+        "walk_forward": {
+          "n": 645,
+          "hits": {
+            "trial": 336,
+            "majority": 345,
+            "momentum": 292,
+            "UP": 256,
+            "DOWN": 345,
+            "FLAT": 44
+          },
+          "lead_hits": -9,
+          "paired_old": {
+            "n": 305,
+            "trial": 153,
+            "old": 117
+          }
+        },
+        "half_leads_vs_majority": [
+          -9,
+          0
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-10-28",
+        "last": "2024-12-30",
+        "train_n": 779,
+        "walk_forward": {
+          "n": 329,
+          "hits": {
+            "trial": 166,
+            "majority": 176,
+            "momentum": 152,
+            "UP": 130,
+            "DOWN": 176,
+            "FLAT": 23
+          },
+          "lead_hits": -10,
+          "paired_old": {
+            "n": 153,
+            "trial": 76,
+            "old": 67
+          }
+        },
+        "half_leads_vs_majority": [
+          -5,
+          -5
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-10-28",
+        "last": "2024-12-30",
+        "train_n": 779,
+        "walk_forward": {
+          "n": 33,
+          "hits": {
+            "trial": 16,
+            "majority": 16,
+            "momentum": 16,
+            "UP": 11,
+            "DOWN": 16,
+            "FLAT": 6
+          },
+          "lead_hits": 0,
+          "paired_old": {
+            "n": 14,
+            "trial": 10,
+            "old": 8
+          }
+        },
+        "half_leads_vs_majority": [
+          0,
+          0
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "7974.T": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 691,
+          "hits": {
+            "trial": 301,
+            "majority": 306,
+            "momentum": 284,
+            "UP": 314,
+            "DOWN": 282,
+            "FLAT": 95
+          },
+          "lead_hits": -13,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -3,
+          -2
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 352,
+          "hits": {
+            "trial": 156,
+            "majority": 164,
+            "momentum": 149,
+            "UP": 168,
+            "DOWN": 147,
+            "FLAT": 37
+          },
+          "lead_hits": -12,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -1,
+          -7
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 35,
+          "hits": {
+            "trial": 15,
+            "majority": 15,
+            "momentum": 17,
+            "UP": 17,
+            "DOWN": 12,
+            "FLAT": 6
+          },
+          "lead_hits": -2,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          1,
+          -1
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "8136.T": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 684,
+          "hits": {
+            "trial": 319,
+            "majority": 320,
+            "momentum": 303,
+            "UP": 330,
+            "DOWN": 304,
+            "FLAT": 50
+          },
+          "lead_hits": -11,
+          "paired_old": {
+            "n": 39,
+            "trial": 17,
+            "old": 20
+          }
+        },
+        "half_leads_vs_majority": [
+          3,
+          -4
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves",
+          "no_gain_vs_old"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 345,
+          "hits": {
+            "trial": 151,
+            "majority": 171,
+            "momentum": 158,
+            "UP": 171,
+            "DOWN": 142,
+            "FLAT": 32
+          },
+          "lead_hits": -20,
+          "paired_old": {
+            "n": 20,
+            "trial": 5,
+            "old": 12
+          }
+        },
+        "half_leads_vs_majority": [
+          -12,
+          -8
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 35,
+          "hits": {
+            "trial": 24,
+            "majority": 26,
+            "momentum": 23,
+            "UP": 26,
+            "DOWN": 9,
+            "FLAT": 0
+          },
+          "lead_hits": -2,
+          "paired_old": {
+            "n": 2,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -2,
+          0
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "8316.T": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 688,
+          "hits": {
+            "trial": 316,
+            "majority": 332,
+            "momentum": 280,
+            "UP": 335,
+            "DOWN": 269,
+            "FLAT": 84
+          },
+          "lead_hits": -19,
+          "paired_old": {
+            "n": 10,
+            "trial": 5,
+            "old": 3
+          }
+        },
+        "half_leads_vs_majority": [
+          -9,
+          -7
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 349,
+          "hits": {
+            "trial": 171,
+            "majority": 176,
+            "momentum": 142,
+            "UP": 176,
+            "DOWN": 118,
+            "FLAT": 55
+          },
+          "lead_hits": -5,
+          "paired_old": {
+            "n": 5,
+            "trial": 3,
+            "old": 3
+          }
+        },
+        "half_leads_vs_majority": [
+          -5,
+          0
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-30",
+        "train_n": 818,
+        "walk_forward": {
+          "n": 35,
+          "hits": {
+            "trial": 22,
+            "majority": 23,
+            "momentum": 16,
+            "UP": 23,
+            "DOWN": 6,
+            "FLAT": 6
+          },
+          "lead_hits": -1,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -1,
+          0
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "CHFJPY=X": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 744,
+          "hits": {
+            "trial": 277,
+            "majority": 268,
+            "momentum": 283,
+            "UP": 274,
+            "DOWN": 224,
+            "FLAT": 246
+          },
+          "lead_hits": -6,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          11,
+          -2
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 372,
+          "hits": {
+            "trial": 146,
+            "majority": 146,
+            "momentum": 134,
+            "UP": 152,
+            "DOWN": 106,
+            "FLAT": 114
+          },
+          "lead_hits": -6,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          5,
+          -5
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 38,
+          "hits": {
+            "trial": 15,
+            "majority": 16,
+            "momentum": 17,
+            "UP": 18,
+            "DOWN": 9,
+            "FLAT": 11
+          },
+          "lead_hits": -3,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -1,
+          0
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "EURJPY=X": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 724,
+          "hits": {
+            "trial": 276,
+            "majority": 283,
+            "momentum": 253,
+            "UP": 283,
+            "DOWN": 236,
+            "FLAT": 205
+          },
+          "lead_hits": -7,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -6,
+          -1
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 365,
+          "hits": {
+            "trial": 114,
+            "majority": 131,
+            "momentum": 116,
+            "UP": 142,
+            "DOWN": 119,
+            "FLAT": 104
+          },
+          "lead_hits": -28,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          1,
+          -18
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 38,
+          "hits": {
+            "trial": 16,
+            "majority": 15,
+            "momentum": 8,
+            "UP": 16,
+            "DOWN": 7,
+            "FLAT": 15
+          },
+          "lead_hits": 0,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          1,
+          0
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "GC=F": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 839,
+        "walk_forward": {
+          "n": 711,
+          "hits": {
+            "trial": 291,
+            "majority": 305,
+            "momentum": 270,
+            "UP": 305,
+            "DOWN": 261,
+            "FLAT": 145
+          },
+          "lead_hits": -14,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -4,
+          -10
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 839,
+        "walk_forward": {
+          "n": 359,
+          "hits": {
+            "trial": 140,
+            "majority": 150,
+            "momentum": 138,
+            "UP": 156,
+            "DOWN": 141,
+            "FLAT": 62
+          },
+          "lead_hits": -16,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -7,
+          -3
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 839,
+        "walk_forward": {
+          "n": 36,
+          "hits": {
+            "trial": 15,
+            "majority": 18,
+            "momentum": 17,
+            "UP": 20,
+            "DOWN": 12,
+            "FLAT": 4
+          },
+          "lead_hits": -5,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          0,
+          -3
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    },
+    "USDJPY=X": {
+      "next_day": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 735,
+          "hits": {
+            "trial": 293,
+            "majority": 277,
+            "momentum": 268,
+            "UP": 300,
+            "DOWN": 208,
+            "FLAT": 227
+          },
+          "lead_hits": -7,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          15,
+          1
+        ],
+        "validation_blocks": [
+          "no_baseline_edge"
+        ]
+      },
+      "two_days": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 369,
+          "hits": {
+            "trial": 149,
+            "majority": 153,
+            "momentum": 139,
+            "UP": 160,
+            "DOWN": 98,
+            "FLAT": 111
+          },
+          "lead_hits": -11,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          0,
+          -4
+        ],
+        "validation_blocks": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      },
+      "one_month": {
+        "first": "2021-09-01",
+        "last": "2024-12-31",
+        "train_n": 870,
+        "walk_forward": {
+          "n": 38,
+          "hits": {
+            "trial": 16,
+            "majority": 21,
+            "momentum": 19,
+            "UP": 23,
+            "DOWN": 11,
+            "FLAT": 4
+          },
+          "lead_hits": -7,
+          "paired_old": {
+            "n": 0,
+            "trial": 0,
+            "old": 0
+          }
+        },
+        "half_leads_vs_majority": [
+          -5,
+          0
+        ],
+        "validation_blocks": [
+          "short_validation",
+          "no_baseline_edge",
+          "unstable_halves"
+        ]
+      }
+    }
+  }
+}

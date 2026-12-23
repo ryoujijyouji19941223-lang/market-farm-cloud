@@ -13,6 +13,14 @@ def pct(x):
         return "-"
 
 
+def forecast_label(r):
+    q = r.get("forecast_qualification") or {}
+    if q.get("policy"):
+        return {"UP": ("上昇", "↑"), "DOWN": ("下落", "↓"), "FLAT": ("横ばい", "→")}.get(
+            q.get("direction"), ("予測を見送り", "—"))
+    return direction_word(r["probability_up"])
+
+
 def direction_word(p):
     if p >= .62:
         return "上がる側の材料が多い", "↑"
@@ -174,19 +182,21 @@ def render(cfg, regime, results, state, out="docs/index.html"):
     gold_date = latest_date(results, {"commodity"}, backtest)
 
     valid = [r for r in results if r.get("price") is not None]
-    focus = sorted(valid, key=lambda r: abs(r.get("probability_up", .5)-.5), reverse=True)[:3]
+    focus = sorted([r for r in valid if r.get("action") != "NO_FORECAST"], key=lambda r: abs(r.get("probability_up", .5)-.5), reverse=True)[:3]
 
     focus_cards = []
     for r in focus:
-        word, arrow = direction_word(r["probability_up"])
+        word, arrow = forecast_label(r)
         if r.get("action") == "NO_FORECAST":
             word, arrow = "予測を見送り", "—"
         focus_cards.append(
             f"<div class='mini'><b>{escape(r['name'])}</b>"
             f"<div class='big'>{arrow} {escape(word)}</div>"
-            f"<small>予測器の向きメーター {r['probability_up']*100:.0f}/100</small></div>"
+            f"<small>旧式の参考値 {r['probability_up']*100:.0f}/100</small></div>"
         )
 
+    if not focus_cards:
+        focus_cards.append("<p>今回は全件見送り。検証用の候補は別に追跡します。</p>")
     cards = []
     for r in results:
         if r.get("price") is None:
@@ -194,7 +204,7 @@ def render(cfg, regime, results, state, out="docs/index.html"):
             continue
 
         sc = state.get("scores", {}).get(r["symbol"], {})
-        word, arrow = direction_word(r["probability_up"])
+        word, arrow = forecast_label(r)
         if r.get("action") == "NO_FORECAST":
             word, arrow = "予測を見送り", "—"
         price_factor = simple_force(r.get("price_score", 0.0))
@@ -204,6 +214,12 @@ def render(cfg, regime, results, state, out="docs/index.html"):
         market_date = r.get("market_date") or backtest.get("assets", {}).get(r["symbol"], {}).get("available_end", "-")
         outside = outside_sources(r["symbol"], r["kind"])
 
+        horizons = r.get("horizon_actions") or {
+            h: f["direction"] for h, f in r.get("learning", {}).get("forecasts", {}).items()
+        }
+        labels = {"UP": "上昇", "DOWN": "下落", "FLAT": "横ばい", None: "見送り"}
+        extra = "　".join(f"{n}取引日後 {labels[horizons.get(h)]}"
+                          for h, n in (("two_days", 2), ("one_month", 20))) if horizons else ""
         cards.append(f"""
 <article class='asset'>
   <div class='asset-head'>
@@ -215,14 +231,14 @@ def render(cfg, regime, results, state, out="docs/index.html"):
   </div>
 
   <div class='answer'>次の取引日：<b>{escape(word)}</b></div>
-  <p class='plain'>これは「長期で成長する会社か」ではなく、<b>次の取引日の上・下どちらに材料が寄っているか</b>です。</p>
+  <p class='plain'>{escape(extra)}</p>
 
   <div class='meterrow'>
     <span>下がる側</span>
     <div class='meter'><i style='left:{r["probability_up"]*100:.0f}%'></i></div>
     <span>上がる側</span>
   </div>
-  <div class='center'>向きメーター <b>{r['probability_up']*100:.0f}/100</b>　※確率ではない</div>
+  <div class='center'>旧式の参考値 <b>{r['probability_up']*100:.0f}/100</b>　※確率ではない</div>
 
   <div class='reasons'>
     <div>
@@ -349,18 +365,18 @@ def render(cfg, regime, results, state, out="docs/index.html"):
     card_rows = []
     for item in cards_index.get("recent", [])[:8]:
         result = "-"
-        if item.get("status") == "SETTLED":
+        if item.get("status") == "SETTLED" and item.get("decision") == "FORECAST":
             result = "○" if item.get("correct") else "×"
         card_rows.append(
             f"<tr><td>{escape(str(item.get('prediction_date','-')))}</td>"
             f"<td>{escape(str(item.get('name','-')))}</td>"
-            f"<td>{escape(direction_jp(item.get('direction')))}</td>"
+            f"<td>{'見送り' if item.get('decision') == 'ABSTAIN' else escape(direction_jp(item.get('direction')))}</td>"
             f"<td>{escape(str(item.get('market_data_through','-')))}</td>"
             f"<td>{escape(str(item.get('status','-')))}</td>"
             f"<td>{result}</td>"
             f"<td>{escape(str(item.get('result_type') or '-'))}</td></tr>"
         )
-    cards_accuracy = cards_index.get("accuracy")
+    cards_accuracy = cards_index.get("forecasted_accuracy")
     cards_accuracy_text = "-" if cards_accuracy is None else f"{cards_accuracy*100:.0f}%"
 
     replay_months = replay_index.get("months_completed", 0)
@@ -426,12 +442,9 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:700}}
 <section class='card hero'>
 <h1>市場農場</h1>
 <p><a href='./newspaper.html'><b>→ 朝刊だけ読む（初心者向け）</b></a>　｜　<a href='./research.html'><b>研究レポートを見る</b></a></p>
-<div class='purpose'>世界のお金の動きを、毎日見て覚えるための練習場</div>
-<p>これは「絶対に上がる株を教える機械」ではありません。<b>株・為替・金がなぜ動くのかを、いくつかの力に分けて観察し、本当に予測に役立つ力を探す実験</b>です。</p>
-<div class='remember'>
-<b>忘れたら、これだけ思い出せばOK</b>
-① 世界全体の風を見る → ② 気になる株や通貨の向きを見る → ③ 「なぜ？」で理由を見る → ④ 何日もためて、本当に当たる方法か確かめる。
-</div>
+<div class='purpose'>過去の検証が、今回の予測をどう変えたか</div>
+<p>AIが銘柄と期間ごとに、過去の似た局面と結果を集計します。単純な予測を安定して上回れない場合は見送り、候補の成績は別に記録します。</p>
+<p>判定は1・2・20取引日後の3種類。下の旧式の参考値は、比較のために残した従来の計算です。</p>
 </section>
 
 <section class='card'>
@@ -466,8 +479,8 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:700}}
 </section>
 
 <section class='card'>
-<h2>② 今日、予測器が一番はっきり向きを出した3つ</h2>
-<p class='note'><b>おすすめ3銘柄ではありません。</b> ただ「上か下かの偏りが大きかった3つ」です。観察教材として目立たせています。</p>
+<h2>② 翌日の採用予測（最大3件）</h2>
+<p class='note'><b>おすすめ3銘柄ではありません。</b> 価格と市場環境から得た候補を過去の単純な予測と比較しています。</p>
 <div class='focuses'>{''.join(focus_cards)}</div>
 </section>
 
@@ -548,8 +561,8 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:700}}
 <div class='dates'>
   <div><small>カルテ総数</small><br><b>{cards_index.get('cards_total',0)}</b></div>
   <div><small>まだ答え待ち</small><br><b>{cards_index.get('cards_open',0)}</b></div>
-  <div><small>答え合わせ済み</small><br><b>{cards_index.get('cards_settled',0)}</b></div>
-  <div><small>本番正解率</small><br><b>{escape(cards_accuracy_text)}</b></div>
+  <div><small>採点した予測</small><br><b>{cards_index.get('forecasted_settled',0)}</b></div>
+  <div><small>朝のカルテ正解率（見送り除外・旧版含む）</small><br><b>{escape(cards_accuracy_text)}</b></div>
 </div>
 <div class='remember'>
 <b>1枚のカルテに固定するもの</b>
@@ -557,14 +570,11 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:700}}
 答えが出た後にだけ、実際の値動きと「方向を逆に読んだ」「動きを見逃した」などの反省を追記します。
 </div>
 {("<div style='overflow:auto'><table><thead><tr><th>予測日</th><th>対象</th><th>予測</th><th>価格データ</th><th>状態</th><th>結果</th><th>反省</th></tr></thead><tbody>" + ''.join(card_rows) + "</tbody></table></div>") if card_rows else "<p>次の朝の本番予測からカルテが自動で作られます。</p>"}
-<p class='muted'>この反省分類は機械的な整理です。「これが原因だった」と断定するものではありません。因果関係は、カルテがたまった後に僕と一緒に複数例を比べて調べます。</p>
+<p class='muted'>この反省分類は機械的な整理です。「これが原因だった」と断定するものではありません。AIが類似事例と反証を照合し、原因を断定せずに検証します。</p>
 </section>
 
 <section class='card'>
-<h2>いま何を育てているの？</h2>
-<p>今は「価格」「ニュース見出し」「世界の市場データ」の小さな農場です。5年の広い検証に加えて、直近約1か月はニュースも当時の締切で再現します。これから、中央銀行、大口投資家の動き、ETFへのお金の出入り、SNSの急増などを<b>別々のセンサー</b>として追加し、何を足した時だけ本当に成績が良くなるか比べます。</p>
-<p><b>情報を増やすこと自体が目的ではありません。</b> 入れたセンサーが役に立たなければ捨てます。最終目的は「世界の動きを理解しやすく分解して、自分で理由を考えられるようにすること」です。</p>
-</section>
+<h2>検証の対象</h2><p>朝のカルテは旧版を含む参考記録です。新方式の成績は別台帳で銘柄・価格日・期間ごとに一度だけ集計します。予測の的中率は売買の利益を示しません。</p></section>
 
 </main></body></html>"""
 

@@ -74,7 +74,7 @@ def create_live_cards(cfg: dict, regime: dict, results: list[dict], now: datetim
             continue
 
         prob = float(r.get("probability_up", 0.5))
-        direction = _direction(prob)
+        direction = r["forecast_qualification"]["direction"] if r.get("learning") else _direction(prob)
         factors = {
             "price": {
                 "score": float(r.get("price_score", 0.0)),
@@ -105,6 +105,11 @@ def create_live_cards(cfg: dict, regime: dict, results: list[dict], now: datetim
             created.append(_load_json(path, {}))
             continue
 
+        if r.get("learning") and any(
+            _load_json(existing, {}).get("learning_record") == r["learning"]["record"]
+            for existing in CARDS_DIR.glob(f"????-??-??/{_safe_symbol(r['symbol'])}.json")
+        ):
+            continue
         card = {
             "schema_version": 1,
             "model_version": model_version,
@@ -124,6 +129,7 @@ def create_live_cards(cfg: dict, regime: dict, results: list[dict], now: datetim
                 "direction_score": prob,
                 "note": "direction_score is a model score, not a calibrated probability",
             },
+            "learning_record": (r.get("learning") or {}).get("record"),
             "challenger": r.get("challenger"),
             "evidence": factors,
             "sources": {
@@ -226,6 +232,11 @@ def settle_live_cards(results: list[dict], now: datetime | None = None):
 
         # The first actually traded market date after the frozen reference.
         target_day, target_idx = min(candidates, key=lambda x: x[0])
+        from .point_in_time import daily_available_at
+        if daily_available_at(target_day, symbol) > (now or datetime.now().astimezone()):
+            continue
+        if ref_day not in {idx.date() for idx in df.index}:
+            continue
         try:
             target_price = float(df.loc[target_idx, "Close"])
         except Exception:
@@ -249,6 +260,9 @@ def settle_live_cards(results: list[dict], now: datetime | None = None):
             "price_source": "yfinance daily adjusted close",
         }
         card["review"] = _review(card, actual, change)
+        if decision == "ABSTAIN":
+            card["outcome"]["correct"] = None
+            card["review"]["result_type"] = "見送り・採点対象外"
         _save_json(path, card)
         settled.append(card)
 

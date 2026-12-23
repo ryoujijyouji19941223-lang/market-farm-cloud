@@ -17,7 +17,7 @@ def main():
     args = ap.parse_args()
 
     cfg = load_config()
-    regime, results = analyze(cfg)
+    regime, results = analyze(cfg, persist=True)
 
     # First close any older prediction cards using only a genuinely newer
     # market date. Then save the ordinary state and, on morning runs, freeze

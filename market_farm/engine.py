@@ -55,12 +55,27 @@ def _challenger_signal(symbol, p, macro, challengers):
     }
 
 
-def analyze(cfg):
+def analyze(cfg, *, persist=False):
+    from .forward import apply, closed
+    enabled = cfg.get("learning_enabled", False)
+    cutoff = datetime.now(ZoneInfo(cfg["timezone"]))
+    frames, market_frames = {}, {}
+
+    def get_price(sym, bucket, key):
+        if not enabled:
+            return price_sensor(fetch_history(sym))
+        df = closed(fetch_history(sym, "2y"), sym, cutoff)
+        if len(df) < 21 or df.index.has_duplicates:
+            raise ValueError("insufficient confirmed daily bars")
+        sensor = price_sensor(df)
+        bucket[key] = df
+        return sensor
+
     challengers = _load_challengers()
     proxies = {}
     for key, sym in cfg["market_proxies"].items():
         try:
-            proxies[key] = price_sensor(fetch_history(sym))
+            proxies[key] = get_price(sym, market_frames, key)
         except Exception:
             proxies[key] = {}
     regime = market_regime(proxies)
@@ -68,7 +83,7 @@ def analyze(cfg):
     results = []
     for asset in cfg["assets"]:
         try:
-            p = price_sensor(fetch_history(asset["symbol"]))
+            p = get_price(asset["symbol"], frames, asset["symbol"])
             try:
                 news, nscore = fetch_asset_news(asset)
                 quality = news_quality(article_count=len(news))
@@ -99,6 +114,8 @@ def analyze(cfg):
                             "challenger": challenger})
         except Exception as e:
             results.append({**asset, "error": str(e), "probability_up": 0.5, "action":"NO_DATA"})
+    if enabled:
+        apply(cfg, results, frames, market_frames, persist=persist)
     return regime, results
 
 
@@ -143,21 +160,37 @@ def save_run(session, cfg, regime, results, state_path="data/state.json"):
     tz = ZoneInfo(cfg["timezone"])
     now = datetime.now(tz)
     run = {"timestamp": now.isoformat(), "session": session, "regime": regime,
-           "results": [{k:v for k,v in r.items() if k != "news"} for r in results]}
+           "results": [{k:v for k,v in r.items() if k not in ("news", "discovery", "frozen_discovery", "learning")} for r in results]}
+    for summary, result in zip(run["results"], results):
+        if result.get("learning"):
+            info = result["learning"]
+            summary["learning_record"] = info["record"]
+            summary["horizon_actions"] = {h: m["direction"] for h, m in info["forecasts"].items()}
     state["runs"].append(run)
     state["runs"] = state["runs"][-120:]
     if session == "morning":
         key = now.date().isoformat()
+        if key in state["predictions"]:
+            save_state(state, state_path)
+            return state
         state["predictions"][key] = []
         state["challenger_predictions"][key] = []
         for r in results:
             if r.get("price") is None:
                 continue
+            if r.get("learning") and any(
+                x["symbol"] == r["symbol"] and x["reference_market_date"] == r["market_date"]
+                and x.get("version") == cfg["model_version"]
+                for bucket in state["predictions"].values() for x in bucket
+            ):
+                continue
             p = r["probability_up"]
             direction = "UP" if p >= .55 else ("DOWN" if p <= .45 else "FLAT")
+            if r.get("learning"):
+                direction = r["forecast_qualification"]["direction"]
             decision = (r.get("forecast_qualification") or {}).get("decision", "FORECAST")
             state["predictions"][key].append({"symbol": r["symbol"], "name":r["name"], "direction":direction,
-                                               "decision": decision,
+                                               "decision": decision, "version":cfg.get("model_version"),
                                                "probability_up":p, "reference_price":r["price"],
                                                "reference_market_date": r.get("market_date"),
                                                "settled":False})

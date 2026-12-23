@@ -226,13 +226,16 @@ def render_newspaper(cfg, regime, results, out="docs/newspaper.html"):
 
     valid = [r for r in results if r.get("price") is not None]
     movers = sorted(valid, key=lambda r: abs(r.get("day_change", 0.0)), reverse=True)[:4]
-    focus = sorted(valid, key=lambda r: abs(r.get("probability_up", .5)-.5), reverse=True)[:3]
+    focus = sorted([r for r in valid if r.get('action') != 'NO_FORECAST'], key=lambda r: abs(r.get("probability_up", .5)-.5), reverse=True)[:3]
     mood, dollar, oil_txt, japan = market_weather(regime)
 
+    from .dashboard import forecast_label
     focus_html = []
     for r in focus:
         a, label = arrow(r.get("probability_up", .5))
-        meter = f"向きメーター {r.get('probability_up', .5)*100:.0f}/100"
+        if r.get("learning"):
+            label, a = forecast_label(r)
+        meter = f"旧式の参考値 {r.get('probability_up', .5)*100:.0f}/100"
         if r.get("action") == "NO_FORECAST":
             a, label, meter = "—", "予測を見送り", "入力不足または弱い信号"
         focus_html.append(
@@ -241,9 +244,13 @@ def render_newspaper(cfg, regime, results, out="docs/newspaper.html"):
             f"<small>{meter}</small></div>"
         )
 
+    if not focus_html:
+        focus_html.append("<p>採用予測はありません。検証中の候補を追跡します。</p>")
     stories = []
     for r in movers:
         a, label = arrow(r.get("probability_up", .5))
+        if r.get("learning"):
+            label, a = forecast_label(r)
         if r.get("action") == "NO_FORECAST":
             a, label = "—", "予測を見送り"
         watches = "".join(f"<li>{escape(x)}</li>" for x in next_watch(r))
@@ -346,8 +353,8 @@ nav a{{font-weight:700}}
 </section>
 
 <section class='paper'>
-<h2>今日、予測器が気にしている3つ</h2>
-<p class='muted'>おすすめではありません。「上か下かの偏りが比較的大きいもの」です。</p>
+<h2>翌日の採用予測（最大3件）</h2>
+<p class='muted'>おすすめではありません。単純な基準と比較し、条件を満たすものだけを掲載します。</p>
 <div class='focuses'>{''.join(focus_html)}</div>
 </section>
 
