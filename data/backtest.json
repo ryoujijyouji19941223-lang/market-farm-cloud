@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T05:33:29.601769+00:00",
+  "generated_at": "2026-12-23T03:59:04.622021+00:00",
   "model": "historical base model: price + market proxies; no historical news",
   "method": "walk-forward next-trading-day test using only data available up to each day",
   "assets": {
     "USDJPY=X": {
       "name": "ドル円",
       "kind": "fx",
-      "available_start": "2022-01-17",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-20",
+      "available_end": "2026-12-22",
       "usable_days": 1279,
       "windows": {
         "1y": {
@@ -18,11 +18,11 @@
           "signal_rate": 0.16538461538461538
         },
         "3y": {
-          "days": 779,
-          "signals": 260,
-          "correct": 86,
-          "accuracy": 0.33076923076923076,
-          "signal_rate": 0.3337612323491656
+          "days": 777,
+          "signals": 255,
+          "correct": 84,
+          "accuracy": 0.32941176470588235,
+          "signal_rate": 0.3281853281853282
         },
         "5y": {
           "days": 1279,
@@ -88,9 +88,9 @@
           "macro_coef": 1.0,
           "edge": 0.05,
           "development": {
-            "signals": 170,
-            "accuracy": 0.4764705882352941,
-            "signal_rate": 0.16617790811339198
+            "signals": 168,
+            "accuracy": 0.48214285714285715,
+            "signal_rate": 0.16422287390029325
           },
           "untouched": {
             "signals": 33,
@@ -105,9 +105,9 @@
     "EURJPY=X": {
       "name": "ユーロ円",
       "kind": "fx",
-      "available_start": "2022-01-17",
-      "available_end": "2026-12-18",
-      "usable_days": 1280,
+      "available_start": "2022-01-20",
+      "available_end": "2026-12-22",
+      "usable_days": 1279,
       "windows": {
         "1y": {
           "days": 260,
@@ -117,18 +117,18 @@
           "signal_rate": 0.11153846153846154
         },
         "3y": {
-          "days": 779,
-          "signals": 177,
-          "correct": 60,
-          "accuracy": 0.3389830508474576,
-          "signal_rate": 0.22721437740693196
+          "days": 777,
+          "signals": 175,
+          "correct": 59,
+          "accuracy": 0.33714285714285713,
+          "signal_rate": 0.22522522522522523
         },
         "5y": {
-          "days": 1280,
+          "days": 1279,
           "signals": 370,
           "correct": 128,
           "accuracy": 0.34594594594594597,
-          "signal_rate": 0.2890625
+          "signal_rate": 0.28928850664581707
         }
       },
       "diagnostics": {
@@ -173,14 +173,14 @@
         "development_fraction": 0.8,
         "untouched_fraction": 0.2,
         "baseline_development": {
-          "signals": 342,
+          "signals": 344,
           "correct": 122,
-          "accuracy": 0.3567251461988304
+          "accuracy": 0.3546511627906977
         },
         "baseline_untouched": {
-          "signals": 28,
+          "signals": 26,
           "correct": 6,
-          "accuracy": 0.21428571428571427
+          "accuracy": 0.23076923076923078
         },
         "candidate": {
           "price_coef": -0.5,
@@ -189,14 +189,14 @@
           "development": {
             "signals": 158,
             "accuracy": 0.45569620253164556,
-            "signal_rate": 0.154296875
+            "signal_rate": 0.1544477028347996
           },
           "untouched": {
-            "signals": 11,
-            "accuracy": 0.5454545454545454,
-            "signal_rate": 0.04296875
+            "signals": 13,
+            "accuracy": 0.5384615384615384,
+            "signal_rate": 0.05078125
           },
-          "untouched_improvement": 0.3311688311688311
+          "untouched_improvement": 0.30769230769230765
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -204,37 +204,37 @@
     "CHFJPY=X": {
       "name": "スイスフラン円",
       "kind": "fx",
-      "available_start": "2022-01-17",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-20",
+      "available_end": "2026-12-22",
       "usable_days": 1279,
       "windows": {
         "1y": {
           "days": 260,
-          "signals": 35,
+          "signals": 38,
           "correct": 6,
-          "accuracy": 0.17142857142857143,
-          "signal_rate": 0.1346153846153846
+          "accuracy": 0.15789473684210525,
+          "signal_rate": 0.14615384615384616
         },
         "3y": {
-          "days": 779,
-          "signals": 178,
+          "days": 777,
+          "signals": 179,
           "correct": 52,
-          "accuracy": 0.29213483146067415,
-          "signal_rate": 0.22849807445442877
+          "accuracy": 0.2905027932960894,
+          "signal_rate": 0.23037323037323038
         },
         "5y": {
           "days": 1279,
-          "signals": 355,
+          "signals": 358,
           "correct": 115,
-          "accuracy": 0.323943661971831,
-          "signal_rate": 0.27756059421422985
+          "accuracy": 0.32122905027932963,
+          "signal_rate": 0.2799061767005473
         }
       },
       "diagnostics": {
         "all_signals": {
-          "signals": 355,
+          "signals": 358,
           "correct": 115,
-          "accuracy": 0.323943661971831
+          "accuracy": 0.32122905027932963
         },
         "up_calls": {
           "signals": 242,
@@ -242,9 +242,9 @@
           "accuracy": 0.32644628099173556
         },
         "down_calls": {
-          "signals": 113,
+          "signals": 116,
           "correct": 36,
-          "accuracy": 0.3185840707964602
+          "accuracy": 0.3103448275862069
         },
         "strong_calls": {
           "signals": 21,
@@ -252,14 +252,14 @@
           "accuracy": 0.3333333333333333
         },
         "mild_calls": {
-          "signals": 334,
+          "signals": 337,
           "correct": 108,
-          "accuracy": 0.32335329341317365
+          "accuracy": 0.32047477744807124
         },
         "price_macro_agree": {
-          "signals": 187,
+          "signals": 190,
           "correct": 52,
-          "accuracy": 0.27807486631016043
+          "accuracy": 0.2736842105263158
         },
         "price_macro_disagree": {
           "signals": 168,
@@ -272,9 +272,9 @@
         "development_fraction": 0.8,
         "untouched_fraction": 0.2,
         "baseline_development": {
-          "signals": 320,
+          "signals": 323,
           "correct": 109,
-          "accuracy": 0.340625
+          "accuracy": 0.33746130030959753
         },
         "baseline_untouched": {
           "signals": 35,
@@ -291,11 +291,11 @@
             "signal_rate": 0.1495601173020528
           },
           "untouched": {
-            "signals": 32,
-            "accuracy": 0.28125,
-            "signal_rate": 0.125
+            "signals": 35,
+            "accuracy": 0.2857142857142857,
+            "signal_rate": 0.13671875
           },
-          "untouched_improvement": 0.10982142857142857
+          "untouched_improvement": 0.11428571428571427
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -303,47 +303,47 @@
     "GC=F": {
       "name": "金",
       "kind": "commodity",
-      "available_start": "2022-01-19",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-21",
+      "available_end": "2026-12-21",
       "usable_days": 1237,
       "windows": {
         "1y": {
-          "days": 252,
-          "signals": 184,
-          "correct": 88,
-          "accuracy": 0.4782608695652174,
-          "signal_rate": 0.7301587301587301
+          "days": 251,
+          "signals": 182,
+          "correct": 87,
+          "accuracy": 0.47802197802197804,
+          "signal_rate": 0.7250996015936255
         },
         "3y": {
-          "days": 755,
-          "signals": 499,
-          "correct": 223,
-          "accuracy": 0.4468937875751503,
-          "signal_rate": 0.6609271523178808
+          "days": 753,
+          "signals": 498,
+          "correct": 224,
+          "accuracy": 0.4497991967871486,
+          "signal_rate": 0.6613545816733067
         },
         "5y": {
           "days": 1237,
-          "signals": 782,
-          "correct": 337,
-          "accuracy": 0.4309462915601023,
-          "signal_rate": 0.6321746160064673
+          "signals": 781,
+          "correct": 338,
+          "accuracy": 0.4327784891165173,
+          "signal_rate": 0.6313662085691188
         }
       },
       "diagnostics": {
         "all_signals": {
-          "signals": 782,
-          "correct": 337,
-          "accuracy": 0.4309462915601023
+          "signals": 781,
+          "correct": 338,
+          "accuracy": 0.4327784891165173
         },
         "up_calls": {
-          "signals": 476,
+          "signals": 474,
           "correct": 219,
-          "accuracy": 0.46008403361344535
+          "accuracy": 0.4620253164556962
         },
         "down_calls": {
-          "signals": 306,
-          "correct": 118,
-          "accuracy": 0.38562091503267976
+          "signals": 307,
+          "correct": 119,
+          "accuracy": 0.38762214983713356
         },
         "strong_calls": {
           "signals": 296,
@@ -351,14 +351,14 @@
           "accuracy": 0.4358108108108108
         },
         "mild_calls": {
-          "signals": 486,
-          "correct": 208,
-          "accuracy": 0.4279835390946502
+          "signals": 485,
+          "correct": 209,
+          "accuracy": 0.4309278350515464
         },
         "price_macro_agree": {
-          "signals": 351,
-          "correct": 161,
-          "accuracy": 0.4586894586894587
+          "signals": 350,
+          "correct": 162,
+          "accuracy": 0.46285714285714286
         },
         "price_macro_disagree": {
           "signals": 431,
@@ -372,29 +372,29 @@
         "untouched_fraction": 0.2,
         "baseline_development": {
           "signals": 602,
-          "correct": 252,
-          "accuracy": 0.4186046511627907
+          "correct": 253,
+          "accuracy": 0.420265780730897
         },
         "baseline_untouched": {
-          "signals": 180,
+          "signals": 179,
           "correct": 85,
-          "accuracy": 0.4722222222222222
+          "accuracy": 0.4748603351955307
         },
         "candidate": {
           "price_coef": 0.5,
           "macro_coef": 0.0,
           "edge": 0.08,
           "development": {
-            "signals": 163,
-            "accuracy": 0.4539877300613497,
-            "signal_rate": 0.16481294236602628
+            "signals": 165,
+            "accuracy": 0.45454545454545453,
+            "signal_rate": 0.16683518705763398
           },
           "untouched": {
-            "signals": 80,
-            "accuracy": 0.45,
-            "signal_rate": 0.3225806451612903
+            "signals": 78,
+            "accuracy": 0.44871794871794873,
+            "signal_rate": 0.31451612903225806
           },
-          "untouched_improvement": -0.0222222222222222
+          "untouched_improvement": -0.02614238647758199
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -402,42 +402,42 @@
     "7974.T": {
       "name": "任天堂",
       "kind": "equity",
-      "available_start": "2022-01-20",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-25",
+      "available_end": "2026-12-22",
       "usable_days": 1200,
       "windows": {
         "1y": {
           "days": 243,
-          "signals": 193,
-          "correct": 96,
-          "accuracy": 0.49740932642487046,
-          "signal_rate": 0.7942386831275721
+          "signals": 192,
+          "correct": 94,
+          "accuracy": 0.4895833333333333,
+          "signal_rate": 0.7901234567901234
         },
         "3y": {
-          "days": 731,
-          "signals": 549,
-          "correct": 263,
-          "accuracy": 0.4790528233151184,
-          "signal_rate": 0.7510259917920656
+          "days": 729,
+          "signals": 550,
+          "correct": 264,
+          "accuracy": 0.48,
+          "signal_rate": 0.7544581618655692
         },
         "5y": {
           "days": 1200,
-          "signals": 859,
-          "correct": 393,
-          "accuracy": 0.4575087310826543,
-          "signal_rate": 0.7158333333333333
+          "signals": 860,
+          "correct": 394,
+          "accuracy": 0.45813953488372094,
+          "signal_rate": 0.7166666666666667
         }
       },
       "diagnostics": {
         "all_signals": {
-          "signals": 859,
-          "correct": 393,
-          "accuracy": 0.4575087310826543
+          "signals": 860,
+          "correct": 394,
+          "accuracy": 0.45813953488372094
         },
         "up_calls": {
-          "signals": 480,
-          "correct": 221,
-          "accuracy": 0.46041666666666664
+          "signals": 481,
+          "correct": 222,
+          "accuracy": 0.46153846153846156
         },
         "down_calls": {
           "signals": 379,
@@ -445,24 +445,24 @@
           "accuracy": 0.45382585751978893
         },
         "strong_calls": {
-          "signals": 475,
-          "correct": 223,
-          "accuracy": 0.4694736842105263
+          "signals": 477,
+          "correct": 224,
+          "accuracy": 0.469601677148847
         },
         "mild_calls": {
-          "signals": 384,
+          "signals": 383,
           "correct": 170,
-          "accuracy": 0.4427083333333333
+          "accuracy": 0.44386422976501305
         },
         "price_macro_agree": {
-          "signals": 395,
-          "correct": 187,
-          "accuracy": 0.47341772151898737
+          "signals": 397,
+          "correct": 188,
+          "accuracy": 0.473551637279597
         },
         "price_macro_disagree": {
-          "signals": 464,
+          "signals": 463,
           "correct": 206,
-          "accuracy": 0.44396551724137934
+          "accuracy": 0.4449244060475162
         }
       },
       "research": {
@@ -470,14 +470,14 @@
         "development_fraction": 0.8,
         "untouched_fraction": 0.2,
         "baseline_development": {
-          "signals": 669,
-          "correct": 300,
-          "accuracy": 0.4484304932735426
+          "signals": 671,
+          "correct": 301,
+          "accuracy": 0.4485842026825633
         },
         "baseline_untouched": {
-          "signals": 190,
+          "signals": 189,
           "correct": 93,
-          "accuracy": 0.48947368421052634
+          "accuracy": 0.49206349206349204
         },
         "candidate": {
           "price_coef": 0.0,
@@ -485,7 +485,7 @@
           "edge": 0.05,
           "development": {
             "signals": 274,
-            "accuracy": 0.5255474452554745,
+            "accuracy": 0.5291970802919708,
             "signal_rate": 0.28541666666666665
           },
           "untouched": {
@@ -493,7 +493,7 @@
             "accuracy": 0.4084507042253521,
             "signal_rate": 0.29583333333333334
           },
-          "untouched_improvement": -0.08102297998517421
+          "untouched_improvement": -0.08361278783813991
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -501,52 +501,52 @@
     "8316.T": {
       "name": "三井住友FG",
       "kind": "equity",
-      "available_start": "2022-01-20",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-25",
+      "available_end": "2026-12-22",
       "usable_days": 1200,
       "windows": {
         "1y": {
           "days": 243,
-          "signals": 191,
-          "correct": 87,
-          "accuracy": 0.45549738219895286,
-          "signal_rate": 0.7860082304526749
+          "signals": 190,
+          "correct": 85,
+          "accuracy": 0.4473684210526316,
+          "signal_rate": 0.7818930041152263
         },
         "3y": {
-          "days": 731,
-          "signals": 539,
-          "correct": 248,
-          "accuracy": 0.4601113172541744,
-          "signal_rate": 0.7373461012311902
+          "days": 729,
+          "signals": 536,
+          "correct": 246,
+          "accuracy": 0.458955223880597,
+          "signal_rate": 0.7352537722908093
         },
         "5y": {
           "days": 1200,
-          "signals": 834,
+          "signals": 835,
           "correct": 374,
-          "accuracy": 0.44844124700239807,
-          "signal_rate": 0.695
+          "accuracy": 0.4479041916167665,
+          "signal_rate": 0.6958333333333333
         }
       },
       "diagnostics": {
         "all_signals": {
-          "signals": 834,
+          "signals": 835,
           "correct": 374,
-          "accuracy": 0.44844124700239807
+          "accuracy": 0.4479041916167665
         },
         "up_calls": {
-          "signals": 608,
+          "signals": 607,
           "correct": 283,
-          "accuracy": 0.4654605263157895
+          "accuracy": 0.46622734761120266
         },
         "down_calls": {
-          "signals": 226,
+          "signals": 228,
           "correct": 91,
-          "accuracy": 0.4026548672566372
+          "accuracy": 0.3991228070175439
         },
         "strong_calls": {
-          "signals": 476,
+          "signals": 477,
           "correct": 223,
-          "accuracy": 0.4684873949579832
+          "accuracy": 0.46750524109014674
         },
         "mild_calls": {
           "signals": 358,
@@ -559,9 +559,9 @@
           "accuracy": 0.4855072463768116
         },
         "price_macro_disagree": {
-          "signals": 420,
+          "signals": 421,
           "correct": 173,
-          "accuracy": 0.4119047619047619
+          "accuracy": 0.41092636579572445
         }
       },
       "research": {
@@ -569,14 +569,14 @@
         "development_fraction": 0.8,
         "untouched_fraction": 0.2,
         "baseline_development": {
-          "signals": 646,
-          "correct": 289,
-          "accuracy": 0.4473684210526316
+          "signals": 648,
+          "correct": 290,
+          "accuracy": 0.44753086419753085
         },
         "baseline_untouched": {
-          "signals": 188,
-          "correct": 85,
-          "accuracy": 0.4521276595744681
+          "signals": 187,
+          "correct": 84,
+          "accuracy": 0.44919786096256686
         },
         "candidate": {
           "price_coef": 0.0,
@@ -584,15 +584,15 @@
           "edge": 0.05,
           "development": {
             "signals": 270,
-            "accuracy": 0.5851851851851851,
+            "accuracy": 0.5814814814814815,
             "signal_rate": 0.28125
           },
           "untouched": {
             "signals": 72,
-            "accuracy": 0.5972222222222222,
+            "accuracy": 0.6111111111111112,
             "signal_rate": 0.3
           },
-          "untouched_improvement": 0.1450945626477541
+          "untouched_improvement": 0.1619132501485443
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -601,8 +601,8 @@
       "name": "キオクシア",
       "kind": "equity",
       "available_start": "2025-01-22",
-      "available_end": "2026-12-17",
-      "usable_days": 465,
+      "available_end": "2026-12-22",
+      "usable_days": 468,
       "windows": {
         "1y": {
           "days": 243,
@@ -612,30 +612,30 @@
           "signal_rate": 0.9465020576131687
         },
         "3y": {
-          "days": 465,
-          "signals": 426,
-          "correct": 218,
-          "accuracy": 0.5117370892018779,
-          "signal_rate": 0.9161290322580645
+          "days": 468,
+          "signals": 429,
+          "correct": 219,
+          "accuracy": 0.5104895104895105,
+          "signal_rate": 0.9166666666666666
         },
         "5y": {
-          "days": 465,
-          "signals": 426,
-          "correct": 218,
-          "accuracy": 0.5117370892018779,
-          "signal_rate": 0.9161290322580645
+          "days": 468,
+          "signals": 429,
+          "correct": 219,
+          "accuracy": 0.5104895104895105,
+          "signal_rate": 0.9166666666666666
         }
       },
       "diagnostics": {
         "all_signals": {
-          "signals": 426,
-          "correct": 218,
-          "accuracy": 0.5117370892018779
+          "signals": 429,
+          "correct": 219,
+          "accuracy": 0.5104895104895105
         },
         "up_calls": {
-          "signals": 263,
-          "correct": 140,
-          "accuracy": 0.532319391634981
+          "signals": 266,
+          "correct": 141,
+          "accuracy": 0.5300751879699248
         },
         "down_calls": {
           "signals": 163,
@@ -643,19 +643,19 @@
           "accuracy": 0.4785276073619632
         },
         "strong_calls": {
-          "signals": 348,
+          "signals": 349,
           "correct": 177,
-          "accuracy": 0.5086206896551724
+          "accuracy": 0.5071633237822349
         },
         "mild_calls": {
-          "signals": 78,
-          "correct": 41,
-          "accuracy": 0.5256410256410257
+          "signals": 80,
+          "correct": 42,
+          "accuracy": 0.525
         },
         "price_macro_agree": {
-          "signals": 186,
-          "correct": 103,
-          "accuracy": 0.553763440860215
+          "signals": 189,
+          "correct": 104,
+          "accuracy": 0.5502645502645502
         },
         "price_macro_disagree": {
           "signals": 240,
@@ -668,30 +668,30 @@
         "development_fraction": 0.8,
         "untouched_fraction": 0.2,
         "baseline_development": {
-          "signals": 343,
+          "signals": 345,
           "correct": 184,
-          "accuracy": 0.5364431486880467
+          "accuracy": 0.5333333333333333
         },
         "baseline_untouched": {
-          "signals": 83,
-          "correct": 34,
-          "accuracy": 0.40963855421686746
+          "signals": 84,
+          "correct": 35,
+          "accuracy": 0.4166666666666667
         },
         "candidate": {
           "price_coef": 0.5,
           "macro_coef": 1.0,
           "edge": 0.12,
           "development": {
-            "signals": 225,
-            "accuracy": 0.5555555555555556,
-            "signal_rate": 0.6048387096774194
+            "signals": 227,
+            "accuracy": 0.5506607929515418,
+            "signal_rate": 0.606951871657754
           },
           "untouched": {
-            "signals": 41,
-            "accuracy": 0.3902439024390244,
-            "signal_rate": 0.44086021505376344
+            "signals": 40,
+            "accuracy": 0.4,
+            "signal_rate": 0.425531914893617
           },
-          "untouched_improvement": -0.019394651777843053
+          "untouched_improvement": -0.016666666666666663
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -699,8 +699,8 @@
     "8136.T": {
       "name": "サンリオ",
       "kind": "equity",
-      "available_start": "2022-01-20",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-25",
+      "available_end": "2026-12-22",
       "usable_days": 1200,
       "windows": {
         "1y": {
@@ -711,11 +711,11 @@
           "signal_rate": 0.8847736625514403
         },
         "3y": {
-          "days": 731,
-          "signals": 641,
+          "days": 729,
+          "signals": 639,
           "correct": 310,
-          "accuracy": 0.4836193447737909,
-          "signal_rate": 0.8768809849521204
+          "accuracy": 0.48513302034428796,
+          "signal_rate": 0.8765432098765432
         },
         "5y": {
           "days": 1200,
@@ -752,14 +752,14 @@
           "accuracy": 0.5035714285714286
         },
         "price_macro_agree": {
-          "signals": 453,
-          "correct": 233,
-          "accuracy": 0.5143487858719646
+          "signals": 450,
+          "correct": 231,
+          "accuracy": 0.5133333333333333
         },
         "price_macro_disagree": {
-          "signals": 583,
-          "correct": 250,
-          "accuracy": 0.4288164665523156
+          "signals": 586,
+          "correct": 252,
+          "accuracy": 0.4300341296928328
         }
       },
       "research": {
@@ -768,29 +768,29 @@
         "untouched_fraction": 0.2,
         "baseline_development": {
           "signals": 824,
-          "correct": 383,
-          "accuracy": 0.46480582524271846
+          "correct": 382,
+          "accuracy": 0.46359223300970875
         },
         "baseline_untouched": {
           "signals": 212,
-          "correct": 100,
-          "accuracy": 0.4716981132075472
+          "correct": 101,
+          "accuracy": 0.47641509433962265
         },
         "candidate": {
           "price_coef": 0.0,
           "macro_coef": 1.0,
           "edge": 0.05,
           "development": {
-            "signals": 245,
-            "accuracy": 0.5061224489795918,
-            "signal_rate": 0.2552083333333333
+            "signals": 244,
+            "accuracy": 0.5040983606557377,
+            "signal_rate": 0.25416666666666665
           },
           "untouched": {
-            "signals": 66,
-            "accuracy": 0.5,
-            "signal_rate": 0.275
+            "signals": 67,
+            "accuracy": 0.4925373134328358,
+            "signal_rate": 0.2791666666666667
           },
-          "untouched_improvement": 0.028301886792452824
+          "untouched_improvement": 0.016122219093213153
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -798,37 +798,37 @@
     "5401.T": {
       "name": "日本製鉄",
       "kind": "equity",
-      "available_start": "2022-01-20",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-25",
+      "available_end": "2026-12-22",
       "usable_days": 1200,
       "windows": {
         "1y": {
           "days": 243,
-          "signals": 170,
-          "correct": 76,
-          "accuracy": 0.4470588235294118,
-          "signal_rate": 0.6995884773662552
+          "signals": 167,
+          "correct": 75,
+          "accuracy": 0.4491017964071856,
+          "signal_rate": 0.6872427983539094
         },
         "3y": {
-          "days": 731,
-          "signals": 511,
-          "correct": 223,
-          "accuracy": 0.436399217221135,
-          "signal_rate": 0.6990424076607387
+          "days": 729,
+          "signals": 506,
+          "correct": 220,
+          "accuracy": 0.43478260869565216,
+          "signal_rate": 0.6941015089163237
         },
         "5y": {
           "days": 1200,
-          "signals": 888,
-          "correct": 388,
-          "accuracy": 0.4369369369369369,
-          "signal_rate": 0.74
+          "signals": 885,
+          "correct": 385,
+          "accuracy": 0.4350282485875706,
+          "signal_rate": 0.7375
         }
       },
       "diagnostics": {
         "all_signals": {
-          "signals": 888,
-          "correct": 388,
-          "accuracy": 0.4369369369369369
+          "signals": 885,
+          "correct": 385,
+          "accuracy": 0.4350282485875706
         },
         "up_calls": {
           "signals": 535,
@@ -836,24 +836,24 @@
           "accuracy": 0.4654205607476635
         },
         "down_calls": {
-          "signals": 353,
-          "correct": 139,
-          "accuracy": 0.3937677053824363
+          "signals": 350,
+          "correct": 136,
+          "accuracy": 0.38857142857142857
         },
         "strong_calls": {
-          "signals": 464,
-          "correct": 204,
-          "accuracy": 0.4396551724137931
+          "signals": 462,
+          "correct": 202,
+          "accuracy": 0.43722943722943725
         },
         "mild_calls": {
-          "signals": 424,
-          "correct": 184,
-          "accuracy": 0.4339622641509434
+          "signals": 423,
+          "correct": 183,
+          "accuracy": 0.4326241134751773
         },
         "price_macro_agree": {
-          "signals": 416,
-          "correct": 199,
-          "accuracy": 0.47836538461538464
+          "signals": 413,
+          "correct": 196,
+          "accuracy": 0.4745762711864407
         },
         "price_macro_disagree": {
           "signals": 472,
@@ -866,9 +866,9 @@
         "development_fraction": 0.8,
         "untouched_fraction": 0.2,
         "baseline_development": {
-          "signals": 721,
-          "correct": 313,
-          "accuracy": 0.43411927877947293
+          "signals": 718,
+          "correct": 310,
+          "accuracy": 0.43175487465181056
         },
         "baseline_untouched": {
           "signals": 167,
@@ -886,10 +886,10 @@
           },
           "untouched": {
             "signals": 78,
-            "accuracy": 0.5256410256410257,
+            "accuracy": 0.5128205128205128,
             "signal_rate": 0.325
           },
-          "untouched_improvement": 0.07653922923384004
+          "untouched_improvement": 0.06371871641332716
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -897,52 +897,52 @@
     "6522.T": {
       "name": "アスタリスク",
       "kind": "equity",
-      "available_start": "2022-01-20",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-25",
+      "available_end": "2026-12-22",
       "usable_days": 1200,
       "windows": {
         "1y": {
           "days": 243,
-          "signals": 219,
-          "correct": 113,
-          "accuracy": 0.5159817351598174,
-          "signal_rate": 0.9012345679012346
+          "signals": 222,
+          "correct": 114,
+          "accuracy": 0.5135135135135135,
+          "signal_rate": 0.9135802469135802
         },
         "3y": {
-          "days": 731,
-          "signals": 589,
-          "correct": 268,
-          "accuracy": 0.45500848896434637,
-          "signal_rate": 0.8057455540355677
+          "days": 729,
+          "signals": 587,
+          "correct": 267,
+          "accuracy": 0.454855195911414,
+          "signal_rate": 0.8052126200274349
         },
         "5y": {
           "days": 1200,
           "signals": 990,
-          "correct": 459,
-          "accuracy": 0.4636363636363636,
+          "correct": 457,
+          "accuracy": 0.4616161616161616,
           "signal_rate": 0.825
         }
       },
       "diagnostics": {
         "all_signals": {
           "signals": 990,
-          "correct": 459,
-          "accuracy": 0.4636363636363636
+          "correct": 457,
+          "accuracy": 0.4616161616161616
         },
         "up_calls": {
-          "signals": 359,
-          "correct": 139,
-          "accuracy": 0.3871866295264624
+          "signals": 362,
+          "correct": 140,
+          "accuracy": 0.3867403314917127
         },
         "down_calls": {
-          "signals": 631,
-          "correct": 320,
-          "accuracy": 0.5071315372424723
+          "signals": 628,
+          "correct": 317,
+          "accuracy": 0.5047770700636943
         },
         "strong_calls": {
           "signals": 698,
-          "correct": 338,
-          "accuracy": 0.48424068767908307
+          "correct": 336,
+          "accuracy": 0.4813753581661891
         },
         "mild_calls": {
           "signals": 292,
@@ -951,8 +951,8 @@
         },
         "price_macro_agree": {
           "signals": 449,
-          "correct": 226,
-          "accuracy": 0.5033407572383074
+          "correct": 224,
+          "accuracy": 0.49888641425389757
         },
         "price_macro_disagree": {
           "signals": 541,
@@ -966,8 +966,8 @@
         "untouched_fraction": 0.2,
         "baseline_development": {
           "signals": 771,
-          "correct": 346,
-          "accuracy": 0.4487678339818418
+          "correct": 344,
+          "accuracy": 0.4461738002594034
         },
         "baseline_untouched": {
           "signals": 219,
@@ -980,7 +980,7 @@
           "edge": 0.05,
           "development": {
             "signals": 232,
-            "accuracy": 0.5689655172413793,
+            "accuracy": 0.5603448275862069,
             "signal_rate": 0.24166666666666667
           },
           "untouched": {
@@ -996,8 +996,8 @@
     "1736.T": {
       "name": "オーテック",
       "kind": "equity",
-      "available_start": "2022-01-20",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-25",
+      "available_end": "2026-12-22",
       "usable_days": 1200,
       "windows": {
         "1y": {
@@ -1008,30 +1008,30 @@
           "signal_rate": 0.7242798353909465
         },
         "3y": {
-          "days": 731,
-          "signals": 497,
-          "correct": 200,
-          "accuracy": 0.4024144869215292,
-          "signal_rate": 0.679890560875513
+          "days": 729,
+          "signals": 495,
+          "correct": 202,
+          "accuracy": 0.4080808080808081,
+          "signal_rate": 0.6790123456790124
         },
         "5y": {
           "days": 1200,
-          "signals": 762,
-          "correct": 284,
-          "accuracy": 0.37270341207349084,
-          "signal_rate": 0.635
+          "signals": 765,
+          "correct": 287,
+          "accuracy": 0.37516339869281046,
+          "signal_rate": 0.6375
         }
       },
       "diagnostics": {
         "all_signals": {
-          "signals": 762,
-          "correct": 284,
-          "accuracy": 0.37270341207349084
+          "signals": 765,
+          "correct": 287,
+          "accuracy": 0.37516339869281046
         },
         "up_calls": {
-          "signals": 481,
-          "correct": 200,
-          "accuracy": 0.4158004158004158
+          "signals": 484,
+          "correct": 203,
+          "accuracy": 0.4194214876033058
         },
         "down_calls": {
           "signals": 281,
@@ -1039,9 +1039,9 @@
           "accuracy": 0.298932384341637
         },
         "strong_calls": {
-          "signals": 377,
-          "correct": 159,
-          "accuracy": 0.4217506631299735
+          "signals": 380,
+          "correct": 162,
+          "accuracy": 0.4263157894736842
         },
         "mild_calls": {
           "signals": 385,
@@ -1049,9 +1049,9 @@
           "accuracy": 0.3246753246753247
         },
         "price_macro_agree": {
-          "signals": 356,
-          "correct": 135,
-          "accuracy": 0.3792134831460674
+          "signals": 359,
+          "correct": 138,
+          "accuracy": 0.38440111420612816
         },
         "price_macro_disagree": {
           "signals": 406,
@@ -1064,30 +1064,30 @@
         "development_fraction": 0.8,
         "untouched_fraction": 0.2,
         "baseline_development": {
-          "signals": 589,
-          "correct": 224,
-          "accuracy": 0.38030560271646857
+          "signals": 592,
+          "correct": 226,
+          "accuracy": 0.38175675675675674
         },
         "baseline_untouched": {
           "signals": 173,
-          "correct": 60,
-          "accuracy": 0.3468208092485549
+          "correct": 61,
+          "accuracy": 0.35260115606936415
         },
         "candidate": {
           "price_coef": -0.5,
           "macro_coef": 1.0,
           "edge": 0.12,
           "development": {
-            "signals": 149,
-            "accuracy": 0.4899328859060403,
-            "signal_rate": 0.15520833333333334
+            "signals": 148,
+            "accuracy": 0.4864864864864865,
+            "signal_rate": 0.15416666666666667
           },
           "untouched": {
             "signals": 43,
             "accuracy": 0.4883720930232558,
             "signal_rate": 0.17916666666666667
           },
-          "untouched_improvement": 0.1415512837747009
+          "untouched_improvement": 0.13577093695389164
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
@@ -1095,23 +1095,23 @@
     "3656.T": {
       "name": "KLab",
       "kind": "equity",
-      "available_start": "2022-01-20",
-      "available_end": "2026-12-17",
+      "available_start": "2022-01-25",
+      "available_end": "2026-12-22",
       "usable_days": 1200,
       "windows": {
         "1y": {
           "days": 243,
           "signals": 204,
-          "correct": 98,
-          "accuracy": 0.4803921568627451,
+          "correct": 100,
+          "accuracy": 0.49019607843137253,
           "signal_rate": 0.8395061728395061
         },
         "3y": {
-          "days": 731,
-          "signals": 590,
+          "days": 729,
+          "signals": 589,
           "correct": 266,
-          "accuracy": 0.45084745762711864,
-          "signal_rate": 0.8071135430916553
+          "accuracy": 0.45161290322580644,
+          "signal_rate": 0.8079561042524005
         },
         "5y": {
           "days": 1200,
@@ -1148,14 +1148,14 @@
           "accuracy": 0.4888888888888889
         },
         "price_macro_agree": {
-          "signals": 409,
-          "correct": 205,
-          "accuracy": 0.5012224938875306
+          "signals": 406,
+          "correct": 203,
+          "accuracy": 0.5
         },
         "price_macro_disagree": {
-          "signals": 544,
-          "correct": 233,
-          "accuracy": 0.42830882352941174
+          "signals": 547,
+          "correct": 235,
+          "accuracy": 0.4296160877513711
         }
       },
       "research": {
@@ -1177,16 +1177,16 @@
           "macro_coef": 1.0,
           "edge": 0.05,
           "development": {
-            "signals": 248,
-            "accuracy": 0.5524193548387096,
-            "signal_rate": 0.25833333333333336
+            "signals": 246,
+            "accuracy": 0.5528455284552846,
+            "signal_rate": 0.25625
           },
           "untouched": {
-            "signals": 53,
-            "accuracy": 0.5660377358490566,
-            "signal_rate": 0.22083333333333333
+            "signals": 55,
+            "accuracy": 0.5454545454545454,
+            "signal_rate": 0.22916666666666666
           },
-          "untouched_improvement": 0.07847554679433022
+          "untouched_improvement": 0.057892356399819045
         },
         "note": "Candidate chosen on older 80%; newest 20% remained untouched until final check."
       }
