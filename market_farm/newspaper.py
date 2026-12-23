@@ -385,6 +385,13 @@ def main():
     cfg = load_config()
     regime, results = analyze(cfg)
     render_newspaper(cfg, regime, results)
+    # Parallel newspaper jobs can start from an older checkout. A preview
+    # must not replace the handoff saved by the authoritative collector.
+    if cfg.get("learning_enabled") and (not results or any(
+        r.get("learning", {}).get("status") != "FROZEN" for r in results
+    )):
+        print("newspaper refreshed; keeping last confirmed AI brief")
+        return
     build_morning_brief(
         cfg,
         regime,

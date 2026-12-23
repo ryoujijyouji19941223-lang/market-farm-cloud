@@ -130,9 +130,24 @@ def test_full_flow_freezes_before_reusing_and_preserves_cash(tmp_path, monkeypat
     assert path.read_bytes() == original
     state = engine.save_run("morning",cfg,regime,results)
     ledger.create_live_cards(cfg,regime,results)
+    assert json.loads(Path("data/cards_index.json").read_text())["cards_total"] == 1
     brief = morning_brief.build_morning_brief(cfg,regime,results,state=state)
     assert len(brief["ai_review"]["decisions"]) == 3
     assert state["paper"]["history"] == []
     render(cfg,regime,results,state)
     render_newspaper(cfg,regime,results)
     render(cfg,regime,state["runs"][-1]["results"],state)
+
+
+def test_concurrent_newspaper_preview_cannot_replace_handoff(tmp_path, monkeypatch):
+    from market_farm import newspaper
+    cfg = engine.load_config()
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(engine, "load_config", lambda:cfg)
+    monkeypatch.setattr(engine, "analyze", lambda cfg:({}, [{"learning":{"status":"PREVIEW"}}]))
+    monkeypatch.setattr(newspaper, "render_newspaper", lambda *args:None)
+    previous = Path("data/morning_brief.json")
+    previous.parent.mkdir()
+    previous.write_text("confirmed")
+    newspaper.main()
+    assert previous.read_text() == "confirmed"

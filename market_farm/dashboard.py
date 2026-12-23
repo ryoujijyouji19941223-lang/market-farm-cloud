@@ -13,6 +13,33 @@ def pct(x):
         return "-"
 
 
+def learning_note(row):
+    path = row.get("learning_record") or (row.get("learning") or {}).get("record")
+    if not path or not str(path).startswith("data/cards/v2/") or ".." in str(path):
+        return ""
+    try:
+        card = json.loads(Path(path).read_text(encoding="utf8"))
+        if card["symbol"] != row["symbol"] or card["anchor"] != row["market_date"]:
+            return ""
+        f = card["forecasts"]["next_day"]
+        w = f["walk_forward"]
+        if not w["n"] or not f["candidate"]:
+            return "<p>学習に使える同条件の記録が不足しています。</p>"
+        base = card["v1"]
+        original = direction_jp(base["direction"]) if base["decision"] == "FORECAST" else "見送り"
+        reasons = {"no_baseline_edge": "単純な予測との差が不足", "short_validation": "比較回数が不足",
+                   "unstable_halves": "前半と後半で優位が続かず", "no_gain_vs_old": "旧式に勝てず",
+                   "forward_brake": "運用後の成績で停止", "news_unavailable": "記事の取得失敗",
+                   "missing_proxy": "市場指標が不足", "stale_market": "価格の更新待ち"}
+        why = "・".join(reasons.get(x, x) for x in f["blocks"]) or "検証基準を通過"
+        best = max(v for k, v in w["hits"].items() if k != "trial")
+        return (f"<p><b>採否の理由</b>　{escape(why)}<br>"
+                f"旧式 {original} ／ 検証候補 {direction_jp(f['candidate'])} ／ 類似例 {int(f['analog_n'])}件<br>"
+                f"過去{int(w['n'])}回で候補は{int(w['hits']['trial'])}回、最良の単純な基準は{int(best)}回一致。</p>")
+    except (OSError, ValueError, TypeError, KeyError):
+        return "<p>根拠の記録を確認できません。</p>"
+
+
 def forecast_label(r):
     q = r.get("forecast_qualification") or {}
     if q.get("policy"):
@@ -232,6 +259,7 @@ def render(cfg, regime, results, state, out="docs/index.html"):
 
   <div class='answer'>次の取引日：<b>{escape(word)}</b></div>
   <p class='plain'>{escape(extra)}</p>
+  {learning_note(r)}
 
   <div class='meterrow'>
     <span>下がる側</span>
@@ -263,7 +291,7 @@ def render(cfg, regime, results, state, out="docs/index.html"):
     <p>最新価格：{r['price']:.3f}<br>前の取引日から：{pct(r['day_change'])}<br>5取引日前から：{pct(r['momentum5'])}</p>
   </details>
 
-  <p class='score-note'>これからの本番成績：{escape(accuracy_text(sc))}</p>
+  <p class='score-note'>旧版を含む参考集計　{escape(accuracy_text(sc))}</p>
 </article>""")
 
     weather = [

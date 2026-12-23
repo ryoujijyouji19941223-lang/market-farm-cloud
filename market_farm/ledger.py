@@ -195,7 +195,7 @@ def settle_live_cards(results: list[dict], now: datetime | None = None):
     if not CARDS_DIR.exists():
         return settled
 
-    for path in sorted(CARDS_DIR.glob("*/*.json")):
+    for path in sorted(CARDS_DIR.glob("????-??-??/*.json")):
         card = _load_json(path, {})
         if not card or card.get("status") != "OPEN":
             continue
@@ -272,7 +272,7 @@ def settle_live_cards(results: list[dict], now: datetime | None = None):
 def _refresh_index():
     rows = []
     if CARDS_DIR.exists():
-        for path in sorted(CARDS_DIR.glob("*/*.json"), reverse=True):
+        for path in sorted(CARDS_DIR.glob("????-??-??/*.json"), reverse=True):
             card = _load_json(path, {})
             if not card:
                 continue
