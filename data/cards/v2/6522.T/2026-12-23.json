@@ -1,0 +1,303 @@
+{
+  "version": "farm-2.0",
+  "symbol": "6522.T",
+  "anchor": "2026-12-23",
+  "frozen_at": "2026-12-25T02:38:26.065276+09:00",
+  "reference_price": 1103.0,
+  "proxy_dates": {
+    "oil": "2026-12-23",
+    "vix": "2026-12-23",
+    "sp500": "2026-12-23",
+    "nikkei": "2026-12-23",
+    "us10y": "2026-12-23",
+    "dxy": "2026-12-23"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-25T02:38:26.021537+09:00",
+  "news_score": 0.0,
+  "run_up": true,
+  "price_score": 0.9900070824661426,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "labor",
+        "possible_channel": "省人化投資 → 読取機器導入",
+        "verify_or_reject": "採用案件と出荷を確認。実証実験止まりなら棄却",
+        "evidence": [
+          {
+            "title": "「人手不足」と「環境問題」を解決 経営インパクトを生む｜日立の計画連携ソリューションTSPlanner - Hitachi Global",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14WTNwQUZDbVk0ZkgxcEJRNUpoekNvMU5RU0h1bmNhSmFxSXNoeVIxTWlzVm0ybVdXQzkxdVhoTGxpUFFJX0hqenljM010eGtCZWhNcjllTE5LSnM1MERqOHZTcU1YZlA4Smc?oc=5",
+            "at": "2026-12-24T06:05:48+00:00",
+            "publisher": "https://www.hitachi.com"
+          },
+          {
+            "title": "人手不足で企業の57.4％が自社の業務や業績に影響 従業員の負担増から供給制約・事業継続リスクへ、小規模企業の45.8％が将来の継続に懸念 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GVnFxTW9lM1pmdWpUNEpaR2k2eXFBNDlnbDJjNEFUVWlCRmo5OHVZZnMySXRkaTV1eDl2NU52LU1Ub2VRVnB6LUVmVzlZTnRFX1lRemJocWJzckZCeWlCRjM1bmtHNUZvMlpV?oc=5",
+            "at": "2026-12-24T06:49:46+00:00",
+            "publisher": "https://prtimes.com"
+          }
+        ],
+        "counterevidence": [
+          {
+            "title": "外国人就労制度に「市場業」追加で人手不足解消に期待 - 株式会社 三陸新報社",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3N3V0NHp1SFBodktiSjVFZEdVSTJuRlg5UE9FMG5XM2pXSm1MWXFnZGJ1UXVnTjJWRlRiS2RWXy1OenVwOUQ0M3dESVdaY09HUTA2M3Y2Qmo?oc=5",
+            "at": "2026-12-24T00:07:43+00:00",
+            "publisher": "https://sanrikushimpo.co.jp"
+          }
+        ],
+        "already_moved_5d": 0.12551020408163271,
+        "priced_in": "UNKNOWN",
+        "test": "CONFLICT_OR_REVERSAL",
+        "issuer_leads": [],
+        "run_up": true,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.697204816076977,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.756151262982677
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "DOWN",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1244,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 464,
+        "forward": 1
+      },
+      "last_known": "2026-12-25T02:38:25.280435+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 174,
+      "analog_counts": {
+        "DOWN": 90,
+        "UP": 75,
+        "FLAT": 9
+      },
+      "last_cases": [
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-22",
+          "UP",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1107,
+        "hits": {
+          "trial": 576,
+          "majority": 581,
+          "momentum": 503,
+          "UP": 456,
+          "DOWN": 581,
+          "FLAT": 70
+        },
+        "lead_hits": -5,
+        "paired_old": {
+          "n": 306,
+          "trial": 153,
+          "old": 118
+        }
+      },
+      "half_leads_vs_majority": [
+        -9,
+        4
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-22",
+          "DOWN",
+          "UP"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "DOWN",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1243,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 464
+      },
+      "last_known": "2026-12-23T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 173,
+      "analog_counts": {
+        "UP": 69,
+        "DOWN": 89,
+        "FLAT": 15
+      },
+      "last_cases": [
+        [
+          "2026-12-07",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 560,
+        "hits": {
+          "trial": 281,
+          "majority": 290,
+          "momentum": 250,
+          "UP": 217,
+          "DOWN": 290,
+          "FLAT": 53
+        },
+        "lead_hits": -9,
+        "paired_old": {
+          "n": 153,
+          "trial": 76,
+          "old": 67
+        }
+      },
+      "half_leads_vs_majority": [
+        -10,
+        1
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "DOWN",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1225,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-23T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 168,
+      "analog_counts": {
+        "UP": 50,
+        "DOWN": 111,
+        "FLAT": 7
+      },
+      "last_cases": [
+        [
+          "2026-08-12",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-08-13",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-08-28",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 56,
+        "hits": {
+          "trial": 27,
+          "majority": 27,
+          "momentum": 27,
+          "UP": 21,
+          "DOWN": 27,
+          "FLAT": 8
+        },
+        "lead_hits": 0,
+        "paired_old": {
+          "n": 14,
+          "trial": 10,
+          "old": 8
+        }
+      },
+      "half_leads_vs_majority": [
+        0,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}

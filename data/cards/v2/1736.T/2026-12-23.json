@@ -1,0 +1,285 @@
+{
+  "version": "farm-2.0",
+  "symbol": "1736.T",
+  "anchor": "2026-12-23",
+  "frozen_at": "2026-12-25T02:38:26.112044+09:00",
+  "reference_price": 2539.0,
+  "proxy_dates": {
+    "oil": "2026-12-23",
+    "vix": "2026-12-23",
+    "sp500": "2026-12-23",
+    "nikkei": "2026-12-23",
+    "us10y": "2026-12-23",
+    "dxy": "2026-12-23"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-25T02:38:26.067094+09:00",
+  "news_score": 0.0,
+  "run_up": true,
+  "price_score": 0.5162816443417796,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "compute",
+        "possible_channel": "空調設備 → 制御機器の受注",
+        "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
+        "evidence": [
+          {
+            "title": "横浜市、データセンターの誘致調査に着手へ - 建設通信新聞Digital",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWM2ZKelY4OW0yNEw4eE1kTFktSThYdkkwSVFzYnJyNjlWNzJUMjV0Y0RxcXhyM2ttcENqX1dEdU5lTGk3UlIyYTF0c0F2UHhCdjlraG1n?oc=5",
+            "at": "2026-12-24T07:39:05+00:00",
+            "publisher": "https://www.kensetsunews.com"
+          }
+        ],
+        "counterevidence": [],
+        "already_moved_5d": 0.05265339966832494,
+        "priced_in": "UNKNOWN",
+        "test": "UP_20D",
+        "issuer_leads": [],
+        "run_up": true,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.3750715181524102,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.6953300022377875
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1283,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 464,
+        "forward": 1
+      },
+      "last_known": "2026-12-25T02:38:25.280435+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 225,
+      "analog_counts": {
+        "FLAT": 51,
+        "UP": 88,
+        "DOWN": 86
+      },
+      "last_cases": [
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-22",
+          "UP",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1156,
+        "hits": {
+          "trial": 425,
+          "majority": 425,
+          "momentum": 406,
+          "UP": 470,
+          "DOWN": 402,
+          "FLAT": 284
+        },
+        "lead_hits": -45,
+        "paired_old": {
+          "n": 172,
+          "trial": 65,
+          "old": 53
+        }
+      },
+      "half_leads_vs_majority": [
+        12,
+        -12
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 1,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1282,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 464
+      },
+      "last_known": "2026-12-23T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 224,
+      "analog_counts": {
+        "UP": 95,
+        "FLAT": 37,
+        "DOWN": 92
+      },
+      "last_cases": [
+        [
+          "2026-12-07",
+          "FLAT",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 579,
+        "hits": {
+          "trial": 240,
+          "majority": 244,
+          "momentum": 222,
+          "UP": 252,
+          "DOWN": 220,
+          "FLAT": 107
+        },
+        "lead_hits": -12,
+        "paired_old": {
+          "n": 89,
+          "trial": 33,
+          "old": 31
+        }
+      },
+      "half_leads_vs_majority": [
+        -4,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "short_validation",
+        "unstable_halves"
+      ],
+      "train_n": 1264,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-23T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 216,
+      "analog_counts": {
+        "FLAT": 24,
+        "UP": 103,
+        "DOWN": 89
+      },
+      "last_cases": [
+        [
+          "2026-10-08",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-09",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-30",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 58,
+        "hits": {
+          "trial": 32,
+          "majority": 27,
+          "momentum": 20,
+          "UP": 30,
+          "DOWN": 18,
+          "FLAT": 10
+        },
+        "lead_hits": 2,
+        "paired_old": {
+          "n": 9,
+          "trial": 5,
+          "old": 2
+        }
+      },
+      "half_leads_vs_majority": [
+        5,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}

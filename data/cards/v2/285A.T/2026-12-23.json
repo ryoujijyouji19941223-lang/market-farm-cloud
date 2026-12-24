@@ -1,0 +1,283 @@
+{
+  "version": "farm-2.0",
+  "symbol": "285A.T",
+  "anchor": "2026-12-23",
+  "frozen_at": "2026-12-25T02:38:25.932572+09:00",
+  "reference_price": 9190.0,
+  "proxy_dates": {
+    "oil": "2026-12-23",
+    "vix": "2026-12-23",
+    "sp500": "2026-12-23",
+    "nikkei": "2026-12-23",
+    "us10y": "2026-12-23",
+    "dxy": "2026-12-23"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-25T02:38:25.900121+09:00",
+  "news_score": 0.0,
+  "run_up": true,
+  "price_score": 0.2744265601597349,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "compute",
+        "possible_channel": "ストレージ需要 → NAND出荷",
+        "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
+        "evidence": [
+          {
+            "title": "横浜市、データセンターの誘致調査に着手へ - 建設通信新聞Digital",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWM2ZKelY4OW0yNEw4eE1kTFktSThYdkkwSVFzYnJyNjlWNzJUMjV0Y0RxcXhyM2ttcENqX1dEdU5lTGk3UlIyYTF0c0F2UHhCdjlraG1n?oc=5",
+            "at": "2026-12-24T07:39:05+00:00",
+            "publisher": "https://www.kensetsunews.com"
+          }
+        ],
+        "counterevidence": [],
+        "already_moved_5d": 0.050045703839122435,
+        "priced_in": "UNKNOWN",
+        "test": "UP_20D",
+        "issuer_leads": [],
+        "run_up": true,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.21061006090861972,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.5863685193788178
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 465,
+      "sources": {
+        "rebuilt": 464,
+        "forward": 1
+      },
+      "last_known": "2026-12-25T02:38:25.280435+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 94,
+      "analog_counts": {
+        "FLAT": 8,
+        "UP": 50,
+        "DOWN": 36
+      },
+      "last_cases": [
+        [
+          "2026-12-18",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-22",
+          "UP",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 361,
+        "hits": {
+          "trial": 180,
+          "majority": 179,
+          "momentum": 190,
+          "UP": 193,
+          "DOWN": 156,
+          "FLAT": 12
+        },
+        "lead_hits": -13,
+        "paired_old": {
+          "n": 1,
+          "trial": 1,
+          "old": 1
+        }
+      },
+      "half_leads_vs_majority": [
+        4,
+        -3
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 1,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 464,
+      "sources": {
+        "rebuilt": 464
+      },
+      "last_known": "2026-12-23T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 93,
+      "analog_counts": {
+        "DOWN": 41,
+        "UP": 49,
+        "FLAT": 3
+      },
+      "last_cases": [
+        [
+          "2026-12-07",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-18",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 181,
+        "hits": {
+          "trial": 89,
+          "majority": 94,
+          "momentum": 89,
+          "UP": 94,
+          "DOWN": 81,
+          "FLAT": 6
+        },
+        "lead_hits": -5,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -5,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 446,
+      "sources": {
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-23T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 85,
+      "analog_counts": {
+        "UP": 53,
+        "DOWN": 30,
+        "FLAT": 2
+      },
+      "last_cases": [
+        [
+          "2026-08-05",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-09-24",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-07",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 17,
+        "hits": {
+          "trial": 11,
+          "majority": 11,
+          "momentum": 12,
+          "UP": 11,
+          "DOWN": 6,
+          "FLAT": 0
+        },
+        "lead_hits": -1,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        0,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}
