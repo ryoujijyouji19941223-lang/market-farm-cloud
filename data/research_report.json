@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:08:35.933798+00:00",
+  "generated_at": "2026-12-25T17:37:29.218796+00:00",
   "replay_months": [
     "2021-09",
     "2021-10",
@@ -4150,7 +4150,7 @@
     "Adjusted daily price histories are not archived as-published vintages.",
     "Market availability is conservatively buffered rather than verified to dissemination time."
   ],
-  "live_settled_rows": 781,
+  "live_settled_rows": 792,
   "note": "Diagnostics only. These findings must not auto-change the production model.",
   "by_asset": {
     "1736.T": {
@@ -5038,32 +5038,32 @@
     "1736.T": {
       "name": "オーテック",
       "summary": {
-        "observations": 65,
-        "signals": 50,
+        "observations": 66,
+        "signals": 51,
         "flat_forecasts": 3,
         "abstained": 12,
-        "coverage": 0.8153846153846154,
-        "directional_coverage": 0.7692307692307693,
+        "coverage": 0.8181818181818182,
+        "directional_coverage": 0.7727272727272727,
         "correct": 21,
-        "accuracy": 0.42,
-        "all_forecast_accuracy": 0.39622641509433965
+        "accuracy": 0.4117647058823529,
+        "all_forecast_accuracy": 0.3888888888888889
       },
       "result_types": {
         "一致": 26,
         "動くと読んだが横ばい": 11,
-        "方向を逆に読んだ": 19,
+        "方向を逆に読んだ": 20,
         "動きを見逃した": 9
       }
     },
     "285A.T": {
       "name": "キオクシア",
       "summary": {
-        "observations": 65,
+        "observations": 66,
         "signals": 56,
         "flat_forecasts": 7,
-        "abstained": 2,
-        "coverage": 0.9692307692307692,
-        "directional_coverage": 0.8615384615384616,
+        "abstained": 3,
+        "coverage": 0.9545454545454546,
+        "directional_coverage": 0.8484848484848485,
         "correct": 28,
         "accuracy": 0.5,
         "all_forecast_accuracy": 0.4444444444444444
@@ -5071,45 +5071,46 @@
       "result_types": {
         "動きを見逃した": 8,
         "方向を逆に読んだ": 29,
-        "一致": 28
+        "一致": 28,
+        "見送り・採点対象外": 1
       }
     },
     "3656.T": {
       "name": "KLab",
       "summary": {
-        "observations": 65,
-        "signals": 45,
+        "observations": 66,
+        "signals": 46,
         "flat_forecasts": 6,
         "abstained": 14,
-        "coverage": 0.7846153846153846,
-        "directional_coverage": 0.6923076923076923,
+        "coverage": 0.7878787878787878,
+        "directional_coverage": 0.696969696969697,
         "correct": 22,
-        "accuracy": 0.4888888888888889,
-        "all_forecast_accuracy": 0.49019607843137253
+        "accuracy": 0.4782608695652174,
+        "all_forecast_accuracy": 0.4807692307692308
       },
       "result_types": {
         "一致": 25,
         "動きを見逃した": 16,
-        "方向を逆に読んだ": 19,
+        "方向を逆に読んだ": 20,
         "動くと読んだが横ばい": 5
       }
     },
     "5401.T": {
       "name": "日本製鉄",
       "summary": {
-        "observations": 65,
-        "signals": 31,
+        "observations": 66,
+        "signals": 32,
         "flat_forecasts": 9,
         "abstained": 25,
-        "coverage": 0.6153846153846154,
-        "directional_coverage": 0.47692307692307695,
-        "correct": 12,
-        "accuracy": 0.3870967741935484,
-        "all_forecast_accuracy": 0.3
+        "coverage": 0.6212121212121212,
+        "directional_coverage": 0.48484848484848486,
+        "correct": 13,
+        "accuracy": 0.40625,
+        "all_forecast_accuracy": 0.3170731707317073
       },
       "result_types": {
         "動きを見逃した": 28,
-        "一致": 16,
+        "一致": 17,
         "方向を逆に読んだ": 14,
         "動くと読んだが横ばい": 7
       }
@@ -5117,19 +5118,19 @@
     "6522.T": {
       "name": "アスタリスク",
       "summary": {
-        "observations": 65,
-        "signals": 64,
+        "observations": 66,
+        "signals": 65,
         "flat_forecasts": 0,
         "abstained": 1,
-        "coverage": 0.9846153846153847,
-        "directional_coverage": 0.9846153846153847,
-        "correct": 36,
-        "accuracy": 0.5625,
-        "all_forecast_accuracy": 0.5625
+        "coverage": 0.9848484848484849,
+        "directional_coverage": 0.9848484848484849,
+        "correct": 37,
+        "accuracy": 0.5692307692307692,
+        "all_forecast_accuracy": 0.5692307692307692
       },
       "result_types": {
         "方向を逆に読んだ": 25,
-        "一致": 36,
+        "一致": 37,
         "動きを見逃した": 1,
         "動くと読んだが横ばい": 3
       }
@@ -5137,18 +5138,18 @@
     "7974.T": {
       "name": "任天堂",
       "summary": {
-        "observations": 65,
-        "signals": 49,
+        "observations": 66,
+        "signals": 50,
         "flat_forecasts": 1,
         "abstained": 15,
-        "coverage": 0.7692307692307693,
-        "directional_coverage": 0.7538461538461538,
-        "correct": 22,
-        "accuracy": 0.4489795918367347,
-        "all_forecast_accuracy": 0.44
+        "coverage": 0.7727272727272727,
+        "directional_coverage": 0.7575757575757576,
+        "correct": 23,
+        "accuracy": 0.46,
+        "all_forecast_accuracy": 0.45098039215686275
       },
       "result_types": {
-        "一致": 23,
+        "一致": 24,
         "方向を逆に読んだ": 22,
         "動くと読んだが横ばい": 5,
         "動きを見逃した": 15
@@ -5157,19 +5158,19 @@
     "8136.T": {
       "name": "サンリオ",
       "summary": {
-        "observations": 65,
-        "signals": 52,
+        "observations": 66,
+        "signals": 53,
         "flat_forecasts": 4,
         "abstained": 9,
-        "coverage": 0.8615384615384616,
-        "directional_coverage": 0.8,
+        "coverage": 0.8636363636363636,
+        "directional_coverage": 0.803030303030303,
         "correct": 23,
-        "accuracy": 0.4423076923076923,
-        "all_forecast_accuracy": 0.4107142857142857
+        "accuracy": 0.4339622641509434,
+        "all_forecast_accuracy": 0.40350877192982454
       },
       "result_types": {
         "動きを見逃した": 12,
-        "方向を逆に読んだ": 27,
+        "方向を逆に読んだ": 28,
         "一致": 24,
         "動くと読んだが横ばい": 2
       }
@@ -5177,18 +5178,18 @@
     "8316.T": {
       "name": "三井住友FG",
       "summary": {
-        "observations": 65,
+        "observations": 66,
         "signals": 36,
-        "flat_forecasts": 9,
+        "flat_forecasts": 10,
         "abstained": 20,
-        "coverage": 0.6923076923076923,
-        "directional_coverage": 0.5538461538461539,
+        "coverage": 0.696969696969697,
+        "directional_coverage": 0.5454545454545454,
         "correct": 11,
         "accuracy": 0.3055555555555556,
-        "all_forecast_accuracy": 0.24444444444444444
+        "all_forecast_accuracy": 0.2391304347826087
       },
       "result_types": {
-        "動きを見逃した": 27,
+        "動きを見逃した": 28,
         "方向を逆に読んだ": 24,
         "一致": 13,
         "動くと読んだが横ばい": 1
@@ -5197,19 +5198,19 @@
     "CHFJPY=X": {
       "name": "スイスフラン円",
       "summary": {
-        "observations": 65,
+        "observations": 66,
         "signals": 20,
-        "flat_forecasts": 27,
+        "flat_forecasts": 28,
         "abstained": 18,
-        "coverage": 0.7230769230769231,
-        "directional_coverage": 0.3076923076923077,
+        "coverage": 0.7272727272727273,
+        "directional_coverage": 0.30303030303030304,
         "correct": 3,
         "accuracy": 0.15,
-        "all_forecast_accuracy": 0.2978723404255319
+        "all_forecast_accuracy": 0.3125
       },
       "result_types": {
         "動きを見逃した": 23,
-        "一致": 25,
+        "一致": 26,
         "動くと読んだが横ばい": 9,
         "方向を逆に読んだ": 8
       }
@@ -5217,19 +5218,19 @@
     "EURJPY=X": {
       "name": "ユーロ円",
       "summary": {
-        "observations": 65,
+        "observations": 66,
         "signals": 17,
-        "flat_forecasts": 27,
+        "flat_forecasts": 28,
         "abstained": 21,
-        "coverage": 0.676923076923077,
-        "directional_coverage": 0.26153846153846155,
+        "coverage": 0.6818181818181818,
+        "directional_coverage": 0.25757575757575757,
         "correct": 3,
         "accuracy": 0.17647058823529413,
-        "all_forecast_accuracy": 0.29545454545454547
+        "all_forecast_accuracy": 0.3111111111111111
       },
       "result_types": {
         "動きを見逃した": 27,
-        "一致": 24,
+        "一致": 25,
         "方向を逆に読んだ": 7,
         "動くと読んだが横ばい": 7
       }
@@ -5257,12 +5258,12 @@
     "USDJPY=X": {
       "name": "ドル円",
       "summary": {
-        "observations": 65,
+        "observations": 66,
         "signals": 30,
         "flat_forecasts": 13,
-        "abstained": 22,
-        "coverage": 0.6615384615384615,
-        "directional_coverage": 0.46153846153846156,
+        "abstained": 23,
+        "coverage": 0.6515151515151515,
+        "directional_coverage": 0.45454545454545453,
         "correct": 8,
         "accuracy": 0.26666666666666666,
         "all_forecast_accuracy": 0.27906976744186046
@@ -5271,7 +5272,8 @@
         "動きを見逃した": 16,
         "一致": 25,
         "動くと読んだが横ばい": 16,
-        "方向を逆に読んだ": 8
+        "方向を逆に読んだ": 8,
+        "見送り・採点対象外": 1
       }
     }
   },

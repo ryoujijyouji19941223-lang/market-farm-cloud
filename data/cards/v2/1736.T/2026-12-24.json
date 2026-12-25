@@ -1,0 +1,293 @@
+{
+  "version": "farm-2.0",
+  "symbol": "1736.T",
+  "anchor": "2026-12-24",
+  "frozen_at": "2026-12-26T02:37:27.064355+09:00",
+  "reference_price": 2508.0,
+  "proxy_dates": {
+    "oil": "2026-12-24",
+    "vix": "2026-12-24",
+    "sp500": "2026-12-24",
+    "nikkei": "2026-12-24",
+    "us10y": "2026-12-24",
+    "dxy": "2026-12-24"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-26T02:37:26.986061+09:00",
+  "news_score": 0.0,
+  "run_up": true,
+  "price_score": 0.5683583099256095,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "compute",
+        "possible_channel": "空調設備 → 制御機器の受注",
+        "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
+        "evidence": [
+          {
+            "title": "東京・昭島のデータセンター建設、周辺住民が事業者提訴: 全国で初めて - オルタナ",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhQjdtTkpVNHdMRHVOTHRwMW1OMjJQdGc4MU55RUYxZzdKVU9JQk1MT19TTVZtLU5xUGRCd3NkWTZzU1Z2ZFhOeQ?oc=5",
+            "at": "2026-12-25T12:04:19+00:00",
+            "publisher": "https://www.alterna.co.jp"
+          },
+          {
+            "title": "東京・昭島のデータセンター建設、住民が全国初の事業者提訴: 火災や排熱懸念で差し止め（オルタナ） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taVg5X1c1WUZkZW00clRrZUFPMTM3QjYwbDhxMzJ4Rmp0cFdfeGhZZmRieXItak9RQXdSbndVUXBSeUtQVXhEdnpoQXFCb184UlZxcHVSOWQzY3pqRlVMU2RNU3hjaVRQc0lQdkJyMmUyV2FQdjl2QjY4V2RWQmc?oc=5",
+            "at": "2026-12-25T11:55:07+00:00",
+            "publisher": "https://news.yahoo.co.jp"
+          }
+        ],
+        "counterevidence": [],
+        "already_moved_5d": 0.06001690617075228,
+        "priced_in": "UNKNOWN",
+        "test": "UP_20D",
+        "issuer_leads": [],
+        "run_up": true,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.41048365074941456,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.7115787548572947
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1283,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 464,
+        "forward": 1
+      },
+      "last_known": "2026-12-25T02:38:25.280435+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 225,
+      "analog_counts": {
+        "FLAT": 51,
+        "UP": 87,
+        "DOWN": 87
+      },
+      "last_cases": [
+        [
+          "2026-12-21",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-22",
+          "UP",
+          "forward"
+        ],
+        [
+          "2026-12-23",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1155,
+        "hits": {
+          "trial": 424,
+          "majority": 424,
+          "momentum": 405,
+          "UP": 469,
+          "DOWN": 402,
+          "FLAT": 284
+        },
+        "lead_hits": -45,
+        "paired_old": {
+          "n": 172,
+          "trial": 65,
+          "old": 53
+        }
+      },
+      "half_leads_vs_majority": [
+        12,
+        -12
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 1,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1282,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 463,
+        "forward": 1
+      },
+      "last_known": "2026-12-26T02:37:25.518901+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 224,
+      "analog_counts": {
+        "UP": 95,
+        "FLAT": 37,
+        "DOWN": 92
+      },
+      "last_cases": [
+        [
+          "2026-12-18",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-21",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-22",
+          "UP",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 579,
+        "hits": {
+          "trial": 239,
+          "majority": 249,
+          "momentum": 223,
+          "UP": 257,
+          "DOWN": 216,
+          "FLAT": 106
+        },
+        "lead_hits": -18,
+        "paired_old": {
+          "n": 89,
+          "trial": 33,
+          "old": 31
+        }
+      },
+      "half_leads_vs_majority": [
+        -4,
+        -6
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 1,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1264,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-24T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 215,
+      "analog_counts": {
+        "FLAT": 24,
+        "UP": 102,
+        "DOWN": 89
+      },
+      "last_cases": [
+        [
+          "2026-10-08",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-09",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-10-30",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 58,
+        "hits": {
+          "trial": 31,
+          "majority": 28,
+          "momentum": 19,
+          "UP": 31,
+          "DOWN": 18,
+          "FLAT": 9
+        },
+        "lead_hits": 0,
+        "paired_old": {
+          "n": 9,
+          "trial": 5,
+          "old": 2
+        }
+      },
+      "half_leads_vs_majority": [
+        5,
+        -2
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}
