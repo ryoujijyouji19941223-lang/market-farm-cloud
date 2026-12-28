@@ -1,0 +1,302 @@
+{
+  "version": "farm-2.0",
+  "symbol": "5401.T",
+  "anchor": "2026-12-25",
+  "frozen_at": "2026-12-29T06:26:51.134635+09:00",
+  "reference_price": 712.0999755859375,
+  "proxy_dates": {
+    "oil": "2026-12-24",
+    "vix": "2026-12-24",
+    "sp500": "2026-12-24",
+    "nikkei": "2026-12-25",
+    "us10y": "2026-12-24",
+    "dxy": "2026-12-24"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-29T06:26:51.070031+09:00",
+  "news_score": 0.14285714285714285,
+  "run_up": true,
+  "price_score": 0.3289136126306965,
+  "macro_score": 0.16,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "grid",
+        "possible_channel": "送配電投資 → 電磁鋼板の需要",
+        "verify_or_reject": "設備発注と電磁鋼板の受注を確認。延期・在庫増なら棄却",
+        "evidence": [
+          {
+            "title": "ウクライナ電力不足深刻化 ロの施設攻撃、昨年比６倍 - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zazI3SGlPWmxxUWYzNTh4dWdLeld4WWthMnl3X0dKZWgzVl9uTG4xMUtJazBPcGQtcW9xbHJ5TDlDaG9CaTB4OGZocHVpYVMxNkx0bkVPYnAwZw?oc=5",
+            "at": "2026-12-27T03:33:58+00:00",
+            "publisher": "https://www.sanyonews.jp"
+          },
+          {
+            "title": "緊急送電網整備36件を承認、投資143兆ドン - NNAアジア",
+            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MZE83Ujd2alJxcW1odVVtaUJsRVZkOEkxc2pIdnZtNUtsa1JPUU42dnJFSzZDMDBLU0lPaVlEQ0RILThDRFE?oc=5",
+            "at": "2026-12-27T15:00:00+00:00",
+            "publisher": "https://www.nna.jp"
+          }
+        ],
+        "counterevidence": [
+          {
+            "title": "障害の解消に注力し、約束どおりに発電および送電網プロジェクトが進捗するよう確保する。 - Vietnam.vn",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXoyb2V4WFRYN3NMVHV1UFZoMTRleTdBQjdOMHAzN3R1ZUI0Rjk5UkZiUHU5ODg5VFpPSUpaMjFFWkM2bGZacEZaYlY3djA0S3hzQklYeUxZcDB2MFJUYlZOWmx6WnhSeDZVYXBwU3hWN3pJX003elFkaVhzT3U3aFJBaGlRcWdvdFF0STV1SkE5bU9ZNDd4SFRqOGlVeFJ2Z2QyZklVb3Y1dEpNQ19KSDRUb0JHWWc?oc=5",
+            "at": "2026-12-28T11:23:02+00:00",
+            "publisher": "https://www.vietnam.vn"
+          }
+        ],
+        "already_moved_5d": 0.056998608702868436,
+        "priced_in": "UNKNOWN",
+        "test": "CONFLICT_OR_REVERSAL",
+        "issuer_leads": [],
+        "run_up": true,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.2719469708745879,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.6452634624077173
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1281,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 462,
+        "forward": 1
+      },
+      "last_known": "2026-12-25T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 248,
+      "analog_counts": {
+        "UP": 114,
+        "DOWN": 105,
+        "FLAT": 29
+      },
+      "last_cases": [
+        [
+          "2026-12-07",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-23",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-24",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1143,
+        "hits": {
+          "trial": 530,
+          "majority": 548,
+          "momentum": 458,
+          "UP": 548,
+          "DOWN": 455,
+          "FLAT": 140
+        },
+        "lead_hits": -18,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -16,
+        -2
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-22",
+          "UP",
+          "FLAT"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1280,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 460,
+        "forward": 2
+      },
+      "last_known": "2026-12-29T06:26:50.232301+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 247,
+      "analog_counts": {
+        "UP": 115,
+        "DOWN": 103,
+        "FLAT": 29
+      },
+      "last_cases": [
+        [
+          "2026-12-04",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-07",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-23",
+          "UP",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 576,
+        "hits": {
+          "trial": 256,
+          "majority": 263,
+          "momentum": 233,
+          "UP": 263,
+          "DOWN": 233,
+          "FLAT": 80
+        },
+        "lead_hits": -7,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -4,
+        -3
+      ],
+      "forward": {
+        "settled": 2,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 2,
+        "shadow_hits": 2,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "DOWN",
+      "blocks": [
+        "short_validation"
+      ],
+      "train_n": 1262,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 444
+      },
+      "last_known": "2026-12-25T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 240,
+      "analog_counts": {
+        "DOWN": 115,
+        "UP": 104,
+        "FLAT": 21
+      },
+      "last_cases": [
+        [
+          "2026-11-11",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-11-13",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-11-16",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 58,
+        "hits": {
+          "trial": 34,
+          "majority": 30,
+          "momentum": 18,
+          "UP": 31,
+          "DOWN": 23,
+          "FLAT": 4
+        },
+        "lead_hits": 3,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        2,
+        2
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}
