@@ -1,46 +1,46 @@
 {
   "version": "farm-2.0",
-  "run_started": "2026-12-29T06:26:50.232301+09:00",
+  "run_started": "2026-12-30T03:42:47.343427+09:00",
   "forward_by_horizon": {
     "next_day": {
-      "registered": 44,
-      "settled": 12,
-      "abstained": 12,
-      "trial_n": 12,
-      "trial_hits": 5,
-      "trial_constant_UP": 6,
-      "paired_n": 10,
-      "paired_v1_hits": 7,
-      "paired_trial_hits": 5,
-      "late": 20,
+      "registered": 56,
+      "settled": 16,
+      "abstained": 16,
+      "trial_n": 16,
+      "trial_hits": 7,
+      "trial_constant_UP": 8,
+      "paired_n": 13,
+      "paired_v1_hits": 8,
+      "paired_trial_hits": 6,
+      "late": 28,
       "pending": 12,
-      "trial_constant_FLAT": 4,
-      "trial_constant_DOWN": 2
+      "trial_constant_FLAT": 5,
+      "trial_constant_DOWN": 3
     },
     "two_days": {
-      "registered": 44,
-      "settled": 20,
-      "abstained": 20,
-      "trial_n": 20,
-      "trial_hits": 7,
-      "trial_constant_UP": 10,
-      "paired_n": 17,
-      "paired_v1_hits": 11,
-      "paired_trial_hits": 5,
-      "trial_constant_DOWN": 5,
+      "registered": 56,
+      "settled": 32,
+      "abstained": 32,
+      "trial_n": 32,
+      "trial_hits": 10,
+      "trial_constant_UP": 16,
+      "paired_n": 29,
+      "paired_v1_hits": 18,
+      "paired_trial_hits": 8,
+      "trial_constant_DOWN": 8,
       "pending": 24,
-      "trial_constant_FLAT": 5
+      "trial_constant_FLAT": 8
     },
     "one_month": {
-      "registered": 44,
-      "pending": 44
+      "registered": 56,
+      "pending": 56
     }
   },
   "records": {
     "USDJPY=X": {
-      "path": "data/cards/v2/USDJPY=X/2026-12-24.json",
+      "path": "data/cards/v2/USDJPY=X/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-24",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "FLAT",
@@ -49,12 +49,12 @@
             "no_baseline_edge"
           ],
           "analogs": 229,
-          "paired_tests": 1231,
-          "lead_hits": 11,
+          "paired_tests": 1229,
+          "lead_hits": 13,
           "sources": {
             "replay": 870,
-            "rebuilt": 496,
-            "forward": 1
+            "rebuilt": 493,
+            "forward": 2
           }
         },
         "two_days": {
@@ -64,13 +64,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 229,
-          "paired_tests": 617,
-          "lead_hits": 0,
+          "analogs": 228,
+          "paired_tests": 616,
+          "lead_hits": -3,
           "sources": {
             "replay": 870,
-            "rebuilt": 495,
-            "forward": 1
+            "rebuilt": 492,
+            "forward": 2
           }
         },
         "one_month": {
@@ -85,15 +85,15 @@
           "lead_hits": -7,
           "sources": {
             "replay": 870,
-            "rebuilt": 478
+            "rebuilt": 476
           }
         }
       }
     },
     "EURJPY=X": {
-      "path": "data/cards/v2/EURJPY=X/2026-12-24.json",
+      "path": "data/cards/v2/EURJPY=X/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-24",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -101,29 +101,29 @@
           "blocks": [
             "unstable_halves"
           ],
-          "analogs": 28,
-          "paired_tests": 1220,
+          "analogs": 246,
+          "paired_tests": 1218,
           "lead_hits": 25,
           "sources": {
             "replay": 870,
-            "rebuilt": 496,
-            "forward": 1
+            "rebuilt": 493,
+            "forward": 2
           }
         },
         "two_days": {
-          "trial": "FLAT",
+          "trial": "UP",
           "issued": null,
           "blocks": [
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 27,
-          "paired_tests": 613,
-          "lead_hits": -25,
+          "analogs": 246,
+          "paired_tests": 612,
+          "lead_hits": -16,
           "sources": {
             "replay": 870,
-            "rebuilt": 495,
-            "forward": 1
+            "rebuilt": 492,
+            "forward": 2
           }
         },
         "one_month": {
@@ -132,20 +132,20 @@
           "blocks": [
             "no_baseline_edge"
           ],
-          "analogs": 20,
+          "analogs": 243,
           "paired_tests": 62,
-          "lead_hits": -2,
+          "lead_hits": -1,
           "sources": {
             "replay": 870,
-            "rebuilt": 478
+            "rebuilt": 476
           }
         }
       }
     },
     "CHFJPY=X": {
-      "path": "data/cards/v2/CHFJPY=X/2026-12-24.json",
+      "path": "data/cards/v2/CHFJPY=X/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-24",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "FLAT",
@@ -155,12 +155,12 @@
             "unstable_halves"
           ],
           "analogs": 156,
-          "paired_tests": 1240,
-          "lead_hits": 1,
+          "paired_tests": 1238,
+          "lead_hits": 0,
           "sources": {
             "replay": 870,
-            "rebuilt": 496,
-            "forward": 1
+            "rebuilt": 493,
+            "forward": 2
           }
         },
         "two_days": {
@@ -169,13 +169,13 @@
           "blocks": [
             "no_baseline_edge"
           ],
-          "analogs": 156,
-          "paired_tests": 620,
-          "lead_hits": -2,
+          "analogs": 155,
+          "paired_tests": 619,
+          "lead_hits": 4,
           "sources": {
             "replay": 870,
-            "rebuilt": 495,
-            "forward": 1
+            "rebuilt": 492,
+            "forward": 2
           }
         },
         "one_month": {
@@ -190,15 +190,15 @@
           "lead_hits": -3,
           "sources": {
             "replay": 870,
-            "rebuilt": 478
+            "rebuilt": 476
           }
         }
       }
     },
     "GC=F": {
-      "path": "data/cards/v2/GC=F/2026-12-24.json",
+      "path": "data/cards/v2/GC=F/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-24",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -207,13 +207,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 174,
-          "paired_tests": 1193,
+          "analogs": 175,
+          "paired_tests": 1192,
           "lead_hits": -20,
           "sources": {
             "replay": 839,
-            "rebuilt": 482,
-            "forward": 1
+            "rebuilt": 480,
+            "forward": 2
           }
         },
         "two_days": {
@@ -223,13 +223,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 173,
+          "analogs": 174,
           "paired_tests": 600,
-          "lead_hits": -18,
+          "lead_hits": -20,
           "sources": {
             "replay": 839,
-            "rebuilt": 481,
-            "forward": 1
+            "rebuilt": 479,
+            "forward": 2
           }
         },
         "one_month": {
@@ -239,20 +239,20 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 166,
+          "analogs": 167,
           "paired_tests": 60,
           "lead_hits": -5,
           "sources": {
             "replay": 839,
-            "rebuilt": 464
+            "rebuilt": 463
           }
         }
       }
     },
     "7974.T": {
-      "path": "data/cards/v2/7974.T/2026-12-25.json",
+      "path": "data/cards/v2/7974.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -261,12 +261,12 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 227,
-          "paired_tests": 1152,
+          "analogs": 228,
+          "paired_tests": 1153,
           "lead_hits": -1,
           "sources": {
             "replay": 818,
-            "rebuilt": 462,
+            "rebuilt": 463,
             "forward": 1
           }
         },
@@ -277,13 +277,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 226,
-          "paired_tests": 583,
+          "analogs": 227,
+          "paired_tests": 584,
           "lead_hits": -9,
           "sources": {
             "replay": 818,
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -294,20 +294,20 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 221,
+          "analogs": 222,
           "paired_tests": 58,
           "lead_hits": -2,
           "sources": {
             "replay": 818,
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }
     },
     "8316.T": {
-      "path": "data/cards/v2/8316.T/2026-12-25.json",
+      "path": "data/cards/v2/8316.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -316,12 +316,12 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 69,
-          "paired_tests": 1149,
+          "analogs": 70,
+          "paired_tests": 1150,
           "lead_hits": -19,
           "sources": {
             "replay": 818,
-            "rebuilt": 462,
+            "rebuilt": 463,
             "forward": 1
           }
         },
@@ -332,13 +332,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 68,
-          "paired_tests": 580,
+          "analogs": 69,
+          "paired_tests": 581,
           "lead_hits": -5,
           "sources": {
             "replay": 818,
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -354,15 +354,15 @@
           "lead_hits": -1,
           "sources": {
             "replay": 818,
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }
     },
     "285A.T": {
-      "path": "data/cards/v2/285A.T/2026-12-25.json",
+      "path": "data/cards/v2/285A.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -371,27 +371,27 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 48,
-          "paired_tests": 357,
+          "analogs": 49,
+          "paired_tests": 358,
           "lead_hits": -18,
           "sources": {
-            "rebuilt": 462,
+            "rebuilt": 463,
             "forward": 1
           }
         },
         "two_days": {
-          "trial": "UP",
+          "trial": "DOWN",
           "issued": null,
           "blocks": [
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 47,
+          "analogs": 48,
           "paired_tests": 180,
           "lead_hits": -6,
           "sources": {
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -406,15 +406,15 @@
           "paired_tests": 17,
           "lead_hits": -1,
           "sources": {
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }
     },
     "8136.T": {
-      "path": "data/cards/v2/8136.T/2026-12-25.json",
+      "path": "data/cards/v2/8136.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -424,12 +424,12 @@
             "unstable_halves",
             "no_gain_vs_old"
           ],
-          "analogs": 147,
-          "paired_tests": 1143,
+          "analogs": 148,
+          "paired_tests": 1144,
           "lead_hits": -3,
           "sources": {
             "replay": 818,
-            "rebuilt": 462,
+            "rebuilt": 463,
             "forward": 1
           }
         },
@@ -440,13 +440,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 146,
-          "paired_tests": 576,
+          "analogs": 147,
+          "paired_tests": 577,
           "lead_hits": -18,
           "sources": {
             "replay": 818,
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -457,20 +457,20 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 136,
+          "analogs": 137,
           "paired_tests": 58,
           "lead_hits": -4,
           "sources": {
             "replay": 818,
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }
     },
     "5401.T": {
-      "path": "data/cards/v2/5401.T/2026-12-25.json",
+      "path": "data/cards/v2/5401.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -479,12 +479,12 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 248,
-          "paired_tests": 1143,
+          "analogs": 249,
+          "paired_tests": 1144,
           "lead_hits": -18,
           "sources": {
             "replay": 818,
-            "rebuilt": 462,
+            "rebuilt": 463,
             "forward": 1
           }
         },
@@ -495,13 +495,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 247,
-          "paired_tests": 576,
+          "analogs": 248,
+          "paired_tests": 577,
           "lead_hits": -7,
           "sources": {
             "replay": 818,
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -510,20 +510,20 @@
           "blocks": [
             "short_validation"
           ],
-          "analogs": 240,
+          "analogs": 241,
           "paired_tests": 58,
           "lead_hits": 3,
           "sources": {
             "replay": 818,
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }
     },
     "6522.T": {
-      "path": "data/cards/v2/6522.T/2026-12-25.json",
+      "path": "data/cards/v2/6522.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "DOWN",
@@ -532,12 +532,12 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 176,
-          "paired_tests": 1103,
+          "analogs": 177,
+          "paired_tests": 1104,
           "lead_hits": -5,
           "sources": {
             "replay": 779,
-            "rebuilt": 462,
+            "rebuilt": 463,
             "forward": 1
           }
         },
@@ -548,13 +548,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 175,
-          "paired_tests": 559,
+          "analogs": 176,
+          "paired_tests": 560,
           "lead_hits": -9,
           "sources": {
             "replay": 779,
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -570,46 +570,46 @@
           "lead_hits": 0,
           "sources": {
             "replay": 779,
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }
     },
     "1736.T": {
-      "path": "data/cards/v2/1736.T/2026-12-25.json",
+      "path": "data/cards/v2/1736.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
-          "trial": "DOWN",
+          "trial": "UP",
+          "issued": null,
+          "blocks": [
+            "no_baseline_edge",
+            "unstable_halves"
+          ],
+          "analogs": 227,
+          "paired_tests": 1153,
+          "lead_hits": -49,
+          "sources": {
+            "replay": 818,
+            "rebuilt": 463,
+            "forward": 1
+          }
+        },
+        "two_days": {
+          "trial": "UP",
           "issued": null,
           "blocks": [
             "no_baseline_edge",
             "unstable_halves"
           ],
           "analogs": 226,
-          "paired_tests": 1152,
-          "lead_hits": -49,
-          "sources": {
-            "replay": 818,
-            "rebuilt": 462,
-            "forward": 1
-          }
-        },
-        "two_days": {
-          "trial": "UP",
-          "issued": null,
-          "blocks": [
-            "no_baseline_edge",
-            "unstable_halves"
-          ],
-          "analogs": 225,
-          "paired_tests": 578,
+          "paired_tests": 579,
           "lead_hits": -14,
           "sources": {
             "replay": 818,
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -620,20 +620,20 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 215,
+          "analogs": 216,
           "paired_tests": 58,
           "lead_hits": 0,
           "sources": {
             "replay": 818,
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }
     },
     "3656.T": {
-      "path": "data/cards/v2/3656.T/2026-12-25.json",
+      "path": "data/cards/v2/3656.T/2026-12-28.json",
       "error": null,
-      "reference": "2026-12-25",
+      "reference": "2026-12-28",
       "by_horizon": {
         "next_day": {
           "trial": "UP",
@@ -642,12 +642,12 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 203,
-          "paired_tests": 1141,
-          "lead_hits": -3,
+          "analogs": 204,
+          "paired_tests": 1142,
+          "lead_hits": -2,
           "sources": {
             "replay": 818,
-            "rebuilt": 462,
+            "rebuilt": 463,
             "forward": 1
           }
         },
@@ -658,13 +658,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 202,
-          "paired_tests": 577,
+          "analogs": 203,
+          "paired_tests": 578,
           "lead_hits": -15,
           "sources": {
             "replay": 818,
             "rebuilt": 460,
-            "forward": 2
+            "forward": 3
           }
         },
         "one_month": {
@@ -675,12 +675,12 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 195,
+          "analogs": 196,
           "paired_tests": 58,
           "lead_hits": 0,
           "sources": {
             "replay": 818,
-            "rebuilt": 444
+            "rebuilt": 445
           }
         }
       }

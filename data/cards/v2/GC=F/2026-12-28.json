@@ -1,0 +1,269 @@
+{
+  "version": "farm-2.0",
+  "symbol": "GC=F",
+  "anchor": "2026-12-28",
+  "frozen_at": "2026-12-30T03:42:48.099971+09:00",
+  "reference_price": 3603.10009765625,
+  "proxy_dates": {
+    "oil": "2026-12-28",
+    "vix": "2026-12-28",
+    "sp500": "2026-12-28",
+    "nikkei": "2026-12-28",
+    "us10y": "2026-12-28",
+    "dxy": "2026-12-28"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-30T03:42:48.039304+09:00",
+  "news_score": 0.25,
+  "run_up": false,
+  "price_score": -0.24337140106924404,
+  "macro_score": -0.10345713663415826,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "DOWN",
+    "decision": "FORECAST",
+    "evidence_strength": 0.2235111232222097,
+    "factor_agreement": 0.6666666666666666,
+    "reason": null,
+    "meter": 0.4244029551590689
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1321,
+      "sources": {
+        "replay": 839,
+        "rebuilt": 480,
+        "forward": 2
+      },
+      "last_known": "2026-12-30T03:42:47.343427+09:00",
+      "context": [
+        "DOWN",
+        "DOWN"
+      ],
+      "analog_n": 175,
+      "analog_counts": {
+        "FLAT": 33,
+        "DOWN": 64,
+        "UP": 78
+      },
+      "last_cases": [
+        [
+          "2026-12-22",
+          "UP",
+          "forward"
+        ],
+        [
+          "2026-12-23",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-24",
+          "DOWN",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1192,
+        "hits": {
+          "trial": 515,
+          "majority": 535,
+          "momentum": 478,
+          "UP": 535,
+          "DOWN": 445,
+          "FLAT": 212
+        },
+        "lead_hits": -20,
+        "paired_old": {
+          "n": 2,
+          "trial": 1,
+          "old": 1
+        }
+      },
+      "half_leads_vs_majority": [
+        -5,
+        -15
+      ],
+      "forward": {
+        "settled": 2,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 2,
+        "shadow_hits": 1,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-24",
+          "UP",
+          "DOWN"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1320,
+      "sources": {
+        "replay": 839,
+        "rebuilt": 479,
+        "forward": 2
+      },
+      "last_known": "2026-12-30T03:42:47.343427+09:00",
+      "context": [
+        "DOWN",
+        "DOWN"
+      ],
+      "analog_n": 174,
+      "analog_counts": {
+        "DOWN": 74,
+        "UP": 78,
+        "FLAT": 22
+      },
+      "last_cases": [
+        [
+          "2026-12-21",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-22",
+          "UP",
+          "forward"
+        ],
+        [
+          "2026-12-23",
+          "DOWN",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 600,
+        "hits": {
+          "trial": 242,
+          "majority": 256,
+          "momentum": 241,
+          "UP": 262,
+          "DOWN": 231,
+          "FLAT": 107
+        },
+        "lead_hits": -20,
+        "paired_old": {
+          "n": 1,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -7,
+        -7
+      ],
+      "forward": {
+        "settled": 2,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 2,
+        "shadow_hits": 1,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-23",
+          "UP",
+          "DOWN"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1302,
+      "sources": {
+        "replay": 839,
+        "rebuilt": 463
+      },
+      "last_known": "2026-12-29T12:00:00+09:00",
+      "context": [
+        "DOWN",
+        "DOWN"
+      ],
+      "analog_n": 167,
+      "analog_counts": {
+        "UP": 89,
+        "FLAT": 27,
+        "DOWN": 51
+      },
+      "last_cases": [
+        [
+          "2026-11-12",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-11-13",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-11-27",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 60,
+        "hits": {
+          "trial": 27,
+          "majority": 30,
+          "momentum": 31,
+          "UP": 32,
+          "DOWN": 22,
+          "FLAT": 6
+        },
+        "lead_hits": -5,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -3,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}
