@@ -1,0 +1,314 @@
+{
+  "version": "farm-2.0",
+  "symbol": "6522.T",
+  "anchor": "2026-12-29",
+  "frozen_at": "2026-12-31T03:23:09.759468+09:00",
+  "reference_price": 1304.0,
+  "proxy_dates": {
+    "oil": "2026-12-29",
+    "vix": "2026-12-29",
+    "sp500": "2026-12-29",
+    "nikkei": "2026-12-29",
+    "us10y": "2026-12-29",
+    "dxy": "2026-12-29"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-31T03:23:09.712582+09:00",
+  "news_score": 0.0,
+  "run_up": true,
+  "price_score": 0.9989935782611506,
+  "macro_score": 0.05651453240529612,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "labor",
+        "possible_channel": "省人化投資 → 読取機器導入",
+        "verify_or_reject": "採用案件と出荷を確認。実証実験止まりなら棄却",
+        "evidence": [
+          {
+            "title": "人手不足の宿泊施設へ、成果報酬型のOTA運用代行。株式会社AKSが販売支援サービスを本格展開 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hYTdMZmdaV1F1UmVpd0xrYXZDN3lVU3RlN28xU3RLSGxDZ1VpQ2h3eHE0NzM3Y0VZa2Q0WGJMaTNMSEtESC14U0lvWnZfMUc3X2tYek5ibnJhblVnYTJZUHhRdmtXclVNMkh3?oc=5",
+            "at": "2026-12-30T09:37:49+00:00",
+            "publisher": "https://prtimes.com"
+          },
+          {
+            "title": "特別養護老人ホーム約半数が赤字、人手不足も…報酬アップの裏で迫る「2割負担」 - 東京新聞",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pLVk0dEZIeExtN20yclZPdnF0TV9wNTZFUUl6NkJvMXJJQjVfdFNPM3NteUVMNnNyd3NSUDM3VjlnSWlpemo0ci1OZFZ1MU4xNnRj?oc=5",
+            "at": "2026-12-30T06:00:05+00:00",
+            "publisher": "https://www.tokyo-np.co.jp"
+          }
+        ],
+        "counterevidence": [
+          {
+            "title": "「建設分野向けフィジカルAI」関連銘柄を紹介！｢AI×機械｣で、建設現場での人手不足解消や効率化、安全性確保、技能の継承などを実現する注目の投資テーマ！ - ダイヤモンド・オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUZkdjMXAteGVRX3NyNHZCOEJrNmdxa2VmZjFLMDBKLWdiRmZwUnNkSDdpUlN3X0NtYlh3OFRzcnc5OHJmYXZEdFBpRFJmZXlIeEww?oc=5",
+            "at": "2026-12-30T11:50:00+00:00",
+            "publisher": "https://diamond.jp"
+          },
+          {
+            "title": "岩手県内の町内会、人手不足や活動縮小に悩む実情 運営見直し求める声も - 岩手日報",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IMXRiOEtZY0NJWUEzMFgtNGx4V3lSM3RZMmdadlpCTGgyQU5SREs0V0JyVnlLLTZmaTFkWFpGRi03Q25yZXhjNkNWOUsxUDZ0c0RtR3VBbXF6VVduWEl6TWpn?oc=5",
+            "at": "2026-12-29T02:16:00+00:00",
+            "publisher": "https://www.iwate-np.co.jp"
+          }
+        ],
+        "already_moved_5d": 0.2709551656920077,
+        "priced_in": "UNKNOWN",
+        "test": "CONFLICT_OR_REVERSAL",
+        "issuer_leads": [],
+        "run_up": true,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "UP",
+    "decision": "FORECAST",
+    "evidence_strength": 0.6877928130783769,
+    "factor_agreement": 1.0,
+    "reason": null,
+    "meter": 0.7379987361208924
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "DOWN",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1244,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 464,
+        "forward": 1
+      },
+      "last_known": "2026-12-29T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 178,
+      "analog_counts": {
+        "DOWN": 92,
+        "UP": 77,
+        "FLAT": 9
+      },
+      "last_cases": [
+        [
+          "2026-12-24",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-25",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-28",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1105,
+        "hits": {
+          "trial": 574,
+          "majority": 579,
+          "momentum": 501,
+          "UP": 456,
+          "DOWN": 579,
+          "FLAT": 70
+        },
+        "lead_hits": -5,
+        "paired_old": {
+          "n": 306,
+          "trial": 153,
+          "old": 118
+        }
+      },
+      "half_leads_vs_majority": [
+        -9,
+        4
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-22",
+          "DOWN",
+          "UP"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "DOWN",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1243,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 460,
+        "forward": 4
+      },
+      "last_known": "2026-12-31T03:23:08.823669+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 177,
+      "analog_counts": {
+        "UP": 73,
+        "DOWN": 89,
+        "FLAT": 15
+      },
+      "last_cases": [
+        [
+          "2026-12-23",
+          "UP",
+          "forward"
+        ],
+        [
+          "2026-12-24",
+          "UP",
+          "forward"
+        ],
+        [
+          "2026-12-25",
+          "UP",
+          "forward"
+        ]
+      ],
+      "walk_forward": {
+        "n": 560,
+        "hits": {
+          "trial": 279,
+          "majority": 288,
+          "momentum": 250,
+          "UP": 219,
+          "DOWN": 288,
+          "FLAT": 53
+        },
+        "lead_hits": -9,
+        "paired_old": {
+          "n": 155,
+          "trial": 76,
+          "old": 69
+        }
+      },
+      "half_leads_vs_majority": [
+        -10,
+        1
+      ],
+      "forward": {
+        "settled": 4,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 4,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-25",
+          "DOWN",
+          "UP"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "DOWN",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1225,
+      "sources": {
+        "replay": 779,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-29T18:00:00+09:00",
+      "context": [
+        "UP",
+        "UP"
+      ],
+      "analog_n": 168,
+      "analog_counts": {
+        "UP": 50,
+        "DOWN": 111,
+        "FLAT": 7
+      },
+      "last_cases": [
+        [
+          "2026-08-12",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-08-13",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-08-28",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 56,
+        "hits": {
+          "trial": 28,
+          "majority": 28,
+          "momentum": 27,
+          "UP": 22,
+          "DOWN": 28,
+          "FLAT": 6
+        },
+        "lead_hits": 0,
+        "paired_old": {
+          "n": 14,
+          "trial": 10,
+          "old": 8
+        }
+      },
+      "half_leads_vs_majority": [
+        0,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}

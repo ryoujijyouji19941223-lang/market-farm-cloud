@@ -1,0 +1,308 @@
+{
+  "version": "farm-2.0",
+  "symbol": "8316.T",
+  "anchor": "2026-12-29",
+  "frozen_at": "2026-12-31T03:23:09.564448+09:00",
+  "reference_price": 2998.5,
+  "proxy_dates": {
+    "oil": "2026-12-29",
+    "vix": "2026-12-29",
+    "sp500": "2026-12-29",
+    "nikkei": "2026-12-29",
+    "us10y": "2026-12-29",
+    "dxy": "2026-12-29"
+  },
+  "market_inputs_valid": true,
+  "training_cutoff": "2026-12-31T03:23:09.517180+09:00",
+  "news_score": 0.0,
+  "run_up": false,
+  "price_score": -0.028190886285228024,
+  "macro_score": 0.05651453240529612,
+  "news_status": "OK",
+  "discovery": {
+    "feeds": {
+      "compute": "OK",
+      "grid": "OK",
+      "labor": "OK",
+      "rates": "OK"
+    },
+    "routes": [
+      {
+        "id": "rates",
+        "possible_channel": "政策金利 → 貸出利回りと預金費用の差",
+        "verify_or_reject": "利ざやと与信費用を確認。調達費用や貸倒増で相殺なら棄却",
+        "evidence": [
+          {
+            "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 - 野村證券",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
+            "at": "2026-12-30T08:17:13+00:00",
+            "publisher": "https://www.nomura.co.jp"
+          },
+          {
+            "title": "日銀利上げ１年に３度は37年ぶり - 朝日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ZEFPaVdicnVTZVFKT2tuZlVsVVJRd0ZSR1FGLVdtRXJRNjI0WEwzWkJzWWN3S0ZWYWhQcW1EOHhZdjBJU2JIZDNNYVZSS2pic3V4Qk9B?oc=5",
+            "at": "2026-12-30T12:30:00+00:00",
+            "publisher": "https://www.asahi.com"
+          }
+        ],
+        "counterevidence": [
+          {
+            "title": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見 - ニッキンONLINE",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyVTFwM1BWNFJvNkdoemZQMDNhQTVjNlpPSFctZXd2NEpWQmpQb3d3RjlDZEQ4VHNYR1pmWVhOcXBSUjJBRkxpRDhKU0V3M1c4dVhUNVJ3?oc=5",
+            "at": "2026-12-28T01:54:00+00:00",
+            "publisher": "https://www.nikkinonline.com"
+          }
+        ],
+        "already_moved_5d": 0.009086320040383677,
+        "priced_in": "UNKNOWN",
+        "test": "CONFLICT_OR_REVERSAL",
+        "issuer_leads": [],
+        "run_up": false,
+        "history": {
+          "event": {},
+          "without": {},
+          "priority": "COLLECT"
+        }
+      }
+    ],
+    "unverified": true
+  },
+  "v1": {
+    "direction": "FLAT",
+    "decision": "ABSTAIN",
+    "evidence_strength": 0.027646982534749474,
+    "factor_agreement": 1.0,
+    "reason": "insufficient_evidence",
+    "meter": 0.49414403796859213
+  },
+  "forecasts": {
+    "next_day": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1283,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 464,
+        "forward": 1
+      },
+      "last_known": "2026-12-29T18:00:00+09:00",
+      "context": [
+        "FLAT",
+        "UP"
+      ],
+      "analog_n": 38,
+      "analog_counts": {
+        "UP": 26,
+        "DOWN": 8,
+        "FLAT": 4
+      },
+      "last_cases": [
+        [
+          "2026-11-30",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-01",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-07",
+          "UP",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 1151,
+        "hits": {
+          "trial": 546,
+          "majority": 562,
+          "momentum": 473,
+          "UP": 565,
+          "DOWN": 462,
+          "FLAT": 124
+        },
+        "lead_hits": -19,
+        "paired_old": {
+          "n": 11,
+          "trial": 5,
+          "old": 3
+        }
+      },
+      "half_leads_vs_majority": [
+        -10,
+        -6
+      ],
+      "forward": {
+        "settled": 1,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 1,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-22",
+          "UP",
+          "DOWN"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "two_days": {
+      "candidate": "UP",
+      "blocks": [
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1282,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 460,
+        "forward": 4
+      },
+      "last_known": "2026-12-31T03:23:08.823669+09:00",
+      "context": [
+        "FLAT",
+        "UP"
+      ],
+      "analog_n": 38,
+      "analog_counts": {
+        "UP": 22,
+        "FLAT": 3,
+        "DOWN": 13
+      },
+      "last_cases": [
+        [
+          "2026-11-30",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-01",
+          "UP",
+          "rebuilt"
+        ],
+        [
+          "2026-12-07",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 581,
+        "hits": {
+          "trial": 283,
+          "majority": 288,
+          "momentum": 230,
+          "UP": 288,
+          "DOWN": 213,
+          "FLAT": 80
+        },
+        "lead_hits": -5,
+        "paired_old": {
+          "n": 7,
+          "trial": 3,
+          "old": 5
+        }
+      },
+      "half_leads_vs_majority": [
+        -5,
+        0
+      ],
+      "forward": {
+        "settled": 4,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 4,
+        "shadow_hits": 1,
+        "actual_on_issued": {},
+        "last_miss": [
+          "2026-12-24",
+          "UP",
+          "FLAT"
+        ]
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    },
+    "one_month": {
+      "candidate": "UP",
+      "blocks": [
+        "short_validation",
+        "no_baseline_edge",
+        "unstable_halves"
+      ],
+      "train_n": 1264,
+      "sources": {
+        "replay": 818,
+        "rebuilt": 446
+      },
+      "last_known": "2026-12-29T18:00:00+09:00",
+      "context": [
+        "FLAT",
+        "UP"
+      ],
+      "analog_n": 37,
+      "analog_counts": {
+        "FLAT": 7,
+        "UP": 21,
+        "DOWN": 9
+      },
+      "last_cases": [
+        [
+          "2026-10-30",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-11-30",
+          "DOWN",
+          "rebuilt"
+        ],
+        [
+          "2026-12-01",
+          "DOWN",
+          "rebuilt"
+        ]
+      ],
+      "walk_forward": {
+        "n": 58,
+        "hits": {
+          "trial": 35,
+          "majority": 36,
+          "momentum": 29,
+          "UP": 36,
+          "DOWN": 15,
+          "FLAT": 7
+        },
+        "lead_hits": -1,
+        "paired_old": {
+          "n": 0,
+          "trial": 0,
+          "old": 0
+        }
+      },
+      "half_leads_vs_majority": [
+        -1,
+        0
+      ],
+      "forward": {
+        "settled": 0,
+        "issued": 0,
+        "hits": 0,
+        "shadow_n": 0,
+        "shadow_hits": 0,
+        "actual_on_issued": {},
+        "last_miss": null
+      },
+      "decision": "ABSTAIN",
+      "direction": null
+    }
+  },
+  "outcomes": {}
+}
