@@ -1,9 +1,9 @@
 {
   "version": "farm-2.0",
-  "run_started": "2027-01-01T03:35:42.691054+09:00",
+  "run_started": "2027-01-02T03:48:33.868639+09:00",
   "forward_by_horizon": {
     "next_day": {
-      "registered": 80,
+      "registered": 84,
       "settled": 16,
       "abstained": 16,
       "trial_n": 16,
@@ -12,35 +12,35 @@
       "paired_n": 13,
       "paired_v1_hits": 8,
       "paired_trial_hits": 6,
-      "late": 52,
+      "late": 56,
       "pending": 12,
       "trial_constant_FLAT": 5,
       "trial_constant_DOWN": 3
     },
     "two_days": {
-      "registered": 80,
-      "settled": 56,
-      "abstained": 56,
-      "trial_n": 56,
-      "trial_hits": 24,
-      "trial_constant_UP": 32,
-      "paired_n": 50,
+      "registered": 84,
+      "settled": 60,
+      "abstained": 60,
+      "trial_n": 60,
+      "trial_hits": 26,
+      "trial_constant_UP": 33,
+      "paired_n": 54,
       "paired_v1_hits": 32,
-      "paired_trial_hits": 19,
-      "trial_constant_DOWN": 14,
+      "paired_trial_hits": 21,
+      "trial_constant_DOWN": 16,
       "pending": 24,
-      "trial_constant_FLAT": 10
+      "trial_constant_FLAT": 11
     },
     "one_month": {
-      "registered": 80,
-      "pending": 80
+      "registered": 84,
+      "pending": 84
     }
   },
   "records": {
     "USDJPY=X": {
-      "path": "data/cards/v2/USDJPY=X/2026-12-30.json",
+      "path": "data/cards/v2/USDJPY=X/2026-12-31.json",
       "error": null,
-      "reference": "2026-12-30",
+      "reference": "2026-12-31",
       "by_horizon": {
         "next_day": {
           "trial": "FLAT",
@@ -48,9 +48,9 @@
           "blocks": [
             "no_baseline_edge"
           ],
-          "analogs": 392,
+          "analogs": 393,
           "paired_tests": 1229,
-          "lead_hits": 13,
+          "lead_hits": 14,
           "sources": {
             "replay": 870,
             "rebuilt": 494,
@@ -64,13 +64,13 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 391,
+          "analogs": 392,
           "paired_tests": 617,
-          "lead_hits": 0,
+          "lead_hits": -2,
           "sources": {
             "replay": 870,
-            "rebuilt": 491,
-            "forward": 4
+            "rebuilt": 490,
+            "forward": 5
           }
         },
         "one_month": {
@@ -91,19 +91,19 @@
       }
     },
     "EURJPY=X": {
-      "path": "data/cards/v2/EURJPY=X/2026-12-30.json",
+      "path": "data/cards/v2/EURJPY=X/2026-12-31.json",
       "error": null,
-      "reference": "2026-12-30",
+      "reference": "2026-12-31",
       "by_horizon": {
         "next_day": {
-          "trial": "FLAT",
+          "trial": "UP",
           "issued": null,
           "blocks": [
             "unstable_halves"
           ],
-          "analogs": 381,
+          "analogs": 247,
           "paired_tests": 1218,
-          "lead_hits": 25,
+          "lead_hits": 27,
           "sources": {
             "replay": 870,
             "rebuilt": 494,
@@ -111,19 +111,19 @@
           }
         },
         "two_days": {
-          "trial": "FLAT",
+          "trial": "UP",
           "issued": null,
           "blocks": [
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 380,
+          "analogs": 247,
           "paired_tests": 613,
-          "lead_hits": -28,
+          "lead_hits": -17,
           "sources": {
             "replay": 870,
-            "rebuilt": 491,
-            "forward": 4
+            "rebuilt": 490,
+            "forward": 5
           }
         },
         "one_month": {
@@ -132,7 +132,7 @@
           "blocks": [
             "no_baseline_edge"
           ],
-          "analogs": 376,
+          "analogs": 244,
           "paired_tests": 62,
           "lead_hits": -2,
           "sources": {
@@ -143,9 +143,9 @@
       }
     },
     "CHFJPY=X": {
-      "path": "data/cards/v2/CHFJPY=X/2026-12-30.json",
+      "path": "data/cards/v2/CHFJPY=X/2026-12-31.json",
       "error": null,
-      "reference": "2026-12-30",
+      "reference": "2026-12-31",
       "by_horizon": {
         "next_day": {
           "trial": "FLAT",
@@ -154,7 +154,7 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 180,
+          "analogs": 128,
           "paired_tests": 1238,
           "lead_hits": -2,
           "sources": {
@@ -164,18 +164,18 @@
           }
         },
         "two_days": {
-          "trial": "UP",
+          "trial": "FLAT",
           "issued": null,
           "blocks": [
             "no_baseline_edge"
           ],
-          "analogs": 180,
+          "analogs": 128,
           "paired_tests": 620,
-          "lead_hits": -2,
+          "lead_hits": 2,
           "sources": {
             "replay": 870,
-            "rebuilt": 491,
-            "forward": 4
+            "rebuilt": 490,
+            "forward": 5
           }
         },
         "one_month": {
@@ -185,7 +185,7 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 180,
+          "analogs": 128,
           "paired_tests": 62,
           "lead_hits": -3,
           "sources": {
@@ -196,20 +196,20 @@
       }
     },
     "GC=F": {
-      "path": "data/cards/v2/GC=F/2026-12-30.json",
+      "path": "data/cards/v2/GC=F/2026-12-31.json",
       "error": null,
-      "reference": "2026-12-30",
+      "reference": "2026-12-31",
       "by_horizon": {
         "next_day": {
-          "trial": "DOWN",
+          "trial": "UP",
           "issued": null,
           "blocks": [
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 150,
+          "analogs": 163,
           "paired_tests": 1192,
-          "lead_hits": -20,
+          "lead_hits": -21,
           "sources": {
             "replay": 839,
             "rebuilt": 481,
@@ -217,19 +217,19 @@
           }
         },
         "two_days": {
-          "trial": "DOWN",
+          "trial": "UP",
           "issued": null,
           "blocks": [
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 150,
+          "analogs": 163,
           "paired_tests": 600,
-          "lead_hits": -26,
+          "lead_hits": -20,
           "sources": {
             "replay": 839,
-            "rebuilt": 478,
-            "forward": 4
+            "rebuilt": 477,
+            "forward": 5
           }
         },
         "one_month": {
@@ -239,7 +239,7 @@
             "no_baseline_edge",
             "unstable_halves"
           ],
-          "analogs": 150,
+          "analogs": 162,
           "paired_tests": 60,
           "lead_hits": -5,
           "sources": {

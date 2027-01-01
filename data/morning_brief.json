@@ -29,7 +29,7 @@
         "reasons": [
           "no_baseline_edge"
         ],
-        "record": "data/cards/v2/USDJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/USDJPY=X/2026-12-31.json"
       },
       {
         "symbol": "USDJPY=X",
@@ -43,7 +43,7 @@
           "no_baseline_edge",
           "unstable_halves"
         ],
-        "record": "data/cards/v2/USDJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/USDJPY=X/2026-12-31.json"
       },
       {
         "symbol": "USDJPY=X",
@@ -57,26 +57,26 @@
           "no_baseline_edge",
           "unstable_halves"
         ],
-        "record": "data/cards/v2/USDJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/USDJPY=X/2026-12-31.json"
       },
       {
         "symbol": "EURJPY=X",
         "horizon": "next_day",
         "v1_reference": "FLAT",
-        "trial": "FLAT",
+        "trial": "UP",
         "issued": null,
         "status": "FROZEN",
         "changed_vs_v1": true,
         "reasons": [
           "unstable_halves"
         ],
-        "record": "data/cards/v2/EURJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/EURJPY=X/2026-12-31.json"
       },
       {
         "symbol": "EURJPY=X",
         "horizon": "two_days",
         "v1_reference": "FLAT",
-        "trial": "FLAT",
+        "trial": "UP",
         "issued": null,
         "status": "FROZEN",
         "changed_vs_v1": null,
@@ -84,7 +84,7 @@
           "no_baseline_edge",
           "unstable_halves"
         ],
-        "record": "data/cards/v2/EURJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/EURJPY=X/2026-12-31.json"
       },
       {
         "symbol": "EURJPY=X",
@@ -97,7 +97,7 @@
         "reasons": [
           "no_baseline_edge"
         ],
-        "record": "data/cards/v2/EURJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/EURJPY=X/2026-12-31.json"
       },
       {
         "symbol": "CHFJPY=X",
@@ -111,20 +111,20 @@
           "no_baseline_edge",
           "unstable_halves"
         ],
-        "record": "data/cards/v2/CHFJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/CHFJPY=X/2026-12-31.json"
       },
       {
         "symbol": "CHFJPY=X",
         "horizon": "two_days",
         "v1_reference": "UP",
-        "trial": "UP",
+        "trial": "FLAT",
         "issued": null,
         "status": "FROZEN",
         "changed_vs_v1": null,
         "reasons": [
           "no_baseline_edge"
         ],
-        "record": "data/cards/v2/CHFJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/CHFJPY=X/2026-12-31.json"
       },
       {
         "symbol": "CHFJPY=X",
@@ -138,13 +138,13 @@
           "no_baseline_edge",
           "unstable_halves"
         ],
-        "record": "data/cards/v2/CHFJPY=X/2026-12-30.json"
+        "record": "data/cards/v2/CHFJPY=X/2026-12-31.json"
       },
       {
         "symbol": "GC=F",
         "horizon": "next_day",
-        "v1_reference": "DOWN",
-        "trial": "DOWN",
+        "v1_reference": "FLAT",
+        "trial": "UP",
         "issued": null,
         "status": "FROZEN",
         "changed_vs_v1": true,
@@ -152,26 +152,12 @@
           "no_baseline_edge",
           "unstable_halves"
         ],
-        "record": "data/cards/v2/GC=F/2026-12-30.json"
+        "record": "data/cards/v2/GC=F/2026-12-31.json"
       },
       {
         "symbol": "GC=F",
         "horizon": "two_days",
-        "v1_reference": "DOWN",
-        "trial": "DOWN",
-        "issued": null,
-        "status": "FROZEN",
-        "changed_vs_v1": null,
-        "reasons": [
-          "no_baseline_edge",
-          "unstable_halves"
-        ],
-        "record": "data/cards/v2/GC=F/2026-12-30.json"
-      },
-      {
-        "symbol": "GC=F",
-        "horizon": "one_month",
-        "v1_reference": "DOWN",
+        "v1_reference": "FLAT",
         "trial": "UP",
         "issued": null,
         "status": "FROZEN",
@@ -180,7 +166,21 @@
           "no_baseline_edge",
           "unstable_halves"
         ],
-        "record": "data/cards/v2/GC=F/2026-12-30.json"
+        "record": "data/cards/v2/GC=F/2026-12-31.json"
+      },
+      {
+        "symbol": "GC=F",
+        "horizon": "one_month",
+        "v1_reference": "FLAT",
+        "trial": "UP",
+        "issued": null,
+        "status": "FROZEN",
+        "changed_vs_v1": null,
+        "reasons": [
+          "no_baseline_edge",
+          "unstable_halves"
+        ],
+        "record": "data/cards/v2/GC=F/2026-12-31.json"
       },
       {
         "symbol": "7974.T",
@@ -619,63 +619,64 @@
     ]
   },
   "brief_type": "market_farm_handoff",
-  "generated_at_jst": "2027-01-01T03:35:45.015762+09:00",
+  "generated_at_jst": "2027-01-02T03:48:36.144824+09:00",
   "generated_by": "evening",
   "timezone": "Asia/Tokyo",
-  "workflow_commit_sha": "a46c197458534b230ae318156f2df8bc0ba4eff6",
+  "workflow_commit_sha": "824c76f9b5782cfac64695859d2412aabd414a79",
   "date_semantics": {
-    "brief_date": "2027-01-01",
+    "brief_date": "2027-01-02",
     "brief_date_means": "handoff generation date, not a universal market price date",
     "market_dates": {
       "dates_present": [
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
       "earliest": "2026-12-30",
-      "latest": "2026-12-30",
-      "single_market_date": "2026-12-30",
+      "latest": "2026-12-31",
+      "single_market_date": null,
       "note": "Each asset keeps its own market_date. Never describe generated_at as the price date."
     },
-    "latest_state_run_at_jst": "2027-01-01T03:35:44.251131+09:00",
-    "cards_index_updated_at": "2026-12-31T18:35:44.228801+00:00",
-    "research_report_generated_at": "2026-12-31T18:35:44.986761+00:00"
+    "latest_state_run_at_jst": "2027-01-02T03:48:35.126502+09:00",
+    "cards_index_updated_at": "2027-01-01T18:48:35.096634+00:00",
+    "research_report_generated_at": "2027-01-01T18:48:36.122031+00:00"
   },
   "snapshot_consistency": {
     "status": "CONSISTENT",
-    "latest_state_run_at_jst": "2027-01-01T03:35:44.251131+09:00",
+    "latest_state_run_at_jst": "2027-01-02T03:48:35.126502+09:00",
     "latest_state_session": "evening",
     "mismatches": [],
     "authority_rule": "Use current_analysis asset rows for the current snapshot. Use frozen prediction cards for historical predictions/outcomes. state.json is fallback/history, not authority over a newer analysis."
   },
   "current_analysis": {
     "regime": {
-      "risk_off": -0.12584435833594387,
-      "oil_pressure": -0.47308489886393135,
+      "risk_off": 0.5433388724884975,
+      "oil_pressure": -0.025833322931178015,
       "japan_risk": -0.043050518622662404,
-      "usd_rate_pressure": 0.061083583383894524
+      "usd_rate_pressure": 0.16701135209307205
     },
     "assets": [
       {
         "symbol": "USDJPY=X",
         "name": "ドル円",
         "kind": "fx",
-        "price": 162.73599243164062,
-        "market_date": "2026-12-30",
-        "day_change": 0.0009410570904526683,
-        "direction_score": 0.5654976272249634,
-        "direction_meter": 57,
+        "price": 162.427001953125,
+        "market_date": "2026-12-31",
+        "day_change": -0.0018987224270342606,
+        "direction_score": 0.5817835079336084,
+        "direction_meter": 58,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
           "version": "farm-2.0",
-          "anchor": "2026-12-30",
-          "frozen_at": "2027-01-01T03:35:43.273229+09:00",
+          "anchor": "2026-12-31",
+          "frozen_at": "2027-01-02T03:48:34.625904+09:00",
           "v1": {
             "direction": "UP",
             "decision": "FORECAST",
-            "evidence_strength": 0.12993589138802988,
+            "evidence_strength": 0.15004508044634496,
             "factor_agreement": 1.0,
             "reason": null,
-            "meter": 0.5654976272249634
+            "meter": 0.5817835079336084
           },
           "forecasts": {
             "next_day": {
@@ -689,23 +690,18 @@
                 "rebuilt": 494,
                 "forward": 2
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
                 "UP",
                 "FLAT"
               ],
-              "analog_n": 392,
+              "analog_n": 393,
               "analog_counts": {
                 "DOWN": 113,
-                "FLAT": 142,
+                "FLAT": 143,
                 "UP": 137
               },
               "last_cases": [
-                [
-                  "2026-12-16",
-                  "UP",
-                  "rebuilt"
-                ],
                 [
                   "2026-12-17",
                   "DOWN",
@@ -715,19 +711,24 @@
                   "2026-12-29",
                   "FLAT",
                   "rebuilt"
+                ],
+                [
+                  "2026-12-30",
+                  "FLAT",
+                  "rebuilt"
                 ]
               ],
               "walk_forward": {
                 "n": 1229,
                 "hits": {
                   "trial": 483,
-                  "majority": 447,
+                  "majority": 446,
                   "momentum": 444,
-                  "UP": 470,
+                  "UP": 469,
                   "DOWN": 348,
-                  "FLAT": 411
+                  "FLAT": 412
                 },
-                "lead_hits": 13,
+                "lead_hits": 14,
                 "paired_old": {
                   "n": 0,
                   "trial": 0,
@@ -736,7 +737,7 @@
               },
               "half_leads_vs_majority": [
                 12,
-                24
+                25
               ],
               "forward": {
                 "settled": 2,
@@ -763,26 +764,21 @@
               "train_n": 1365,
               "sources": {
                 "replay": 870,
-                "rebuilt": 491,
-                "forward": 4
+                "rebuilt": 490,
+                "forward": 5
               },
-              "last_known": "2027-01-01T03:35:42.691054+09:00",
+              "last_known": "2027-01-02T03:48:33.868639+09:00",
               "context": [
                 "UP",
                 "FLAT"
               ],
-              "analog_n": 391,
+              "analog_n": 392,
               "analog_counts": {
                 "DOWN": 106,
                 "UP": 130,
-                "FLAT": 155
+                "FLAT": 156
               },
               "last_cases": [
-                [
-                  "2026-12-10",
-                  "FLAT",
-                  "rebuilt"
-                ],
                 [
                   "2026-12-16",
                   "FLAT",
@@ -792,35 +788,40 @@
                   "2026-12-17",
                   "FLAT",
                   "rebuilt"
+                ],
+                [
+                  "2026-12-29",
+                  "FLAT",
+                  "forward"
                 ]
               ],
               "walk_forward": {
                 "n": 617,
                 "hits": {
-                  "trial": 239,
+                  "trial": 237,
                   "majority": 232,
-                  "momentum": 214,
+                  "momentum": 218,
                   "UP": 239,
-                  "DOWN": 161,
-                  "FLAT": 217
+                  "DOWN": 166,
+                  "FLAT": 212
                 },
-                "lead_hits": 0,
+                "lead_hits": -2,
                 "paired_old": {
                   "n": 1,
-                  "trial": 0,
+                  "trial": 1,
                   "old": 0
                 }
               },
               "half_leads_vs_majority": [
                 -4,
-                11
+                9
               ],
               "forward": {
-                "settled": 4,
+                "settled": 5,
                 "issued": 0,
                 "hits": 0,
-                "shadow_n": 4,
-                "shadow_hits": 2,
+                "shadow_n": 5,
+                "shadow_hits": 3,
                 "actual_on_issued": {},
                 "last_miss": [
                   "2026-12-23",
@@ -842,7 +843,7 @@
                 "replay": 870,
                 "rebuilt": 477
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
                 "UP",
                 "FLAT"
@@ -873,11 +874,11 @@
               "walk_forward": {
                 "n": 62,
                 "hits": {
-                  "trial": 23,
-                  "majority": 28,
-                  "momentum": 25,
-                  "UP": 30,
-                  "DOWN": 16,
+                  "trial": 24,
+                  "majority": 29,
+                  "momentum": 29,
+                  "UP": 31,
+                  "DOWN": 15,
                   "FLAT": 16
                 },
                 "lead_hits": -7,
@@ -905,21 +906,21 @@
             }
           },
           "proxy_dates": {
-            "oil": "2026-12-30",
-            "vix": "2026-12-30",
-            "sp500": "2026-12-30",
+            "oil": "2026-12-31",
+            "vix": "2026-12-31",
+            "sp500": "2026-12-31",
             "nikkei": "2026-12-30",
-            "us10y": "2026-12-30",
-            "dxy": "2026-12-30"
+            "us10y": "2026-12-31",
+            "dxy": "2026-12-31"
           },
-          "record": "data/cards/v2/USDJPY=X/2026-12-30.json",
+          "record": "data/cards/v2/USDJPY=X/2026-12-31.json",
           "status": "FROZEN",
           "frozen_inputs": {
-            "price_score": 0.05861084728932269,
-            "macro_score": -0.03387010154193634,
+            "price_score": 0.05686942010476654,
+            "macro_score": 0.03415916516735805,
             "news_status": "OK",
-            "news_score": 0.5,
-            "reference_price": 162.73599243164062
+            "news_score": 0.625,
+            "reference_price": 162.427001953125
           }
         },
         "discovery": {
@@ -948,11 +949,11 @@
         "evidence_strength": null,
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge",
-        "price_score": 0.05861084728932269,
-        "news_score": 0.5,
+        "price_score": 0.05686942010476654,
+        "news_score": 0.625,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": -0.03387010154193634,
+        "macro_score": 0.03415916516735805,
         "data_status": "OK",
         "error": null
       },
@@ -960,28 +961,28 @@
         "symbol": "EURJPY=X",
         "name": "ユーロ円",
         "kind": "fx",
-        "price": 172.94000244140625,
-        "market_date": "2026-12-30",
-        "day_change": -0.003503363302625462,
-        "direction_score": 0.5450030281030214,
+        "price": 172.1230010986328,
+        "market_date": "2026-12-31",
+        "day_change": -0.0047241894948524266,
+        "direction_score": 0.5454155467200377,
         "direction_meter": 55,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
           "version": "farm-2.0",
-          "anchor": "2026-12-30",
-          "frozen_at": "2027-01-01T03:35:43.338929+09:00",
+          "anchor": "2026-12-31",
+          "frozen_at": "2027-01-02T03:48:34.716694+09:00",
           "v1": {
             "direction": "FLAT",
             "decision": "FORECAST",
-            "evidence_strength": 0.13045427861690356,
-            "factor_agreement": 1.0,
+            "evidence_strength": 0.16005520511969015,
+            "factor_agreement": 0.5,
             "reason": null,
-            "meter": 0.5450030281030214
+            "meter": 0.5454155467200377
           },
           "forecasts": {
             "next_day": {
-              "candidate": "FLAT",
+              "candidate": "UP",
               "blocks": [
                 "unstable_halves"
               ],
@@ -991,45 +992,45 @@
                 "rebuilt": 494,
                 "forward": 2
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
-                "FLAT",
+                "DOWN",
                 "FLAT"
               ],
-              "analog_n": 381,
+              "analog_n": 247,
               "analog_counts": {
-                "FLAT": 162,
-                "DOWN": 91,
-                "UP": 128
+                "UP": 104,
+                "DOWN": 73,
+                "FLAT": 70
               },
               "last_cases": [
                 [
-                  "2026-12-11",
+                  "2026-12-04",
                   "FLAT",
                   "rebuilt"
                 ],
                 [
-                  "2026-12-14",
-                  "FLAT",
+                  "2026-12-07",
+                  "UP",
                   "rebuilt"
                 ],
                 [
-                  "2026-12-29",
-                  "DOWN",
+                  "2026-12-28",
+                  "FLAT",
                   "rebuilt"
                 ]
               ],
               "walk_forward": {
                 "n": 1218,
                 "hits": {
-                  "trial": 458,
-                  "majority": 431,
+                  "trial": 460,
+                  "majority": 430,
                   "momentum": 433,
-                  "UP": 431,
-                  "DOWN": 358,
+                  "UP": 430,
+                  "DOWN": 359,
                   "FLAT": 429
                 },
-                "lead_hits": 25,
+                "lead_hits": 27,
                 "paired_old": {
                   "n": 2,
                   "trial": 1,
@@ -1038,7 +1039,7 @@
               },
               "half_leads_vs_majority": [
                 -8,
-                35
+                38
               ],
               "forward": {
                 "settled": 2,
@@ -1057,7 +1058,7 @@
               "direction": null
             },
             "two_days": {
-              "candidate": "FLAT",
+              "candidate": "UP",
               "blocks": [
                 "no_baseline_edge",
                 "unstable_halves"
@@ -1065,69 +1066,69 @@
               "train_n": 1365,
               "sources": {
                 "replay": 870,
-                "rebuilt": 491,
-                "forward": 4
+                "rebuilt": 490,
+                "forward": 5
               },
-              "last_known": "2027-01-01T03:35:42.691054+09:00",
+              "last_known": "2027-01-02T03:48:33.868639+09:00",
               "context": [
-                "FLAT",
+                "DOWN",
                 "FLAT"
               ],
-              "analog_n": 380,
+              "analog_n": 247,
               "analog_counts": {
-                "FLAT": 144,
-                "DOWN": 105,
-                "UP": 131
+                "UP": 102,
+                "FLAT": 77,
+                "DOWN": 68
               },
               "last_cases": [
                 [
-                  "2026-12-09",
-                  "DOWN",
-                  "rebuilt"
-                ],
-                [
-                  "2026-12-11",
+                  "2026-12-04",
                   "FLAT",
                   "rebuilt"
                 ],
                 [
-                  "2026-12-14",
-                  "FLAT",
+                  "2026-12-07",
+                  "UP",
                   "rebuilt"
+                ],
+                [
+                  "2026-12-28",
+                  "FLAT",
+                  "forward"
                 ]
               ],
               "walk_forward": {
                 "n": 613,
                 "hits": {
                   "trial": 204,
-                  "majority": 214,
-                  "momentum": 203,
-                  "UP": 209,
-                  "DOWN": 172,
-                  "FLAT": 232
+                  "majority": 220,
+                  "momentum": 196,
+                  "UP": 221,
+                  "DOWN": 182,
+                  "FLAT": 210
                 },
-                "lead_hits": -28,
+                "lead_hits": -17,
                 "paired_old": {
-                  "n": 2,
+                  "n": 3,
                   "trial": 0,
                   "old": 1
                 }
               },
               "half_leads_vs_majority": [
                 -13,
-                3
+                -3
               ],
               "forward": {
-                "settled": 4,
+                "settled": 5,
                 "issued": 0,
                 "hits": 0,
-                "shadow_n": 4,
+                "shadow_n": 5,
                 "shadow_hits": 0,
                 "actual_on_issued": {},
                 "last_miss": [
-                  "2026-12-28",
-                  "UP",
-                  "FLAT"
+                  "2026-12-29",
+                  "FLAT",
+                  "DOWN"
                 ]
               },
               "decision": "ABSTAIN",
@@ -1143,31 +1144,31 @@
                 "replay": 870,
                 "rebuilt": 477
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
-                "FLAT",
+                "DOWN",
                 "FLAT"
               ],
-              "analog_n": 376,
+              "analog_n": 244,
               "analog_counts": {
-                "FLAT": 134,
-                "UP": 170,
-                "DOWN": 72
+                "UP": 122,
+                "DOWN": 50,
+                "FLAT": 72
               },
               "last_cases": [
                 [
-                  "2026-11-10",
+                  "2026-11-25",
+                  "FLAT",
+                  "rebuilt"
+                ],
+                [
+                  "2026-11-26",
                   "DOWN",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-11",
-                  "DOWN",
-                  "rebuilt"
-                ],
-                [
-                  "2026-11-16",
-                  "DOWN",
+                  "2026-11-30",
+                  "FLAT",
                   "rebuilt"
                 ]
               ],
@@ -1176,7 +1177,7 @@
                 "hits": {
                   "trial": 27,
                   "majority": 22,
-                  "momentum": 15,
+                  "momentum": 16,
                   "UP": 23,
                   "DOWN": 10,
                   "FLAT": 29
@@ -1206,21 +1207,21 @@
             }
           },
           "proxy_dates": {
-            "oil": "2026-12-30",
-            "vix": "2026-12-30",
-            "sp500": "2026-12-30",
+            "oil": "2026-12-31",
+            "vix": "2026-12-31",
+            "sp500": "2026-12-31",
             "nikkei": "2026-12-30",
-            "us10y": "2026-12-30",
-            "dxy": "2026-12-30"
+            "us10y": "2026-12-31",
+            "dxy": "2026-12-31"
           },
-          "record": "data/cards/v2/EURJPY=X/2026-12-30.json",
+          "record": "data/cards/v2/EURJPY=X/2026-12-31.json",
           "status": "FROZEN",
           "frozen_inputs": {
-            "price_score": -0.03280823810476402,
-            "macro_score": -0.012631178037760062,
+            "price_score": -0.050583223838041036,
+            "macro_score": -0.028200276541672,
             "news_status": "OK",
-            "news_score": 0.625,
-            "reference_price": 172.94000244140625
+            "news_score": 0.7142857142857143,
+            "reference_price": 172.1230010986328
           }
         },
         "discovery": {
@@ -1249,11 +1250,11 @@
         "evidence_strength": null,
         "factor_agreement": null,
         "decision_reason": "unstable_halves",
-        "price_score": -0.03280823810476402,
-        "news_score": 0.625,
+        "price_score": -0.050583223838041036,
+        "news_score": 0.7142857142857143,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": -0.012631178037760062,
+        "macro_score": -0.028200276541672,
         "data_status": "OK",
         "error": null
       },
@@ -1261,24 +1262,24 @@
         "symbol": "CHFJPY=X",
         "name": "スイスフラン円",
         "kind": "fx",
-        "price": 187.4983673095703,
-        "market_date": "2026-12-30",
-        "day_change": -0.003299166886143401,
-        "direction_score": 0.5613011716740123,
-        "direction_meter": 56,
+        "price": 186.89901733398438,
+        "market_date": "2026-12-31",
+        "day_change": -0.0031965610377628906,
+        "direction_score": 0.5666254188057499,
+        "direction_meter": 57,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
           "version": "farm-2.0",
-          "anchor": "2026-12-30",
-          "frozen_at": "2027-01-01T03:35:43.404800+09:00",
+          "anchor": "2026-12-31",
+          "frozen_at": "2027-01-02T03:48:34.808654+09:00",
           "v1": {
             "direction": "UP",
             "decision": "FORECAST",
-            "evidence_strength": 0.11897699749316533,
+            "evidence_strength": 0.12186182307328353,
             "factor_agreement": 1.0,
             "reason": null,
-            "meter": 0.5613011716740123
+            "meter": 0.5666254188057499
           },
           "forecasts": {
             "next_day": {
@@ -1293,31 +1294,31 @@
                 "rebuilt": 494,
                 "forward": 2
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
                 "FLAT",
-                "FLAT"
+                "UP"
               ],
-              "analog_n": 180,
+              "analog_n": 128,
               "analog_counts": {
-                "FLAT": 76,
-                "UP": 59,
-                "DOWN": 45
+                "FLAT": 46,
+                "DOWN": 44,
+                "UP": 38
               },
               "last_cases": [
                 [
-                  "2026-10-30",
-                  "DOWN",
+                  "2026-10-16",
+                  "UP",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-11",
-                  "DOWN",
+                  "2026-10-19",
+                  "FLAT",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-26",
-                  "DOWN",
+                  "2026-11-02",
+                  "UP",
                   "rebuilt"
                 ]
               ],
@@ -1327,8 +1328,8 @@
                   "trial": 451,
                   "majority": 449,
                   "momentum": 449,
-                  "UP": 426,
-                  "DOWN": 359,
+                  "UP": 425,
+                  "DOWN": 360,
                   "FLAT": 453
                 },
                 "lead_hits": -2,
@@ -1359,76 +1360,76 @@
               "direction": null
             },
             "two_days": {
-              "candidate": "UP",
+              "candidate": "FLAT",
               "blocks": [
                 "no_baseline_edge"
               ],
               "train_n": 1365,
               "sources": {
                 "replay": 870,
-                "rebuilt": 491,
-                "forward": 4
+                "rebuilt": 490,
+                "forward": 5
               },
-              "last_known": "2027-01-01T03:35:42.691054+09:00",
+              "last_known": "2027-01-02T03:48:33.868639+09:00",
               "context": [
                 "FLAT",
-                "FLAT"
+                "UP"
               ],
-              "analog_n": 180,
+              "analog_n": 128,
               "analog_counts": {
-                "FLAT": 69,
-                "UP": 70,
-                "DOWN": 41
+                "DOWN": 43,
+                "FLAT": 49,
+                "UP": 36
               },
               "last_cases": [
                 [
-                  "2026-10-30",
+                  "2026-10-16",
                   "UP",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-11",
-                  "DOWN",
+                  "2026-10-19",
+                  "FLAT",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-26",
-                  "DOWN",
+                  "2026-11-02",
+                  "UP",
                   "rebuilt"
                 ]
               ],
               "walk_forward": {
                 "n": 620,
                 "hits": {
-                  "trial": 232,
+                  "trial": 236,
                   "majority": 228,
-                  "momentum": 210,
+                  "momentum": 218,
                   "UP": 234,
-                  "DOWN": 179,
-                  "FLAT": 207
+                  "DOWN": 168,
+                  "FLAT": 218
                 },
-                "lead_hits": -2,
+                "lead_hits": 2,
                 "paired_old": {
-                  "n": 2,
+                  "n": 3,
                   "trial": 1,
                   "old": 1
                 }
               },
               "half_leads_vs_majority": [
                 3,
-                1
+                5
               ],
               "forward": {
-                "settled": 4,
+                "settled": 5,
                 "issued": 0,
                 "hits": 0,
-                "shadow_n": 4,
+                "shadow_n": 5,
                 "shadow_hits": 2,
                 "actual_on_issued": {},
                 "last_miss": [
-                  "2026-12-24",
+                  "2026-12-29",
                   "FLAT",
-                  "UP"
+                  "DOWN"
                 ]
               },
               "decision": "ABSTAIN",
@@ -1445,43 +1446,43 @@
                 "replay": 870,
                 "rebuilt": 477
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
                 "FLAT",
-                "FLAT"
+                "UP"
               ],
-              "analog_n": 180,
+              "analog_n": 128,
               "analog_counts": {
-                "FLAT": 75,
-                "UP": 78,
-                "DOWN": 27
+                "FLAT": 48,
+                "UP": 57,
+                "DOWN": 23
               },
               "last_cases": [
                 [
-                  "2026-10-30",
+                  "2026-10-16",
                   "FLAT",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-11",
-                  "DOWN",
+                  "2026-10-19",
+                  "FLAT",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-26",
-                  "DOWN",
+                  "2026-11-02",
+                  "FLAT",
                   "rebuilt"
                 ]
               ],
               "walk_forward": {
                 "n": 62,
                 "hits": {
-                  "trial": 27,
-                  "majority": 28,
+                  "trial": 26,
+                  "majority": 27,
                   "momentum": 24,
-                  "UP": 30,
+                  "UP": 29,
                   "DOWN": 16,
-                  "FLAT": 16
+                  "FLAT": 17
                 },
                 "lead_hits": -3,
                 "paired_old": {
@@ -1508,21 +1509,21 @@
             }
           },
           "proxy_dates": {
-            "oil": "2026-12-30",
-            "vix": "2026-12-30",
-            "sp500": "2026-12-30",
+            "oil": "2026-12-31",
+            "vix": "2026-12-31",
+            "sp500": "2026-12-31",
             "nikkei": "2026-12-30",
-            "us10y": "2026-12-30",
-            "dxy": "2026-12-30"
+            "us10y": "2026-12-31",
+            "dxy": "2026-12-31"
           },
-          "record": "data/cards/v2/CHFJPY=X/2026-12-30.json",
+          "record": "data/cards/v2/CHFJPY=X/2026-12-31.json",
           "status": "FROZEN",
           "frozen_inputs": {
-            "price_score": 0.013600891202534495,
-            "macro_score": -0.02318927650294575,
+            "price_score": 0.005623934226849428,
+            "macro_score": 0.078583651993506,
             "news_status": "OK",
             "news_score": 0.625,
-            "reference_price": 187.4983673095703
+            "reference_price": 186.89901733398438
           }
         },
         "discovery": {
@@ -1551,11 +1552,11 @@
         "evidence_strength": null,
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
-        "price_score": 0.013600891202534495,
+        "price_score": 0.005623934226849428,
         "news_score": 0.625,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": -0.02318927650294575,
+        "macro_score": 0.078583651993506,
         "data_status": "OK",
         "error": null
       },
@@ -1563,28 +1564,28 @@
         "symbol": "GC=F",
         "name": "金",
         "kind": "commodity",
-        "price": 3533.60009765625,
-        "market_date": "2026-12-30",
-        "day_change": -0.008585335821455264,
-        "direction_score": 0.4384181298707627,
-        "direction_meter": 44,
+        "price": 3596.699951171875,
+        "market_date": "2026-12-31",
+        "day_change": 0.01785710090892212,
+        "direction_score": 0.5028085223111185,
+        "direction_meter": 50,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
           "version": "farm-2.0",
-          "anchor": "2026-12-30",
-          "frozen_at": "2027-01-01T03:35:43.469133+09:00",
+          "anchor": "2026-12-31",
+          "frozen_at": "2027-01-02T03:48:34.897760+09:00",
           "v1": {
-            "direction": "DOWN",
+            "direction": "FLAT",
             "decision": "FORECAST",
-            "evidence_strength": 0.2825384001118906,
-            "factor_agreement": 0.5,
+            "evidence_strength": 0.31797939765397376,
+            "factor_agreement": 0.6666666666666666,
             "reason": null,
-            "meter": 0.4384181298707627
+            "meter": 0.5028085223111185
           },
           "forecasts": {
             "next_day": {
-              "candidate": "DOWN",
+              "candidate": "UP",
               "blocks": [
                 "no_baseline_edge",
                 "unstable_halves"
@@ -1595,45 +1596,45 @@
                 "rebuilt": 481,
                 "forward": 2
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
                 "DOWN",
-                "FLAT"
+                "UP"
               ],
-              "analog_n": 150,
+              "analog_n": 163,
               "analog_counts": {
-                "DOWN": 60,
-                "UP": 56,
-                "FLAT": 34
+                "UP": 79,
+                "FLAT": 27,
+                "DOWN": 57
               },
               "last_cases": [
                 [
-                  "2026-10-30",
-                  "UP",
-                  "rebuilt"
-                ],
-                [
-                  "2026-11-04",
-                  "UP",
-                  "rebuilt"
-                ],
-                [
-                  "2026-11-11",
+                  "2026-11-24",
                   "DOWN",
+                  "rebuilt"
+                ],
+                [
+                  "2026-11-25",
+                  "UP",
+                  "rebuilt"
+                ],
+                [
+                  "2026-12-16",
+                  "UP",
                   "rebuilt"
                 ]
               ],
               "walk_forward": {
                 "n": 1192,
                 "hits": {
-                  "trial": 515,
+                  "trial": 514,
                   "majority": 535,
-                  "momentum": 479,
+                  "momentum": 478,
                   "UP": 535,
                   "DOWN": 446,
                   "FLAT": 211
                 },
-                "lead_hits": -20,
+                "lead_hits": -21,
                 "paired_old": {
                   "n": 2,
                   "trial": 1,
@@ -1642,7 +1643,7 @@
               },
               "half_leads_vs_majority": [
                 -5,
-                -15
+                -16
               ],
               "forward": {
                 "settled": 2,
@@ -1661,7 +1662,7 @@
               "direction": null
             },
             "two_days": {
-              "candidate": "DOWN",
+              "candidate": "UP",
               "blocks": [
                 "no_baseline_edge",
                 "unstable_halves"
@@ -1669,64 +1670,64 @@
               "train_n": 1321,
               "sources": {
                 "replay": 839,
-                "rebuilt": 478,
-                "forward": 4
+                "rebuilt": 477,
+                "forward": 5
               },
-              "last_known": "2027-01-01T03:35:42.691054+09:00",
+              "last_known": "2027-01-02T03:48:33.868639+09:00",
               "context": [
                 "DOWN",
-                "FLAT"
+                "UP"
               ],
-              "analog_n": 150,
+              "analog_n": 163,
               "analog_counts": {
-                "UP": 58,
                 "FLAT": 26,
-                "DOWN": 66
+                "UP": 80,
+                "DOWN": 57
               },
               "last_cases": [
                 [
-                  "2026-10-30",
+                  "2026-11-24",
                   "UP",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-04",
-                  "FLAT",
+                  "2026-11-25",
+                  "UP",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-11",
-                  "DOWN",
+                  "2026-12-16",
+                  "UP",
                   "rebuilt"
                 ]
               ],
               "walk_forward": {
                 "n": 600,
                 "hits": {
-                  "trial": 243,
-                  "majority": 263,
-                  "momentum": 242,
-                  "UP": 269,
-                  "DOWN": 242,
-                  "FLAT": 89
+                  "trial": 241,
+                  "majority": 255,
+                  "momentum": 241,
+                  "UP": 261,
+                  "DOWN": 232,
+                  "FLAT": 107
                 },
-                "lead_hits": -26,
+                "lead_hits": -20,
                 "paired_old": {
                   "n": 2,
-                  "trial": 1,
+                  "trial": 0,
                   "old": 1
                 }
               },
               "half_leads_vs_majority": [
                 -7,
-                -13
+                -7
               ],
               "forward": {
-                "settled": 4,
+                "settled": 5,
                 "issued": 0,
                 "hits": 0,
-                "shadow_n": 4,
-                "shadow_hits": 1,
+                "shadow_n": 5,
+                "shadow_hits": 2,
                 "actual_on_issued": {},
                 "last_miss": [
                   "2026-12-28",
@@ -1748,42 +1749,42 @@
                 "replay": 839,
                 "rebuilt": 464
               },
-              "last_known": "2026-12-31T12:00:00+09:00",
+              "last_known": "2027-01-01T12:00:00+09:00",
               "context": [
                 "DOWN",
-                "FLAT"
+                "UP"
               ],
-              "analog_n": 150,
+              "analog_n": 162,
               "analog_counts": {
-                "UP": 63,
-                "FLAT": 26,
-                "DOWN": 61
+                "DOWN": 55,
+                "FLAT": 25,
+                "UP": 82
               },
               "last_cases": [
                 [
-                  "2026-10-30",
+                  "2026-11-23",
                   "DOWN",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-04",
-                  "DOWN",
+                  "2026-11-24",
+                  "UP",
                   "rebuilt"
                 ],
                 [
-                  "2026-11-11",
-                  "DOWN",
+                  "2026-11-25",
+                  "UP",
                   "rebuilt"
                 ]
               ],
               "walk_forward": {
                 "n": 60,
                 "hits": {
-                  "trial": 28,
-                  "majority": 31,
-                  "momentum": 32,
-                  "UP": 33,
-                  "DOWN": 20,
+                  "trial": 26,
+                  "majority": 29,
+                  "momentum": 29,
+                  "UP": 31,
+                  "DOWN": 22,
                   "FLAT": 7
                 },
                 "lead_hits": -5,
@@ -1811,21 +1812,21 @@
             }
           },
           "proxy_dates": {
-            "oil": "2026-12-30",
-            "vix": "2026-12-30",
-            "sp500": "2026-12-30",
+            "oil": "2026-12-31",
+            "vix": "2026-12-31",
+            "sp500": "2026-12-31",
             "nikkei": "2026-12-30",
-            "us10y": "2026-12-30",
-            "dxy": "2026-12-30"
+            "us10y": "2026-12-31",
+            "dxy": "2026-12-31"
           },
-          "record": "data/cards/v2/GC=F/2026-12-30.json",
+          "record": "data/cards/v2/GC=F/2026-12-31.json",
           "status": "FROZEN",
           "frozen_inputs": {
-            "price_score": -0.28305928545698594,
-            "macro_score": -0.03372057334093401,
+            "price_score": -0.23005363216657843,
+            "macro_score": 0.08528618520466942,
             "news_status": "OK",
-            "news_score": 0.5,
-            "reference_price": 3533.60009765625
+            "news_score": 0.875,
+            "reference_price": 3596.699951171875
           }
         },
         "discovery": {
@@ -1854,11 +1855,11 @@
         "evidence_strength": null,
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
-        "price_score": -0.28305928545698594,
-        "news_score": 0.5,
+        "price_score": -0.23005363216657843,
+        "news_score": 0.875,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": -0.03372057334093401,
+        "macro_score": 0.08528618520466942,
         "data_status": "OK",
         "error": null
       },
@@ -1869,8 +1870,8 @@
         "price": 9707.0,
         "market_date": "2026-12-30",
         "day_change": 0.016652702136572994,
-        "direction_score": 0.7055536624422776,
-        "direction_meter": 71,
+        "direction_score": 0.6985074555738596,
+        "direction_meter": 70,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -2154,7 +2155,7 @@
         "news_score": 0.0,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       },
@@ -2165,8 +2166,8 @@
         "price": 2999.0,
         "market_date": "2026-12-30",
         "day_change": 0.0001667500416875356,
-        "direction_score": 0.5289885796293838,
-        "direction_meter": 53,
+        "direction_score": 0.5202114491383839,
+        "direction_meter": 52,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -2442,16 +2443,16 @@
               "verify_or_reject": "利ざやと与信費用を確認。調達費用や貸倒増で相殺なら棄却",
               "evidence": [
                 {
-                  "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ - Reuters",
-                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5",
-                  "at": "2026-12-31T12:19:39+00:00",
-                  "publisher": "https://www.reuters.com"
+                  "title": "野村證券の日銀見通しを変更 利上げ時期を12月に前倒しもターミナルレートは据え置き 野村證券・森田京平 - 野村證券",
+                  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjdXA3Q2FtaTBMaUNiX0tBTkRURHoyUm51VFYzUWdiZG9pY3FoYkh5c0hWMFU3anZMODhWa2dVYzh0b1dWRXBhbnZ6WURpSGVNbkRyczVyUmVwSWV0dFhv?oc=5",
+                  "at": "2026-12-30T08:00:00+00:00",
+                  "publisher": "https://www.nomura.co.jp"
                 },
                 {
-                  "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 - 野村證券",
-                  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
-                  "at": "2026-12-30T08:17:13+00:00",
-                  "publisher": "https://www.nomura.co.jp"
+                  "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ - Reuters",
+                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5",
+                  "at": "2026-12-30T23:01:04+00:00",
+                  "publisher": "https://www.reuters.com"
                 }
               ],
               "counterevidence": [],
@@ -2520,7 +2521,7 @@
         "news_score": 0.0,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       },
@@ -2531,8 +2532,8 @@
         "price": 9081.0,
         "market_date": "2026-12-30",
         "day_change": 0.04092159559834929,
-        "direction_score": 0.3790273602738209,
-        "direction_meter": 38,
+        "direction_score": 0.37209291638567243,
+        "direction_meter": 37,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -2801,16 +2802,16 @@
               "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
               "evidence": [
                 {
-                  "title": "米クセル・エナジー、名称非公表のハイパースケーラーとデータセンター向け20年電力供給契約 80億ドル投資 - BigGo ファイナンス",
-                  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaYkI2dWIwODRWRHVwOUZ6bHpjdVVNdFIyMDdJQTlXOEdVWUpYUjlFSmxBRnNUMi1zRm02MlVDYXhtU1o1Nlp6Y0RFU2hUNXBkOVpPTFdyNGktU0h6MVlpYW5rUWpidzhHTVdZZTJUem5LUDRC?oc=5",
-                  "at": "2026-12-31T17:05:00+00:00",
+                  "title": "メモリー受注は2029年まで埋まり、データセンターは地方県市で頓挫――2026年AI競争の真のボトルネック - BigGo ファイナンス",
+                  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaUtQOTV6OE1aeDVSSDZMblRIRV9XOHZfWlNoZ2hHam40RWZCYXU4Rm44RTdDUDVOSWQyLUdLWHRocFExcjdGQkJhdXhJTE8zOExZX2g1MjJpZw?oc=5",
+                  "at": "2027-01-01T17:08:00+00:00",
                   "publisher": "https://finance.biggo.jp"
                 },
                 {
-                  "title": "騒音や振動…「毎日耳鳴り、逃げ場ない」 データセンター建設反対運動、アメリカで拡大 - 西日本新聞me",
-                  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydjRNWjFzSU1HYjYweV9DeGVuelBRN0Myb2diOUhEVmZZS0FiTXlJekV2VFk0SHY1QkgwR3dRdkNHNllrcm1wTTEwcms1eHhFNDIzVXVB?oc=5",
-                  "at": "2026-12-30T21:01:00+00:00",
-                  "publisher": "https://www.nishinippon.co.jp"
+                  "title": "データセンター建設 米中それぞれの「計算外」 - 中日新聞Web",
+                  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMXhMNk45NUpmTjdiWU5YYUZXWVpCSm5CZHF5akktbElGXzNfZlVnYVhTSWZSM0kzX3JELTMxeXdIMUJIVmN5YlhRdjlNdHM2TjlVZA?oc=5",
+                  "at": "2027-01-01T11:42:00+00:00",
+                  "publisher": "https://www.chunichi.co.jp"
                 }
               ],
               "counterevidence": [],
@@ -2879,7 +2880,7 @@
         "news_score": 0.0,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       },
@@ -2890,8 +2891,8 @@
         "price": 973.7999877929688,
         "market_date": "2026-12-30",
         "day_change": 0.020647744168458937,
-        "direction_score": 0.405105479360075,
-        "direction_meter": 41,
+        "direction_score": 0.4189895452951144,
+        "direction_meter": 42,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -3181,10 +3182,10 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves,no_gain_vs_old",
         "price_score": -0.1713580315956112,
-        "news_score": -0.375,
+        "news_score": -0.125,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       },
@@ -3195,8 +3196,8 @@
         "price": 735.7999877929688,
         "market_date": "2026-12-30",
         "day_change": 0.014896534886853496,
-        "direction_score": 0.6876093141124097,
-        "direction_meter": 69,
+        "direction_score": 0.6814214497041733,
+        "direction_meter": 68,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -3466,16 +3467,16 @@
               "verify_or_reject": "設備発注と電磁鋼板の受注を確認。延期・在庫増なら棄却",
               "evidence": [
                 {
-                  "title": "ＡＩ産業に意欲、電力不足が課題｜四国新聞WEB朝刊 - 四国新聞",
-                  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uNFZrS2FPdkFCSURENy1yaW5MZ2otQ0lTcGY3NzZqbVd4VXZuWUswc3E4clBtb2JyUGxoNjhqS1JjM05NSWEzYW5fQndpMkU2M09UcXBvekViY2dSOFhfY2JYRVJsZFNnUDF6eGphR0JDbnJ3YUtJ0gF8QVVfeXFMTXllSnJ2M1VqdWFBV2hlUWlhNDlDX0YwdG5ORWZpN05PdXBZV21ZX0NfUEVqS3cxSHhKM1BmUGt5cXhWZlM2UVdvN3JaNEw2LWVHeFVaOEVMeG9zSTZLVXlTOVVKTWZsMnMzRDhtNDQ2MTE3SVNsYmszeUphVw?oc=5",
-                  "at": "2026-12-31T15:19:02+00:00",
-                  "publisher": "https://www.shikoku-np.co.jp"
-                },
-                {
                   "title": "北朝鮮のAI産業育成と電力不足―大規模モデル開発に必要な電力とサイバー攻撃における既存AIの利用 #エキスパートトピ - Yahoo!ニュース",
                   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG1yS0Z4aEp2T2tGZkM1VldVRG1qZ0hzd05mbmlXaElScElWQ0VCVktKQVZRSXNKR2xyNzVCdkxOU0RqUjV3WERENi02Z1VmU2pmczlkRlRYV196eVVZNTI2Y0lDb0gxYUoxRHZ2TEhpZEs0eEU3MTczbFFZUGE4QV9ZYnhLYWYy?oc=5",
                   "at": "2026-12-30T22:01:14+00:00",
                   "publisher": "https://news.yahoo.co.jp"
+                },
+                {
+                  "title": "送電網建設用機械化建設機器の世界市場（2026年～2032年）、市場規模（基礎工事用機械、鉄塔架設用機械、導体架設用機械、保守・点検用機械）・分析レポートを発表 - アットプレス",
+                  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NaVo5MUU3R0NaMmpCZ3MtVmQ5VnhkWllJU0JJZVdCZHRBYzUxYlVDWWt4UXRiQTdTQXY5dWVVbkMwTndzZHYyS3hZQTk3MjQ?oc=5",
+                  "at": "2027-01-01T06:00:00+00:00",
+                  "publisher": "https://www.atpress.ne.jp"
                 }
               ],
               "counterevidence": [],
@@ -3541,10 +3542,10 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
         "price_score": 0.49169226892094214,
-        "news_score": 0.125,
+        "news_score": 0.14285714285714285,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       },
@@ -3555,7 +3556,7 @@
         "price": 1228.0,
         "market_date": "2026-12-30",
         "day_change": -0.05828220858895705,
-        "direction_score": 0.7313810941908631,
+        "direction_score": 0.7267073777661813,
         "direction_meter": 73,
         "direction": null,
         "direction_label": "見送り",
@@ -3832,30 +3833,30 @@
               "verify_or_reject": "採用案件と出荷を確認。実証実験止まりなら棄却",
               "evidence": [
                 {
-                  "title": "新春特集第1部：重大トレンド解説2027＝人手不足さらに深刻化 省力化への対応加速 - 日本食糧新聞・電子版",
-                  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tSzZDQWhoTjJEWUdiNWsyREZDREtNeGd1amFoaGYtRWlFRmVNbHhPbFByWUcycmM1MlQ3UFVodTJnVi1sTFVfSjE3N0VmRkhsNzlMcDQ4ZS1JU1ZmWV9qZ1R4elNKSVVj?oc=5",
-                  "at": "2026-12-31T15:07:19+00:00",
-                  "publisher": "https://news.nissyoku.co.jp"
+                  "title": "「人手不足で地元業者は限界」能登半島地震の復旧工事で続く“入札不調” 行方不明者の捜索にも影響 - TBS NEWS DIG",
+                  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0RTZRcU5BS1BsbUZ6WnJURzRsTUl6a3NKWmFKcTVOYnJHWF81clhJa3dFU0JJc1hpbHBHei1jVzFBc1A2dzJfcW9EOVVPVHQzeTlpb3RHMHZKYlUtWTJrTg?oc=5",
+                  "at": "2027-01-01T09:00:00+00:00",
+                  "publisher": "https://newsdig.tbs.co.jp"
                 },
                 {
-                  "title": "ベトナム求人市場、建設・製造で需要増 人手不足も深刻［経済］ - VIETJOベトナムニュース",
-                  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2UnZoSnM5bWpxRTR6dS0tVjZhVURucDA1NzJiejJESTFaR1pXbEFteVl4VFJsZWJJYUdTU0hTNjR2a0Q0b2g1MERSRnFDWHJBc1h6RzFLN0FOUlFKaHBVU3FrS3M?oc=5",
-                  "at": "2026-12-30T18:01:00+00:00",
-                  "publisher": "https://www.viet-jo.com"
+                  "title": "2027年の中小企業経営｜AI活用と人手不足対策を考える2つの視点｜稲川博 - JIJICO",
+                  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfaTZEYl9SWXBNTHpzQzd2NW5jRzBLOVBKbkg1V2JaVENpWmRxQzd1VzZnU21udkdZWV9Sa3ozMW4zSV9KbjN0VzlacUNyd0hEdDVQakRvZHpTeF9rOHAySFA2ZnBUdE03aUdz?oc=5",
+                  "at": "2027-01-01T01:00:27+00:00",
+                  "publisher": "https://mbp-japan.com"
                 }
               ],
               "counterevidence": [
                 {
-                  "title": "岩手県内の町内会、人手不足や活動縮小に悩む実情 運営見直し求める声も - 岩手日報",
-                  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IMXRiOEtZY0NJWUEzMFgtNGx4V3lSM3RZMmdadlpCTGgyQU5SREs0V0JyVnlLLTZmaTFkWFpGRi03Q25yZXhjNkNWOUsxUDZ0c0RtR3VBbXF6VVduWEl6TWpn?oc=5",
-                  "at": "2026-12-29T02:16:00+00:00",
-                  "publisher": "https://www.iwate-np.co.jp"
+                  "title": "官民連携スポットワーク「徳島マッチボックス」と県内全6商工会議所が連携協定を締結。商工会議所の伴走で地元企業の人手不足を解消！ - 山陽新聞",
+                  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQkhQR3hSRnJYRTZnN3RyU2xIem9oVUFvaGxXYmxLenJxZkx1WVVhVFh5QUxjS3ByMS1keTE1Z2p5NXhrdnJJcFJwM1B3NUVBM0E?oc=5",
+                  "at": "2027-01-01T08:00:26+00:00",
+                  "publisher": "https://www.sanyonews.jp"
                 },
                 {
-                  "title": "「建設分野向けフィジカルAI」関連銘柄を紹介！｢AI×機械｣で、建設現場での人手不足解消や効率化、安全性確保、技能の継承などを実現する注目の投資テーマ！ - ダイヤモンド・オンライン",
-                  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUZkdjMXAteGVRX3NyNHZCOEJrNmdxa2VmZjFLMDBKLWdiRmZwUnNkSDdpUlN3X0NtYlh3OFRzcnc5OHJmYXZEdFBpRFJmZXlIeEww?oc=5",
-                  "at": "2026-12-30T11:50:00+00:00",
-                  "publisher": "https://diamond.jp"
+                  "title": "新年特集号 人手不足解消へ 現場で広がるロボ導入 - 化学工業日報 電子版",
+                  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZ0lSNXR4bTN3ck9YeWljbnVkdC1uYXMzRWQ5UHFablVhYUtRaUExeEFOTDF4dlBnVGhGbkxJN1lfMGpLbllIQ0l2UnMxYnFnNy1v?oc=5",
+                  "at": "2026-12-31T22:26:01+00:00",
+                  "publisher": "https://chemicaldaily.com"
                 }
               ],
               "already_moved_5d": 0.11332728921124202,
@@ -3936,7 +3937,7 @@
         "news_score": 0.0,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       },
@@ -3947,8 +3948,8 @@
         "price": 2564.0,
         "market_date": "2026-12-30",
         "day_change": 0.009846396218983866,
-        "direction_score": 0.6505768181417892,
-        "direction_meter": 65,
+        "direction_score": 0.6425025977302651,
+        "direction_meter": 64,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -4220,16 +4221,16 @@
               "verify_or_reject": "顧客別受注と稼働時期を確かめる。関連受注なし、単価下落なら棄却",
               "evidence": [
                 {
-                  "title": "米クセル・エナジー、名称非公表のハイパースケーラーとデータセンター向け20年電力供給契約 80億ドル投資 - BigGo ファイナンス",
-                  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaYkI2dWIwODRWRHVwOUZ6bHpjdVVNdFIyMDdJQTlXOEdVWUpYUjlFSmxBRnNUMi1zRm02MlVDYXhtU1o1Nlp6Y0RFU2hUNXBkOVpPTFdyNGktU0h6MVlpYW5rUWpidzhHTVdZZTJUem5LUDRC?oc=5",
-                  "at": "2026-12-31T17:05:00+00:00",
+                  "title": "メモリー受注は2029年まで埋まり、データセンターは地方県市で頓挫――2026年AI競争の真のボトルネック - BigGo ファイナンス",
+                  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaUtQOTV6OE1aeDVSSDZMblRIRV9XOHZfWlNoZ2hHam40RWZCYXU4Rm44RTdDUDVOSWQyLUdLWHRocFExcjdGQkJhdXhJTE8zOExZX2g1MjJpZw?oc=5",
+                  "at": "2027-01-01T17:08:00+00:00",
                   "publisher": "https://finance.biggo.jp"
                 },
                 {
-                  "title": "騒音や振動…「毎日耳鳴り、逃げ場ない」 データセンター建設反対運動、アメリカで拡大 - 西日本新聞me",
-                  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydjRNWjFzSU1HYjYweV9DeGVuelBRN0Myb2diOUhEVmZZS0FiTXlJekV2VFk0SHY1QkgwR3dRdkNHNllrcm1wTTEwcms1eHhFNDIzVXVB?oc=5",
-                  "at": "2026-12-30T21:01:00+00:00",
-                  "publisher": "https://www.nishinippon.co.jp"
+                  "title": "データセンター建設 米中それぞれの「計算外」 - 中日新聞Web",
+                  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMXhMNk45NUpmTjdiWU5YYUZXWVpCSm5CZHF5akktbElGXzNfZlVnYVhTSWZSM0kzX3JELTMxeXdIMUJIVmN5YlhRdjlNdHM2TjlVZA?oc=5",
+                  "at": "2027-01-01T11:42:00+00:00",
+                  "publisher": "https://www.chunichi.co.jp"
                 }
               ],
               "counterevidence": [],
@@ -4298,7 +4299,7 @@
         "news_score": 0.0,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       },
@@ -4309,8 +4310,8 @@
         "price": 107.0,
         "market_date": "2026-12-30",
         "day_change": -0.036036036036036,
-        "direction_score": 0.4697418095778553,
-        "direction_meter": 47,
+        "direction_score": 0.45866866649281923,
+        "direction_meter": 46,
         "direction": null,
         "direction_label": "見送り",
         "learning": {
@@ -4595,10 +4596,10 @@
         "factor_agreement": null,
         "decision_reason": "no_baseline_edge,unstable_halves",
         "price_score": -0.06582713694047788,
-        "news_score": -0.125,
+        "news_score": -0.16666666666666666,
         "news_status": "OK",
         "news_error": null,
-        "macro_score": 0.02013509733375102,
+        "macro_score": -0.08693421959815961,
         "data_status": "OK",
         "error": null
       }
@@ -4610,7 +4611,7 @@
       {
         "symbol": "USDJPY=X",
         "name": "ドル円",
-        "direction_meter": 57,
+        "direction_meter": 58,
         "reason": "no_baseline_edge"
       },
       {
@@ -4622,43 +4623,43 @@
       {
         "symbol": "CHFJPY=X",
         "name": "スイスフラン円",
-        "direction_meter": 56,
+        "direction_meter": 57,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
         "symbol": "GC=F",
         "name": "金",
-        "direction_meter": 44,
+        "direction_meter": 50,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
         "symbol": "7974.T",
         "name": "任天堂",
-        "direction_meter": 71,
+        "direction_meter": 70,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
         "symbol": "8316.T",
         "name": "三井住友FG",
-        "direction_meter": 53,
+        "direction_meter": 52,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
         "symbol": "285A.T",
         "name": "キオクシア",
-        "direction_meter": 38,
+        "direction_meter": 37,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
         "symbol": "8136.T",
         "name": "サンリオ",
-        "direction_meter": 41,
+        "direction_meter": 42,
         "reason": "no_baseline_edge,unstable_halves,no_gain_vs_old"
       },
       {
         "symbol": "5401.T",
         "name": "日本製鉄",
-        "direction_meter": 69,
+        "direction_meter": 68,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
@@ -4670,13 +4671,13 @@
       {
         "symbol": "1736.T",
         "name": "オーテック",
-        "direction_meter": 65,
+        "direction_meter": 64,
         "reason": "no_baseline_edge,unstable_halves"
       },
       {
         "symbol": "3656.T",
         "name": "KLab",
-        "direction_meter": 47,
+        "direction_meter": 46,
         "reason": "no_baseline_edge,unstable_halves"
       }
     ]
@@ -4705,7 +4706,7 @@
     "learning": "方向は一致。次も同じ条件で再現するかを観察する。"
   },
   "research_status": {
-    "generated_at": "2026-12-31T18:35:44.986761+00:00",
+    "generated_at": "2027-01-01T18:48:36.122031+00:00",
     "replay_month_count": 60,
     "replay_rows": 41973,
     "live_settled_rows": 792,
@@ -4750,5 +4751,5 @@
     "fresh_macro_news",
     "fresh_company_news"
   ],
-  "snapshot_id": "121cce0f99171a848f4f"
+  "snapshot_id": "36564454261a6f62d4c2"
 }
